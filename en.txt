@@ -1,0 +1,214 @@
+# Willkommen im Englischen
+A: Hallo und herzlich willkommen beim Wortweise-Podcast! Ich bin Mia.
+B: Und ich bin Jonas. Englisch hatte ich in der Schule, aber ehrlich gesagt ist da einiges eingerostet. Deshalb frage ich heute alles, was mir unklar ist.
+A: Perfekt. In dieser Folge schauen wir uns an, wie Englisch funktioniert: die Aussprache, den Satzbau, die Zeitformen, Fragen und Verneinung, und am Ende ein paar Alltagsszenen und typische Fehler von Deutschsprachigen.
+B: Englisch ist ja überall. Wie viele Menschen sprechen das eigentlich?
+A: Als Muttersprache rund vierhundert Millionen, vor allem in den USA, Großbritannien, Kanada, Australien, Neuseeland und Irland. Dazu kommen weit über eine Milliarde Menschen, die es als Zweit- oder Fremdsprache sprechen. Englisch ist die Sprache, mit der man sich international am häufigsten verständigt.
+B: Und warum fällt es uns Deutschsprachigen vergleichsweise leicht?
+A: Weil Englisch und Deutsch verwandt sind. Beide sind germanische Sprachen. Viele Grundwörter sind fast gleich: house und Haus, water und Wasser, hand und Hand, father und Vater.
+en: house, water, hand, father, mother, bread.
+B: Das klingt alles vertraut. Wo liegen die Schwierigkeiten?
+A: Vor allem an zwei Stellen. Erstens die Aussprache, weil man Englisch oft anders spricht, als man es schreibt. Und zweitens die Zeitformen. Englisch unterscheidet genauer als das Deutsche, ob etwas gerade passiert, regelmäßig passiert oder abgeschlossen ist.
+B: Dann fangen wir mit der Aussprache an.
+
+# Wie Englisch klingt
+A: Der berühmteste Laut ist das th. Es gibt ihn in zwei Varianten. Bei der einen ist die Stimme aus, wie in think, denken. Bei der anderen ist die Stimme an, wie in this, dies.
+en: think, three, thank you. this, that, the mother.
+A: Die Zungenspitze liegt dabei leicht zwischen den Zähnen. Viele Deutsche sagen stattdessen „s“ oder „d“, also „sank you“. Das versteht man zwar, aber es fällt auf.
+B: Und das w? Das sprechen wir doch gerne wie unser w aus.
+A: Genau, das ist der zweite typische Fehler. Das englische w ist kein deutsches w, sondern ein runder Lippenlaut, fast wie ein kurzes u. Man spitzt die Lippen.
+en: water, west, we, window.
+A: Das englische v dagegen klingt wie unser w. Very, also sehr, beginnt mit dem Laut, den wir in „wenn“ haben.
+en: very, voice, village.
+B: Also genau andersherum als im Deutschen.
+A: Ein bisschen, ja. Beim r rollt man nicht und benutzt auch nicht das Rachen-r. Die Zunge biegt sich leicht nach hinten, ohne irgendwo anzustoßen.
+en: red, right, very, sorry.
+B: Und warum spricht man so viele Wörter anders, als sie geschrieben sind?
+A: Weil sich die Aussprache über Jahrhunderte verändert hat, die Schreibung aber stehen blieb. Schau dir zum Beispiel diese vier Wörter an, die alle mit o u g h geschrieben werden:
+en: though, through, tough, thought.
+A: Obwohl, durch, hart, Gedanke. Viermal dieselben Buchstaben, viermal ein anderer Klang.
+B: Das ist ja gemein.
+A: Deshalb mein Rat: Lerne jedes neue Wort mit dem Klang zusammen. In der App kannst du dir jedes Wort vorspielen lassen. Noch ein wichtiger Punkt: In unbetonten Silben wird der Vokal oft zu einem kurzen, dumpfen Laut, wie das e am Ende von „bitte“. Hör mal:
+en: banana, about, the doctor.
+A: Bei banana ist nur die mittlere Silbe voll, die beiden anderen sind ganz kurz. Und the vor einem Konsonanten klingt wie „thə“, vor einem Vokal eher wie „thi“: the apple.
+en: the man, the apple.
+
+# Der Grundbau des Satzes
+B: Kommen wir zum Satzbau.
+A: Das Wichtigste: Englisch hat eine feste Wortstellung. Subjekt, Verb, Objekt. Und zwar fast immer.
+en: I love you. She drinks coffee.
+A: Im Deutschen können wir sagen: Kaffee trinkt sie gern. Im Englischen geht das nicht. Die Reihenfolge zeigt, wer was tut, denn es gibt keine Fälle, die das anzeigen könnten.
+B: Und im Nebensatz? Da steht bei uns das Verb ja am Ende.
+A: Im Englischen nicht. Auch nach „that“, „because“ oder „when“ bleibt die Reihenfolge gleich.
+en: I know that she drinks coffee. I'm tired because I work a lot.
+A: Ich weiß, dass sie Kaffee trinkt. Ich bin müde, weil ich viel arbeite. Wörtlich: weil ich arbeite viel.
+B: Und nach einer Zeitangabe am Satzanfang? Bei uns heißt es ja: Morgen fahre ich nach London.
+A: Gute Frage. Im Englischen rückt das Verb nicht vor. Es heißt: Morgen ich fahre nach London.
+en: Tomorrow I'm going to London.
+B: Das muss ich mir merken.
+A: Jetzt die Artikel. Das ist eine der leichtesten Sachen am Englischen. Es gibt nur einen bestimmten Artikel, the, für alles. Nomen haben kein grammatisches Geschlecht.
+en: the man, the woman, the child, the station.
+A: Der unbestimmte Artikel ist a, und vor einem Vokal-Laut an.
+en: a ticket, an apple, an hour.
+B: Moment, an hour, obwohl hour mit h anfängt?
+A: Ja, weil das h nicht gesprochen wird. Es zählt der Laut, nicht der Buchstabe.
+A: Die Mehrzahl bildet man meistens mit s.
+en: one ticket, two tickets. one apple, three apples.
+A: Und ein paar Wörter sind unregelmäßig, wie man, men, woman, women, child, children.
+en: a man, two men. a child, three children.
+B: Wo stehen die Adjektive?
+A: Immer vor dem Nomen, wie im Deutschen, und sie ändern sich nie. Kein großer, große, großes.
+en: a big hotel, a big station, big cities.
+B: Das ist wirklich angenehm.
+
+# Die Verben in der Gegenwart
+A: Kommen wir zu den Verben. Zuerst die Pronomen:
+en: I, you, he, she, it, we, they.
+A: Ich, du, er, sie, es, wir, sie. Ein großer Unterschied: You steht gleichzeitig für du, ihr und Sie. Es gibt keine eigene Höflichkeitsform.
+B: Wie ist man dann höflich?
+A: Über die Wortwahl, zum Beispiel mit could, would und please. Dazu später mehr.
+A: Die Verben verändern sich in der Gegenwart kaum. Nur in der dritten Person Einzahl, also bei he, she und it, kommt ein s dazu.
+en: I work, you work, he works, we work, they work.
+B: Das ist alles? Kein ich arbeite, du arbeitest?
+A: Das ist alles. Merk dir den Spruch: He, she, it, das s muss mit.
+B: Und das Verb sein?
+A: To be ist unregelmäßig und sehr wichtig:
+en: I am, you are, he is, she is, we are, they are.
+A: Im Gesprochenen zieht man es fast immer zusammen:
+en: I'm, you're, he's, it's, we're, they're.
+A: Jetzt kommt eine Besonderheit. Englisch hat zwei Arten von Gegenwart. Die einfache Form für Gewohnheiten und Tatsachen, und die Verlaufsform mit ing für das, was gerade jetzt passiert.
+en: I work in Berlin. I'm working right now.
+A: Ich arbeite in Berlin, das ist allgemein so. Ich arbeite gerade, im Moment.
+B: Im Deutschen sagen wir in beiden Fällen „ich arbeite“.
+A: Genau, deshalb ist das für uns ungewohnt. Ein Tipp: Wenn du im Deutschen „gerade“ dazusagen könntest, nimm die ing-Form.
+en: What are you doing? I'm learning English.
+A: Was machst du gerade? Ich lerne Englisch.
+
+# Vergangenheit und Zukunft
+B: Und wie spreche ich über Vergangenes?
+A: Die einfache Vergangenheit, das simple past, bildest du bei regelmäßigen Verben mit e d.
+en: I worked. She played. We visited London.
+A: Und die Form ist für alle Personen gleich. Kein extra s.
+B: Und die unregelmäßigen?
+A: Die muss man lernen, wie im Deutschen. Die wichtigsten sind zum Glück sehr häufig, deshalb kennst du sie schnell:
+en: go, went. see, saw. have, had. eat, ate. buy, bought.
+A: Gehen, ging. Sehen, sah. Haben, hatte. Essen, aß. Kaufen, kaufte. Und be hat zwei Formen: was und were.
+en: I was tired. We were in Paris.
+B: Und das Perfekt? Ich habe gegessen?
+A: Das gibt es, aber Vorsicht, es wird anders benutzt als im Deutschen. Im Deutschen sagen wir: Gestern habe ich Pizza gegessen. Im Englischen geht das nicht. Sobald ein abgeschlossener Zeitpunkt in der Vergangenheit genannt wird, nimmt man das simple past.
+en: Yesterday I ate pizza.
+A: Das present perfect mit have nimmt man, wenn etwas bis jetzt reicht oder kein Zeitpunkt genannt wird.
+en: I have been to London. I have lived here for three years.
+A: Ich war schon mal in London. Ich wohne seit drei Jahren hier. Achtung: Im Deutschen sagen wir „ich wohne seit“, in der Gegenwart. Im Englischen braucht man das present perfect.
+B: Und die Zukunft?
+A: Die zwei häufigsten Wege: will für spontane Entscheidungen und Vorhersagen, going to für Pläne.
+en: I'll help you. Tomorrow I'm going to visit my mother.
+A: Ich helfe dir, spontan. Morgen besuche ich meine Mutter, das ist geplant. Und Vorsicht: I will heißt nicht ich will, sondern ich werde. Ich will heißt I want.
+en: I want a coffee.
+
+# Fragen, Verneinen, höflich sein
+B: Wie stelle ich eine Frage?
+A: Hier kommt das kleine Hilfsverb do ins Spiel. Bei fast allen Verben baust du Fragen mit do oder does.
+en: Do you speak German? Does she like coffee?
+A: Sprichst du Deutsch? Mag sie Kaffee? Achte darauf: Bei does wandert das s vom Verb zum Hilfsverb. Also does she like, nicht does she likes.
+B: Und in der Vergangenheit?
+A: Dann nimmt man did, und das Verb steht in der Grundform.
+en: Did you sleep well?
+B: Gibt es Ausnahmen?
+A: Ja, bei be und bei den Modalverben wie can, will und must braucht man kein do. Man stellt das Verb einfach nach vorne.
+en: Is it far? Are you hungry? Can I pay by card?
+A: Ist es weit? Hast du Hunger? Kann ich mit Karte zahlen? Übrigens: Hunger haben heißt auf Englisch hungrig sein.
+B: Und Fragewörter?
+A: Die stehen am Anfang, und danach geht es weiter wie eine normale Frage:
+en: Where is the station? What time is it? How much is this? Where do you live?
+A: Wo ist der Bahnhof? Wie spät ist es? Wie viel kostet das? Wo wohnst du?
+B: Wie verneine ich?
+A: Ebenfalls mit do, plus not. Im Gesprochenen wird das zu don't und doesn't.
+en: I don't understand. She doesn't eat meat. I didn't know that.
+A: Ich verstehe nicht. Sie isst kein Fleisch. Das wusste ich nicht. Bei be und can hängt man not direkt an:
+en: It isn't far. I can't come today.
+B: Und wie bin ich höflich ohne Sie?
+A: Mit Höflichkeitsformen. Statt I want sagt man I'd like. Statt Give me sagt man Could you oder Can I have. Und please, thank you und sorry hört man im Englischen ständig.
+en: I'd like a coffee, please. Could you help me, please? Sorry, could you say that again?
+A: Ich hätte gern einen Kaffee, bitte. Könnten Sie mir bitte helfen? Entschuldigung, könnten Sie das wiederholen?
+
+# Im Alltag
+B: Jetzt würde ich gerne hören, wie das im echten Leben klingt.
+A: Gerne. Erste Szene: Du lernst jemanden kennen.
+en: Hi, I'm Jonas. Nice to meet you!
+en: Nice to meet you too. Where are you from?
+en: I'm from Germany, from Hamburg. And you?
+A: Hallo, ich bin Jonas, freut mich. Freut mich auch. Woher kommst du? Aus Deutschland, aus Hamburg. Und du?
+B: Und wenn man fragt, wie es geht?
+A: How are you? ist oft eher ein Gruß als eine echte Frage. Die übliche Antwort ist kurz:
+en: How are you? I'm good, thanks. And you?
+A: Zweite Szene: der Weg.
+en: Excuse me, how do I get to the train station?
+en: Go straight ahead and turn left at the traffic lights. It's about five minutes on foot.
+A: Entschuldigung, wie komme ich zum Bahnhof? Gehen Sie geradeaus und an der Ampel links. Es sind etwa fünf Minuten zu Fuß.
+B: Und im Café?
+en: Hi, can I have a coffee and a croissant, please?
+en: For here or to go?
+en: To go, please. Can I pay by card?
+A: Einen Kaffee und ein Croissant, bitte. Hier oder zum Mitnehmen? Zum Mitnehmen. Kann ich mit Karte zahlen? Übrigens sagt man in Großbritannien oft takeaway, in den USA to go.
+
+# Typische Stolperfallen
+B: Was machen Deutschsprachige am häufigsten falsch?
+A: Ganz vorne: die falschen Freunde. Wörter, die deutsch aussehen, aber etwas anderes bedeuten.
+A: Become heißt nicht bekommen, sondern werden. Bekommen heißt get.
+en: I want to become a doctor. I get a lot of emails.
+A: Ich will Ärztin werden. Ich bekomme viele E-Mails.
+A: Ein Handy heißt nicht handy. Handy ist ein Adjektiv und heißt praktisch. Das Handy heißt mobile phone, in den USA cell phone.
+A: Ein Chef ist auf Englisch ein Koch. Der Chef heißt boss oder manager. Und gift heißt Geschenk, nicht Gift.
+B: Das ist ja fies. Was noch?
+A: Zweitens: since und for. Since nimmt man mit einem Zeitpunkt, for mit einer Dauer.
+en: since Monday. for three days.
+A: Seit Montag, seit drei Tagen. Drittens: die Endung s bei he, she, it vergessen. Viertens: das Verb im Nebensatz ans Ende schieben. Und fünftens: auf Fragen mit do verzichten, also: You speak German? Das versteht man zwar, klingt aber unfertig.
+B: Und wenn ich etwas nicht verstanden habe?
+en: Sorry, could you repeat that? Could you speak more slowly, please?
+A: Entschuldigung, können Sie das wiederholen? Könnten Sie bitte langsamer sprechen?
+
+# Zahlen, Uhrzeit und Datum
+B: Bevor wir zusammenfassen: Wie funktionieren Zahlen und Uhrzeit?
+A: Die Zahlen sind sehr regelmäßig. Ein Unterschied zum Deutschen: Die Zehner kommen zuerst. Wir sagen einundzwanzig, im Englischen heißt es zwanzig-eins.
+en: twenty-one, thirty-five, ninety-nine.
+A: Einundzwanzig, fünfunddreißig, neunundneunzig. Das macht Telefonnummern und Preise für uns viel leichter.
+B: Und die Zehner und Zehner-Zahlen klingen so ähnlich. Thirteen und thirty zum Beispiel.
+A: Ja, da hilft die Betonung. Bei thirteen liegt sie hinten, bei thirty vorne.
+en: thirteen, thirty. fifteen, fifty.
+A: Für die Uhrzeit sagt man meistens einfach die Zahlen hintereinander:
+en: It's three thirty. It's ten fifteen.
+A: Es ist drei Uhr dreißig, es ist zehn Uhr fünfzehn. Es gibt auch half past three, also halb vier, aber Achtung: Im Englischen heißt das wörtlich „halb nach drei“. Wer „half four“ sagt, meint in Großbritannien halb fünf, also 4 Uhr 30, nicht 3 Uhr 30.
+B: Das ist eine Falle.
+A: Allerdings. Im Alltag verwenden viele außerdem kein Vierundzwanzig-Stunden-System, sondern am und pm. Seven am ist sieben Uhr morgens, seven pm sieben Uhr abends.
+en: The train leaves at seven pm.
+A: Und noch etwas: Wochentage und Monate schreibt man im Englischen immer groß.
+en: Monday, Friday, Sunday. January, July, December.
+
+# Kleine Wörter: in, on, at
+B: Bei Präpositionen bin ich immer unsicher. In, on, at?
+A: Da gibt es eine einfache Faustregel, die du dir als Pyramide vorstellen kannst. At ist der kleinste, genaueste Punkt, on etwas größer, in das Größte.
+A: Bei der Zeit: at für Uhrzeiten, on für Tage und Daten, in für Monate, Jahre und Tageszeiten.
+en: at seven o'clock. on Monday. in July. in the morning.
+A: Um sieben Uhr, am Montag, im Juli, am Morgen. Und bei Orten: at für einen Punkt, on für Flächen und Straßen, in für Räume, Städte und Länder.
+en: at the station. on the table. in the kitchen. in London.
+A: Am Bahnhof, auf dem Tisch, in der Küche, in London.
+B: Und wie sage ich „nach Hause“ oder „zu Hause“?
+A: Das sind Ausnahmen, die du dir merkst: at home heißt zu Hause, go home heißt nach Hause gehen, ganz ohne to.
+en: I'm at home. I'm going home.
+A: Ich bin zu Hause. Ich gehe nach Hause.
+
+# Zusammenfassung und Lerntipps
+B: Fassen wir zusammen.
+A: Erstens: Die Wortstellung ist fest. Subjekt, Verb, Objekt, auch im Nebensatz und nach Zeitangaben.
+A: Zweitens: Es gibt nur the, a und an. Kein Geschlecht, die Adjektive ändern sich nie.
+A: Drittens: In der Gegenwart bekommt nur he, she, it ein s. Für das, was gerade passiert, nimmt man die ing-Form.
+A: Viertens: Fragen und Verneinungen baut man mit do, does und did, außer bei be und Modalverben wie can.
+A: Fünftens: Simple past für abgeschlossene Zeitpunkte, present perfect für alles, was bis jetzt reicht.
+A: Sechstens: Höflich ist man mit could, would, I'd like und please.
+A: Und siebtens: Aussprache immer mitlernen. Achte besonders auf th, w und v.
+B: Und dein Lerntipp?
+A: Englisch ist überall. Schau Serien auf Englisch mit englischen Untertiteln. Hör Musik und lies die Texte mit. Und trau dich zu sprechen. Fehler sind normal, die meisten Englischsprachigen sind sehr geduldig.
+en: Thank you, Mia!
+en: You're welcome. See you soon!
+A: Bis bald und viel Spaß mit Wortweise!

@@ -1,0 +1,198 @@
+# Willkommen im Französischen
+A: Hallo und herzlich willkommen beim Wortweise-Podcast! Ich bin Mia.
+B: Und ich bin Jonas. Ich lerne gerade selbst Französisch und stelle heute die Fragen, die du dir vermutlich auch stellst.
+A: Genau. In dieser Folge gehen wir einmal in Ruhe durch, wie Französisch funktioniert: wie es klingt, wie Sätze gebaut sind, was mit den Verben passiert und wie man fragt und verneint. Am Ende spielen wir ein paar Alltagsszenen durch.
+B: Fangen wir ganz vorne an. Wo spricht man eigentlich überall Französisch?
+A: Natürlich in Frankreich, aber auch in Teilen von Belgien und der Schweiz, in Luxemburg, in Kanada, vor allem in Québec, und in vielen Ländern Afrikas, zum Beispiel im Senegal, in der Elfenbeinküste oder in Kamerun. Weltweit sind es weit über dreihundert Millionen Menschen, die Französisch sprechen.
+B: Das ist mehr, als ich dachte. Und was ist für uns Deutschsprachige leicht, was ist schwer?
+A: Leicht ist der Wortschatz. Viele Wörter kennst du schon, weil sie ins Deutsche gewandert sind: Restaurant, Toilette, Hotel, Café, Portemonnaie, Trottoir. Auch die Grammatik ist an vielen Stellen einfacher als im Deutschen. Es gibt zum Beispiel keine vier Fälle.
+B: Keine Fälle? Kein Dativ und Akkusativ?
+A: Nein, bei normalen Nomen nicht. Ob etwas Subjekt oder Objekt ist, sieht man an der Stellung im Satz. Schwieriger sind dafür zwei Dinge: die Aussprache, weil man viele Buchstaben schreibt, aber nicht spricht, und die vielen Verbformen.
+B: Dann nehmen wir uns zuerst die Aussprache vor.
+
+# Wie Französisch klingt
+A: Das Wichtigste vorweg: Im Französischen spricht man Buchstaben am Wortende meistens nicht. Hör mal:
+fr: Paris. Le chat. Ils parlent.
+A: Bei Paris kein s, bei chat, also Katze, kein t, und bei ils parlent, sie sprechen, hört man die Endung e n t überhaupt nicht.
+B: Das heißt, ich kann nicht einfach lesen, was dasteht?
+A: Doch, mit ein paar Regeln geht das gut. Die wichtigste ist eben: Endkonsonanten sind meistens stumm. Ausnahmen sind oft c, r, f und l, die man sich mit dem englischen Wort careful merken kann. Also bon, aber auch:
+fr: le parc, la mer, neuf, le sel.
+B: Was ist mit diesen nasalen Lauten? Die klingen immer so, als hätte man Schnupfen.
+A: Das sind die Nasalvokale. Wenn nach einem Vokal ein n oder m kommt, spricht man das n oft nicht richtig aus, sondern lässt die Luft durch die Nase strömen. Hör mal den Unterschied:
+fr: le pain, le vin, bonjour, merci beaucoup.
+A: Pain, also Brot, klingt fast wie pä mit Nase. Vin, Wein, ebenso. Bei bonjour hörst du ein nasales o.
+B: Und das r?
+A: Das französische r spricht man hinten im Rachen, ähnlich wie das deutsche Zäpfchen-r in „Rabe“, nur etwas weicher. Für Deutschsprachige ist das eigentlich gar nicht schwer.
+B: Was ist mit den Akzenten auf den Buchstaben? Ich sehe da immer diese kleinen Striche.
+A: Die meisten Akzente sagen dir, wie ein e klingt. É mit Strich nach rechts oben ist ein geschlossenes e wie in „See“. È mit Strich nach links ist offen wie in „Bett“. Und ein e ganz ohne Akzent am Wortende ist meistens stumm.
+fr: le café, la mère, une table.
+B: Café mit langem e, mère, also Mutter, mit offenem e, und table ohne hörbares e am Ende.
+A: Genau. Und dann gibt es noch die Bindung, auf Französisch liaison. Wenn ein Wort mit einem stummen Konsonanten endet und das nächste mit einem Vokal beginnt, wird der Konsonant plötzlich doch gesprochen und zum nächsten Wort gezogen.
+fr: les amis. vous êtes. deux heures.
+A: Les amis klingt wie „le-sami“. Vous êtes, „vu-sät“. Und deux heures, zwei Uhr, klingt wie „dö-sör“.
+B: Das klingt alles wie ein einziges langes Wort.
+A: Genau so ist es! Französisch fließt. Die Betonung liegt übrigens fast immer auf der letzten Silbe einer Wortgruppe. Das gibt dem Französischen diese gleichmäßige Melodie.
+
+# Der Grundbau des Satzes
+B: Jetzt zur Grammatik. Wie ist ein französischer Satz aufgebaut?
+A: Die Grundreihenfolge ist Subjekt, Verb, Objekt, wie im Englischen.
+fr: Je voudrais un café.
+A: Je heißt ich, voudrais heißt möchte, un café, einen Kaffee. Ich möchte einen Kaffee.
+B: Und wie im Deutschen? Wandert das Verb manchmal ans Ende?
+A: Nein, das ist ein großer Unterschied zum Deutschen. Im Französischen bleibt das Verb auch im Nebensatz direkt hinter dem Subjekt. Wir sagen: Ich weiß, dass er Deutsch spricht. Im Französischen heißt das wörtlich: Ich weiß, dass er spricht Deutsch.
+fr: Je sais qu'il parle allemand.
+B: Okay. Und jetzt kommt bestimmt das Geschlecht der Wörter.
+A: Richtig. Jedes Nomen ist männlich oder weiblich, ein Neutrum gibt es nicht. Der Artikel zeigt es dir: le für männlich, la für weiblich. In der Mehrzahl heißt es für beide les.
+fr: le pain, la gare, les toilettes.
+A: Das Brot, der Bahnhof, die Toiletten. Und vor einem Vokal oder einem stummen h werden le und la zu l mit Apostroph:
+fr: l'eau, l'hôtel, l'ami.
+B: Ist das Geschlecht dasselbe wie im Deutschen?
+A: Leider nicht immer. La gare, der Bahnhof, ist weiblich. Le soleil, die Sonne, ist männlich. Deshalb lernst du ein Wort am besten immer gleich mit Artikel. In der App stehen die Artikel deshalb auch dabei.
+B: Und der unbestimmte Artikel?
+A: Un für männlich, une für weiblich, und in der Mehrzahl des.
+fr: un billet, une pomme, des amis.
+A: Eine Fahrkarte, ein Apfel, Freunde.
+B: Ein Apfel ist im Französischen also weiblich.
+A: Ja, la pomme. Jetzt eine Besonderheit, die es im Deutschen so nicht gibt: der Teilungsartikel. Wenn man von einer unbestimmten Menge spricht, sagt man du, de la oder des. Etwa: Ich trinke Wasser, ich esse Brot.
+fr: Je bois de l'eau. Je mange du pain.
+B: Also wörtlich: Ich trinke vom Wasser, ich esse vom Brot.
+A: Ganz genau so kann man es sich merken. Und jetzt noch die Adjektive. Die stehen meistens hinter dem Nomen und passen sich in Geschlecht und Zahl an.
+fr: un livre intéressant, une ville intéressante.
+A: Ein interessantes Buch, eine interessante Stadt. Bei der weiblichen Form kommt ein e dazu.
+B: Meistens hinter dem Nomen. Und wann nicht?
+A: Eine Handvoll kurzer, sehr häufiger Adjektive steht davor. Merk dir zum Beispiel grand, petit, bon, beau, jeune und vieux.
+fr: une petite maison, un grand hôtel, un bon restaurant.
+A: Ein kleines Haus, ein großes Hotel, ein gutes Restaurant.
+
+# Die Verben
+B: Kommen wir zu den Verben. Davor habe ich ein bisschen Angst.
+A: Musst du nicht. Fangen wir mit den Personalpronomen an:
+fr: je, tu, il, elle, nous, vous, ils, elles.
+A: Ich, du, er, sie, wir, ihr oder Sie, und sie in der Mehrzahl. Es gibt zwei Formen für „sie“ in der Mehrzahl, ils für Männer oder gemischte Gruppen, elles nur für Frauen.
+B: Und im Alltag sagt man statt nous oft on, habe ich gehört.
+A: Stimmt. On heißt eigentlich „man“, wird aber im Gesprochenen ganz oft für „wir“ benutzt. On y va heißt: Los geht's, wörtlich: man geht dahin.
+fr: On y va !
+A: Die größte Gruppe der Verben endet auf e r, zum Beispiel parler, sprechen. Hör dir die Formen an:
+fr: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent.
+B: Moment, die ersten drei und die letzte klingen ja alle gleich!
+A: Genau, das ist die gute Nachricht. Geschrieben sind die Endungen verschieden, aber gesprochen hörst du nur „parl“. Nur bei nous und vous hört man eine Endung: parlons und parlez.
+B: Und die unregelmäßigen Verben?
+A: Die wichtigsten vier lernst du am besten auswendig: être, sein, avoir, haben, aller, gehen, und faire, machen.
+fr: je suis, tu es, il est, nous sommes, vous êtes, ils sont.
+A: Das ist être, also sein. Und jetzt avoir, haben:
+fr: j'ai, tu as, il a, nous avons, vous avez, ils ont.
+B: Gibt es Dinge, die man im Französischen mit haben sagt und wir mit sein?
+A: Ja, zum Beispiel Hunger und Alter. Man hat Hunger, so wie im Deutschen, aber man hat auch Jahre: J'ai vingt ans heißt wörtlich: Ich habe zwanzig Jahre. Also: Ich bin zwanzig.
+fr: J'ai faim. J'ai vingt ans.
+B: Und wie spricht man über Vergangenheit und Zukunft?
+A: Für die Zukunft gibt es einen ganz einfachen Trick: aller plus Grundform. Wie im Englischen „going to“.
+fr: Je vais manger. Demain, on va au musée.
+A: Ich werde essen. Morgen gehen wir ins Museum. Für die Vergangenheit im Gespräch nimmt man meist das passé composé. Das funktioniert wie unser Perfekt: avoir oder être plus Partizip.
+fr: J'ai mangé. Je suis allé à Paris.
+A: Ich habe gegessen. Ich bin nach Paris gefahren. Wie im Deutschen nehmen Verben der Bewegung meistens être, also sein.
+B: Das ist ja fast wie bei uns.
+A: An dieser Stelle tatsächlich. Das Partizip der e r-Verben endet übrigens auf é, gesprochen wie ein langes e. Mangé, parlé, regardé.
+
+# Fragen, Verneinen, höflich sein
+B: Wie stelle ich eine Frage?
+A: Es gibt drei Wege, und alle sind richtig. Der einfachste: Du nimmst einen normalen Aussagesatz und lässt die Stimme am Ende hochgehen.
+fr: Tu parles allemand ?
+A: Der zweite Weg: Du stellst est-ce que davor. Das heißt wörtlich „ist es, dass“ und macht aus allem eine Frage.
+fr: Est-ce que tu parles allemand ?
+A: Und der dritte, eher förmliche Weg: Du drehst Subjekt und Verb um und verbindest sie mit einem Bindestrich.
+fr: Parlez-vous allemand ?
+B: Und mit Fragewörtern?
+A: Die wichtigsten sind où, wo, quand, wann, comment, wie, pourquoi, warum, combien, wie viel, und qu'est-ce que, was.
+fr: Où est la gare ? Combien ça coûte ? Comment tu t'appelles ?
+A: Im Alltag rutscht das Fragewort gerne auch ans Ende: Tu viens d'où? Woher kommst du?
+fr: Tu viens d'où ?
+B: Und verneinen?
+A: Die Verneinung umrahmt das Verb mit zwei Teilen: ne vorne und pas hinten.
+fr: Je ne comprends pas. Ce n'est pas loin.
+A: Ich verstehe nicht. Es ist nicht weit. Im lockeren Gesprochenen lassen viele das ne einfach weg. Dann hörst du nur: Je comprends pas.
+B: Gibt es noch andere Verneinungen?
+A: Ja, nach demselben Muster: ne plus heißt nicht mehr, ne jamais heißt nie, ne rien heißt nichts.
+fr: Je ne fume plus. Je ne mange jamais de viande.
+A: Ich rauche nicht mehr. Ich esse nie Fleisch. Achte auf das de in der zweiten Zeile: Nach einer Verneinung wird aus du, de la und des einfach de.
+B: Und Höflichkeit? Tu oder vous?
+A: Tu ist das Du für Freunde, Familie, Kinder und oft unter jungen Leuten. Vous ist das Sie für Fremde, im Geschäft und bei älteren Menschen. Im Zweifel nimm vous. Vous ist außerdem auch die Mehrzahl von du, also ihr.
+B: Welche Höflichkeitsformeln braucht man ständig?
+A: Ganz wichtig: Man grüßt in Frankreich fast immer, auch beim Betreten eines Ladens oder bevor man etwas fragt. Ein Bonjour gehört einfach dazu.
+fr: Bonjour madame. Bonjour monsieur. S'il vous plaît. Merci beaucoup. De rien. Excusez-moi.
+A: Und bitte, wenn man etwas möchte, ist s'il vous plaît, beim Duzen s'il te plaît.
+
+# Im Alltag
+B: Jetzt würde ich gerne hören, wie das alles zusammenkommt.
+A: Dann machen wir drei kleine Szenen. Erste Szene: Du triffst jemanden.
+fr: Bonjour ! Je m'appelle Jonas. Et toi ?
+A: Hallo, ich heiße Jonas. Und du?
+fr: Moi, c'est Mia. Enchantée !
+A: Ich bin Mia. Freut mich. Enchanté schreibt man als Frau mit einem zusätzlichen e, man hört es aber nicht.
+fr: Tu viens d'où ? Je viens d'Allemagne, de Berlin.
+A: Woher kommst du? Ich komme aus Deutschland, aus Berlin.
+B: Zweite Szene: Ich suche den Bahnhof.
+A: Du beginnst höflich und fragst:
+fr: Excusez-moi, madame. Où est la gare, s'il vous plaît ?
+A: Und die Antwort könnte so klingen:
+fr: Allez tout droit, puis tournez à gauche. C'est à cinq minutes à pied.
+A: Gehen Sie geradeaus, dann biegen Sie links ab. Es sind fünf Minuten zu Fuß. Achte auf die Formen allez und tournez: Das sind höfliche Aufforderungen mit vous, erkennbar an der Endung e z.
+B: Und die dritte Szene?
+A: Im Café.
+fr: Bonjour ! Je voudrais un café et un croissant, s'il vous plaît.
+A: Guten Tag, ich hätte gerne einen Kaffee und ein Croissant, bitte. Je voudrais ist die höfliche Form von „ich will“, so wie unser „ich hätte gerne“.
+fr: Sur place ou à emporter ? Sur place, merci.
+A: Hier essen oder zum Mitnehmen? Hier, danke. Und am Ende:
+fr: L'addition, s'il vous plaît. Je peux payer par carte ?
+A: Die Rechnung, bitte. Kann ich mit Karte zahlen?
+B: Das sind ja fast alles Sätze aus der App.
+A: Genau, das ist Absicht. Wenn du die Wörter und Sätze in Wortweise übst, hast du genau diese Bausteine schon im Kopf.
+
+# Zahlen, Uhrzeit und Tage
+B: Bevor wir zusammenfassen: Zahlen braucht man ja ständig. Wie funktionieren die?
+A: Von eins bis zehn ist es noch harmlos:
+fr: un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix.
+A: Danach geht es regelmäßig weiter, bis zur Siebzig. Da wird es kurios. Siebzig heißt soixante-dix, also wörtlich sechzig-zehn.
+fr: soixante, soixante-dix, soixante et onze.
+B: Sechzig, sechzig-zehn, sechzig-und-elf. Und achtzig?
+A: Achtzig heißt quatre-vingts, also vier mal zwanzig. Und neunzig ist quatre-vingt-dix, vier mal zwanzig plus zehn.
+fr: quatre-vingts, quatre-vingt-dix, quatre-vingt-dix-neuf.
+A: Neunundneunzig ist also vier-zwanzig-zehn-neun. In Belgien und der Schweiz sagt man übrigens einfacher septante und nonante.
+B: Wie frage ich nach der Uhrzeit?
+A: Mit: Quelle heure est-il? Und die Antwort nutzt heure, Stunde:
+fr: Quelle heure est-il ? Il est trois heures et demie.
+A: Wie spät ist es? Es ist halb vier, wörtlich: drei Uhr und halb. Achtung: Im Deutschen sagen wir halb vier, im Französischen drei und halb.
+B: Und die Wochentage?
+A: Die Wochentage schreibt man klein, ohne Artikel, wenn ein bestimmter Tag gemeint ist:
+fr: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.
+A: Montag bis Sonntag. Mit Artikel, le lundi, heißt es dagegen: montags, also jeden Montag.
+fr: Je travaille le lundi. On se voit lundi.
+A: Ich arbeite montags. Wir sehen uns am Montag.
+
+# Typische Stolperfallen
+B: Was machen Deutschsprachige am häufigsten falsch?
+A: Erstens die falschen Freunde. Das sind Wörter, die ähnlich aussehen, aber etwas anderes bedeuten. Zum Beispiel la cave: Das ist kein Café, sondern der Keller. Und le collège ist keine Universität, sondern eine Mittelschule.
+B: Gut zu wissen. Was noch?
+A: Zweitens: Wir sprechen gerne die Endungen mit. Sag also nicht „il-s parl-ent“, sondern einfach „il parl“. Drittens: Wir vergessen den Artikel. Im Französischen steht vor fast jedem Nomen einer, auch bei allgemeinen Aussagen: J'aime le café, ich mag Kaffee, wörtlich: ich mag den Kaffee.
+fr: J'aime le café. Je déteste la pluie.
+A: Ich mag Kaffee, ich hasse Regen.
+B: Und das Duzen?
+A: Viertens, genau: Viele Deutsche duzen zu schnell. In Frankreich wartet man oft, bis einem das Du angeboten wird. Und fünftens: Vergiss im Laden nicht das Bonjour. Wer ohne Gruß direkt fragt, wirkt schnell unhöflich.
+B: Eine Sache noch: Wie sage ich, dass ich etwas nicht verstanden habe, ohne komplett zu verzweifeln?
+A: Dafür gibt es zwei Rettungssätze, die du sofort lernen solltest:
+fr: Pardon, vous pouvez répéter ? Plus lentement, s'il vous plaît.
+A: Entschuldigung, können Sie das wiederholen? Langsamer, bitte. Damit kommst du durch fast jede Situation.
+
+# Zusammenfassung und Lerntipps
+B: Fassen wir zusammen. Was sind die wichtigsten Punkte?
+A: Erstens: Endkonsonanten sind meist stumm, und Wörter werden durch die Bindung zusammengezogen. Hör deshalb viel zu.
+A: Zweitens: Die Wortstellung ist Subjekt, Verb, Objekt, auch im Nebensatz.
+A: Drittens: Jedes Nomen ist männlich oder weiblich. Lerne Wörter immer mit le oder la.
+A: Viertens: Adjektive stehen meistens hinter dem Nomen, ein paar kurze davor.
+A: Fünftens: Die Verben auf e r sind regelmäßig und klingen in vielen Formen gleich. Lerne être, avoir, aller und faire auswendig.
+A: Sechstens: Fragen gehen mit hoher Stimme, mit est-ce que oder mit Umstellung. Verneinen mit ne und pas.
+A: Und siebtens: Immer grüßen. Bonjour öffnet in Frankreich viele Türen.
+B: Hast du noch einen Tipp, wie man am besten dranbleibt?
+A: Lieber jeden Tag zehn Minuten als einmal pro Woche zwei Stunden. Sprich die Sätze laut nach, auch wenn es sich am Anfang komisch anfühlt. Und hör französische Musik oder Podcasts, auch wenn du noch nicht alles verstehst. Dein Ohr gewöhnt sich an die Melodie.
+fr: Merci, Mia !
+fr: De rien, Jonas. À bientôt !
+A: Bis bald und viel Spaß beim Lernen mit Wortweise!

@@ -1,0 +1,29 @@
+WORTWEISE – So kommt die App online (GitHub Pages, kostenlos)
+
+1. Auf github.com anmelden und oben rechts auf "+" > "New repository" klicken.
+   Name: wortweise   ·   Sichtbarkeit: Public   ·   "Create repository".
+2. Im neuen Repository auf "uploading an existing file" klicken.
+3. Den INHALT dieses ZIP-Ordners hineinziehen (index.html, den Ordner "app" und diese Datei),
+   nicht den Ordner selbst. Unten auf "Commit changes" klicken.
+4. Im Repository: Settings > Pages > "Deploy from a branch" > Branch "main", Ordner "/ (root)" > Save.
+5. Nach 1–2 Minuten ist die Seite erreichbar unter:
+   https://DEIN-NAME.github.io/wortweise/        (Startseite)
+   https://DEIN-NAME.github.io/wortweise/app/    (die App)
+
+Installieren:
+- iPad/iPhone: in Safari öffnen > Teilen > "Zum Home-Bildschirm"
+- Android: in Chrome öffnen > Menü ⋮ > "App installieren"
+- Windows: in Chrome oder Edge öffnen > Installieren-Symbol in der Adressleiste
+
+Updates einspielen:
+- Geänderte Dateien einfach erneut hochladen (gleiche Namen überschreiben).
+- In app/sw.js die Zeile  const VERSION = "wortweise-v1";  auf v2, v3 … erhöhen,
+  damit installierte Apps die neue Version laden.
+
+Gut zu wissen:
+- Der Fortschritt wird auf dem jeweiligen Gerät gespeichert. Über "Sicherung" auf der
+  Startseite der App kannst du ihn exportieren und auf einem anderen Gerät importieren.
+- Die Aussprache kommt von der Sprachausgabe des Geräts. Für Chinesisch, Arabisch,
+  Japanisch usw. muss eventuell die passende Stimme in den Geräte-Einstellungen
+  installiert sein (iPad: Einstellungen > Bedienungshilfen > Gesprochene Inhalte > Stimmen).
+- "Gespräch üben" mit Claude gibt es nur in der Version innerhalb von Claude.

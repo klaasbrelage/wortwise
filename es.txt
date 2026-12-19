@@ -1,0 +1,209 @@
+# Willkommen im Spanischen
+A: Hallo und herzlich willkommen beim Wortweise-Podcast! Ich bin Mia.
+B: Und ich bin Jonas. Ich war letztes Jahr in Spanien im Urlaub und konnte nicht viel mehr als „hola“ und „gracias“. Das soll sich ändern.
+A: Dann bist du hier genau richtig. Heute gehen wir in Ruhe durch, wie Spanisch funktioniert: Aussprache, Satzbau, Verben, die zwei Wörter für sein, Fragen und Verneinung, und am Ende ein paar Szenen aus dem Alltag.
+B: Wo spricht man überall Spanisch?
+A: In Spanien natürlich, und in fast ganz Mittel- und Südamerika, zum Beispiel in Mexiko, Kolumbien, Argentinien, Peru und Chile. Auch in den USA sprechen viele Millionen Menschen Spanisch. Als Muttersprache sind es rund fünfhundert Millionen, damit gehört Spanisch zu den größten Sprachen der Welt.
+B: Gibt es große Unterschiede zwischen Spanien und Lateinamerika?
+A: Ein paar, vor allem bei der Aussprache und bei einzelnen Wörtern, ähnlich wie zwischen Deutschland, Österreich und der Schweiz. Man versteht sich aber problemlos. In der App lernst du das Spanisch aus Spanien, und ich sage dir, wo Lateinamerika anders ist.
+B: Und was ist für uns leicht, was schwer?
+A: Leicht ist die Aussprache, denn man spricht fast alles so, wie man es schreibt. Wer die Regeln einmal kennt, kann jedes Wort vorlesen. Schwieriger sind die vielen Verbformen und der Unterschied zwischen den zwei Verben für „sein“. Aber keine Sorge, wir gehen beides Schritt für Schritt durch.
+
+# Wie Spanisch klingt
+A: Fangen wir mit den Vokalen an. Spanisch hat nur fünf: a, e, i, o, u. Und sie klingen immer gleich, kurz und klar, nie verschluckt.
+es: casa, mesa, vino, todo, uno.
+B: Das klingt fast wie Deutsch.
+A: Ja, die Vokale sind für uns sehr angenehm. Jetzt ein paar Konsonanten, die anders sind. Das h wird nie gesprochen.
+es: hola, hotel, hasta mañana.
+A: Hola klingt also wie „ola“. Das j klingt wie das ch in „Bach“. Das gilt auch für g vor e und i.
+es: Juan, jamón, gente, Argentina.
+B: Und das doppelte l?
+A: Ll und y klingen in den meisten Gegenden wie ein deutsches j, in Argentinien eher wie „sch“.
+es: me llamo, la calle, yo.
+A: Das ñ mit der Welle obendrauf klingt wie „nj“, wie in „Cognac“.
+es: España, mañana, el niño.
+B: Und das berühmte rollende r?
+A: Ein einfaches r zwischen Vokalen ist nur ein kurzer Zungenschlag, ähnlich wie das tt im amerikanischen „better“. Am Wortanfang und beim doppelten rr wird die Zunge kräftig gerollt.
+es: pero, perro. caro, carro. el restaurante.
+A: Pero heißt aber, perro heißt Hund. Caro heißt teuer, carro heißt Wagen. Der Unterschied ist also wichtig.
+B: Ich habe gehört, dass Spanier lispeln.
+A: Das ist kein Lispeln, sondern eine Regel. In weiten Teilen Spaniens spricht man z und c vor e und i wie das englische th in „think“. In Lateinamerika und in Teilen Südspaniens klingt es wie ein s.
+es: gracias, cerveza, zapato.
+A: Beides ist richtig. Wichtig ist noch das v: Es klingt im Spanischen wie ein b, ganz weich.
+es: vino, vivir, Valencia.
+B: Und die Akzente auf manchen Wörtern?
+A: Die zeigen die Betonung. Ohne Akzent gilt: Endet ein Wort auf Vokal, n oder s, betont man die vorletzte Silbe. Sonst die letzte. Steht ein Akzent, wird genau diese Silbe betont.
+es: casa, hablan, hotel, Madrid, café, autobús.
+A: Casa, hablan auf der vorletzten. Hotel, Madrid auf der letzten. Café und autobús betont man dort, wo der Akzent steht.
+
+# Der Grundbau des Satzes
+B: Jetzt zum Satzbau.
+A: Die Grundreihenfolge ist Subjekt, Verb, Objekt.
+es: Ana bebe café.
+A: Ana trinkt Kaffee. Jetzt kommt eine Besonderheit: Die Pronomen ich, du, er lässt man meist weg, weil die Verbendung schon zeigt, wer gemeint ist.
+es: Hablo alemán. Vivo en Berlín.
+A: Wörtlich: Spreche Deutsch. Wohne in Berlin. Das o am Ende zeigt: ich. Yo, also ich, sagt man nur, wenn man es betonen will.
+B: Wie ist es mit dem Geschlecht?
+A: Jedes Nomen ist männlich oder weiblich. Männlich mit el, weiblich mit la. Oft verrät es die Endung: o ist meistens männlich, a meistens weiblich.
+es: el libro, la casa, el amigo, la amiga.
+A: In der Mehrzahl wird el zu los und la zu las, und das Nomen bekommt ein s, nach einem Konsonanten es.
+es: los libros, las casas, el hotel, los hoteles.
+B: Und ein, eine?
+A: Un und una.
+es: un café, una cerveza.
+B: Gibt es Ausnahmen bei den Endungen?
+A: Ein paar. El día, der Tag, ist männlich, obwohl es auf a endet. La mano, die Hand, ist weiblich. Wörter auf ción sind immer weiblich, wie la estación, der Bahnhof.
+es: el día, la mano, la estación.
+A: Die Adjektive stehen meist hinter dem Nomen und passen sich an Geschlecht und Zahl an.
+es: un coche rojo, una casa roja, dos casas rojas.
+A: Ein rotes Auto, ein rotes Haus, zwei rote Häuser. Adjektive auf e, wie grande, bleiben bei männlich und weiblich gleich.
+es: un hotel grande, una ciudad grande.
+
+# Die Verben
+B: Jetzt kommen die gefürchteten Verben.
+A: Halb so wild. Es gibt drei Gruppen, je nach Endung der Grundform: ar, er und ir. Nehmen wir hablar, sprechen.
+es: hablo, hablas, habla, hablamos, habláis, hablan.
+A: Ich spreche, du sprichst, er, sie oder es spricht, wir sprechen, ihr sprecht, sie sprechen. Die Endungen sind o, as, a, amos, áis, an.
+B: Und die anderen Gruppen?
+A: Die er-Verben wie comer, essen, haben fast die gleichen Endungen, nur mit e statt a:
+es: como, comes, come, comemos, coméis, comen.
+A: Und die ir-Verben wie vivir, wohnen, sind fast genauso wie die er-Verben.
+es: vivo, vives, vive, vivimos, vivís, viven.
+B: Das ist ja ein ziemlich logisches System.
+A: Ist es. Und es gibt natürlich unregelmäßige Verben, die man auswendig lernt. Die wichtigsten sind tener, haben, und ir, gehen oder fahren.
+es: tengo, tienes, tiene. voy, vas, va.
+A: Ich habe, du hast, er hat. Ich gehe, du gehst, er geht. Viele Dinge, die wir mit sein sagen, sagt man im Spanischen mit tener:
+es: Tengo hambre. Tengo veinte años.
+A: Ich habe Hunger. Ich habe zwanzig Jahre, also ich bin zwanzig.
+B: Und das „es gibt“?
+A: Das heißt hay, gesprochen wie „ai“. Sehr praktisch, weil es sich nie verändert.
+es: ¿Hay un hotel aquí? Hay muchos restaurantes.
+A: Gibt es hier ein Hotel? Es gibt viele Restaurants.
+
+# Ser und estar
+B: Jetzt das Thema, vor dem alle Angst haben: zwei Verben für sein.
+A: Ser und estar. Die Faustregel: Ser beschreibt, was etwas ist, also Identität, Herkunft, Beruf und dauerhafte Eigenschaften. Estar beschreibt, wie oder wo etwas gerade ist, also Zustand und Ort.
+es: Soy Jonas. Soy de Alemania. Soy estudiante.
+A: Ich bin Jonas, ich bin aus Deutschland, ich bin Student. Das ist alles ser.
+es: Estoy bien. Estoy cansado. La estación está cerca.
+A: Mir geht es gut, ich bin müde, der Bahnhof ist in der Nähe. Das ist alles estar: Zustand und Ort.
+B: Und wenn ich mich vertue?
+A: Dann versteht man dich trotzdem meistens. Manchmal ändert sich aber die Bedeutung. Es aburrido heißt: Er ist langweilig. Está aburrido heißt: Er langweilt sich gerade.
+es: Es aburrido. Está aburrido.
+A: Hier die Formen zum Mitsprechen. Ser:
+es: soy, eres, es, somos, sois, son.
+A: Und estar:
+es: estoy, estás, está, estamos, estáis, están.
+
+# Vergangenheit und Zukunft
+B: Wie spreche ich über die Zukunft?
+A: Am einfachsten mit ir a, also „gehen zu“, plus Grundform. Ganz wie das englische „going to“.
+es: Voy a comer. Mañana vamos a visitar el museo.
+A: Ich werde essen. Morgen besuchen wir das Museum. Damit kommst du am Anfang sehr weit.
+B: Und die Vergangenheit?
+A: Spanisch hat mehrere Vergangenheitsformen. Für den Anfang reichen zwei. Das Perfekt funktioniert wie im Deutschen, mit haber, haben, plus Partizip. Das Partizip endet auf ado oder ido.
+es: He comido. Hemos hablado.
+A: Ich habe gegessen, wir haben gesprochen. In Spanien benutzt man das für alles, was heute oder in einem noch laufenden Zeitraum passiert ist.
+A: Für abgeschlossene Zeitpunkte wie gestern oder letztes Jahr nimmt man das indefinido, eine eigene einfache Form:
+es: Ayer comí paella. El año pasado viajé a México.
+A: Gestern habe ich Paella gegessen. Letztes Jahr bin ich nach Mexiko gereist. In Lateinamerika nimmt man diese Form auch für vieles, wofür man in Spanien das Perfekt nimmt.
+B: Das lerne ich dann Schritt für Schritt.
+A: Genau. Für den Anfang: ir a für die Zukunft, he plus Partizip für die Vergangenheit, und du bist gut unterwegs.
+
+# Fragen, Verneinen, höflich sein
+B: Wie stelle ich Fragen?
+A: Ganz einfach: Die Stimme geht am Ende hoch, die Wortstellung kann gleich bleiben. Geschrieben setzt man ein umgedrehtes Fragezeichen an den Anfang und ein normales ans Ende.
+es: ¿Hablas alemán? ¿Está lejos?
+A: Fragewörter tragen immer einen Akzent:
+es: ¿Dónde? ¿Cuándo? ¿Cómo? ¿Qué? ¿Cuánto? ¿Por qué?
+A: Wo, wann, wie, was, wie viel, warum.
+es: ¿Dónde está el baño? ¿Cuánto cuesta? ¿Cómo te llamas?
+B: Und verneinen?
+A: No vor das Verb. Fertig.
+es: No entiendo. No tengo tiempo.
+A: Ich verstehe nicht. Ich habe keine Zeit. Und jetzt etwas, das für uns seltsam klingt: Im Spanischen ist die doppelte Verneinung richtig.
+es: No tengo nada. No voy nunca.
+A: Wörtlich: Ich habe nicht nichts. Ich gehe nicht nie. Gemeint ist: Ich habe nichts, ich gehe nie dahin.
+B: Und mit wem duze ich, wen sieze ich?
+A: Tú ist du. In Spanien duzt man sehr schnell, auch Fremde im Alltag. Usted ist Sie, für ältere Menschen und förmliche Situationen. Usted benutzt die Verbform von er und sie.
+es: ¿Cómo estás? ¿Cómo está usted?
+A: Wie geht es dir? Wie geht es Ihnen? In vielen Ländern Lateinamerikas siezt man häufiger. Und für ihr sagt man in Lateinamerika fast immer ustedes.
+B: Was muss ich sonst noch wissen?
+A: Ein ganz wichtiges Verb ist gustar, gefallen. Man sagt nicht „ich mag Kaffee“, sondern „mir gefällt der Kaffee“.
+es: Me gusta el café. Me gustan los gatos.
+A: Mir gefällt der Kaffee, mir gefallen die Katzen. Das Verb richtet sich nach dem, was gefällt. Und wenn dir etwas gefällt, wechselt nur das kleine Wort vorne: me, te, le.
+es: ¿Te gusta? Sí, me gusta mucho.
+
+# Im Alltag
+B: Zeit für ein paar Szenen.
+A: Erste Szene: Kennenlernen.
+es: ¡Hola! Me llamo Jonas. ¿Y tú?
+es: Yo soy Mia. ¡Encantada!
+es: ¿De dónde eres? Soy de Alemania, de Múnich.
+A: Hallo, ich heiße Jonas, und du? Ich bin Mia, freut mich. Encantada mit a, weil Mia eine Frau ist. Jonas würde encantado sagen. Woher kommst du? Aus Deutschland, aus München.
+B: Zweite Szene: Wegbeschreibung.
+es: Perdón, ¿dónde está la estación?
+es: Siga todo recto y gire a la derecha en el semáforo. Está a cinco minutos a pie.
+A: Entschuldigung, wo ist der Bahnhof? Gehen Sie geradeaus und an der Ampel rechts. Es sind fünf Minuten zu Fuß. Siga und gire sind höfliche Aufforderungen in der usted-Form.
+B: Und im Restaurant?
+es: Buenas tardes. Quisiera una mesa para dos, por favor.
+es: Para mí, una paella y una cerveza.
+es: La cuenta, por favor. ¿Puedo pagar con tarjeta?
+A: Guten Tag, ich hätte gern einen Tisch für zwei. Für mich eine Paella und ein Bier. Die Rechnung, bitte. Kann ich mit Karte zahlen? Buenas tardes sagt man übrigens nachmittags und am frühen Abend.
+
+# Typische Stolperfallen
+B: Was machen Deutschsprachige oft falsch?
+A: Erstens: Das Pronomen immer mitsagen, also „yo hablo, yo vivo, yo quiero“. Das ist nicht falsch, klingt aber umständlich.
+A: Zweitens: ser und estar verwechseln. Merk dir: Wo etwas ist und wie es einem geht, ist estar.
+A: Drittens: falsche Freunde. Embarazada heißt nicht verlegen, sondern schwanger. Constipado heißt in Spanien erkältet, nicht verstopft. Und éxito heißt Erfolg, nicht Ausgang. Der Ausgang heißt salida.
+es: salida, entrada.
+B: Gut, dass ich das jetzt weiß.
+A: Viertens: Das v hart wie ein deutsches w aussprechen. Und fünftens: Bei gustar das Verb nach der Person richten statt nach der Sache.
+B: Und wenn ich etwas nicht verstanden habe?
+es: Perdón, ¿puede repetir? Más despacio, por favor.
+A: Entschuldigung, können Sie das wiederholen? Langsamer, bitte.
+
+# Zahlen, Uhrzeit und Tage
+B: Wie funktionieren die Zahlen?
+A: Bis fünfzehn muss man sie lernen, danach wird es regelmäßig.
+es: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez.
+A: Ab sechzehn setzt man zusammen, bis neunundzwanzig sogar in einem Wort: dieciséis, also zehn-und-sechs.
+es: dieciséis, veintiuno, treinta y cinco, cien.
+A: Sechzehn, einundzwanzig, fünfunddreißig, hundert. Wie im Englischen kommt der Zehner zuerst.
+B: Und die Uhrzeit?
+A: Man fragt: Qué hora es? Und antwortet mit es la una für ein Uhr, und son las für alle anderen Stunden, weil sie Mehrzahl sind.
+es: ¿Qué hora es? Es la una. Son las tres y media.
+A: Wie spät ist es? Es ist ein Uhr. Es ist halb vier, wörtlich: Es sind die drei und halb. Also wie im Französischen: drei und halb, nicht halb vier.
+es: Son las cinco menos cuarto.
+A: Es ist Viertel vor fünf, wörtlich: die fünf weniger Viertel.
+B: Und die Tage?
+A: Die Wochentage schreibt man klein. Mit Artikel bedeutet es „am“:
+es: el lunes, el viernes, el domingo.
+A: Am Montag, am Freitag, am Sonntag. Los lunes in der Mehrzahl heißt montags. Und noch etwas Kulturelles: In Spanien isst man spät. Mittagessen um zwei, Abendessen oft um neun oder zehn. Deshalb sagt man auch noch um sieben Uhr abends buenas tardes.
+
+# Kleine Wörter mit großer Wirkung
+B: Gibt es Präpositionen, die man unbedingt kennen muss?
+A: Ja, vor allem a, en und de. A heißt nach oder zu, für die Richtung. En heißt in oder an, für den Ort. De heißt von oder aus.
+es: Voy a Madrid. Estoy en Madrid. Soy de Madrid.
+A: Ich fahre nach Madrid. Ich bin in Madrid. Ich bin aus Madrid. Und zwei Verschmelzungen musst du kennen: a und el wird zu al, de und el wird zu del.
+es: Voy al museo. La estación está al lado del hotel.
+A: Ich gehe ins Museum. Der Bahnhof ist neben dem Hotel.
+B: Und por und para? Die verwechsle ich immer.
+A: Da bist du nicht allein. Die einfachste Faustregel: Para zeigt ein Ziel oder einen Zweck, por einen Grund, einen Weg oder einen Tausch.
+es: Este regalo es para ti. Gracias por todo. Paseamos por la ciudad.
+A: Dieses Geschenk ist für dich, das Ziel. Danke für alles, der Grund. Wir spazieren durch die Stadt, der Weg. Am Anfang reicht es, die häufigen Wendungen als Ganzes zu lernen: por favor, gracias por, para mí.
+
+# Zusammenfassung und Lerntipps
+B: Fassen wir zusammen.
+A: Erstens: Fünf klare Vokale, und man spricht fast alles, wie man es schreibt. Das h ist stumm, j klingt wie ch in Bach.
+A: Zweitens: Subjekt, Verb, Objekt, und das Pronomen fällt meistens weg.
+A: Drittens: El für männlich, la für weiblich, Adjektive dahinter und angepasst.
+A: Viertens: Drei Verbgruppen auf ar, er und ir mit logischen Endungen.
+A: Fünftens: Ser für was etwas ist, estar für wie und wo.
+A: Sechstens: Zukunft mit ir a, Fragen mit hoher Stimme, Verneinung mit no.
+A: Und siebtens: Me gusta heißt „mir gefällt“.
+B: Und dein Lerntipp?
+A: Spanisch hat eine riesige Musik- und Serienwelt. Hör Musik mit Texten, schau Serien mit spanischen Untertiteln, und sprich laut nach. Die Aussprache ist so regelmäßig, dass du sehr schnell gut klingst.
+es: ¡Muchas gracias, Mia!
+es: ¡De nada, Jonas! ¡Hasta pronto!
+A: Bis bald und viel Spaß mit Wortweise!

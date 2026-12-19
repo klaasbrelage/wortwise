@@ -1,0 +1,2332 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wortweise</title>
+<meta name="claude:search" content="Wortweise ist eine werbefreie Sprachlern-App mit deutschen Erklärungen für neun Sprachen, von Englisch und Französisch bis Chinesisch, Arabisch und Japanisch. Man übt Wörter mit Karteikarten, Auswahl, Tippen und Hören, baut Sätze aus Wort-Kacheln, lernt fremde Schriften, hört einen Hörkurs und lange Podcast-Folgen und führt gesprochene Übungsgespräche mit einem KI-Partner. Farbige Begrüßungswörter zeigen die Sprachen; ähnlich einem Vokabeltrainer, ohne Streaks und Erinnerungen.">
+<meta name="theme-color" content="#1f57c3">
+<meta name="description" content="Wortweise: werbefreie Sprachlern-App für neun Sprachen mit deutschen Erklärungen.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Wortweise">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Noto+Sans:wght@400;600&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111317);--ink:light-dark(#15171c,#eef0f3);--soft:light-dark(#5d6470,#a3aab5);--line:light-dark(#e3e6eb,#2a2e36);--card:light-dark(#f5f6f8,#1a1d23);--a:#1f57c3;--ok:light-dark(#0a7d4f,#4fd19a);--bad:light-dark(#c42b1c,#ff7a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans","PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans","Yu Gothic","Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;margin:0}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,4vw,env(safe-area-inset-left,0px));padding-right:max(16px,4vw,env(safe-area-inset-right,0px))}
+[dir=rtl],.ar{font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI",serif}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
+.brand{font:800 22px/1 Outfit,sans-serif;letter-spacing:-.01em;background:none;border:0;padding:8px 0}
+.brand b{color:var(--a)}
+.sync{margin-left:auto;font-size:13px;color:var(--soft)}
+</style>
+<header class="top"><div class="wrap">
+  <button class="brand" id="toHome" aria-label="Zur Startseite">Wort<b>weise</b></button>
+  <span class="sync" id="sync">Fortschritt: auf diesem Gerät</span>
+</div></header>
+
+<!-- ============ START ============ -->
+<style>
+#home .intro{padding-top:clamp(28px,5vw,56px);padding-bottom:20px}
+#home h1{font-size:clamp(36px,6vw,52px);max-width:16ch}
+#home .intro p{color:var(--soft);max-width:60ch;margin:14px 0 0}
+.langs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px;padding-bottom:48px}
+.tile{--a:#555;display:flex;flex-direction:column;gap:6px;text-align:start;background:var(--card);border:0;border-radius:18px;padding:22px 22px 18px;min-height:190px;position:relative;overflow:hidden}
+.tile::after{content:"";position:absolute;inset:auto -30px -60px auto;width:170px;height:170px;border-radius:50%;background:var(--a);opacity:.13}
+.tile .hello{font:800 clamp(40px,6vw,56px)/1 Outfit,"Noto Naskh Arabic","PingFang SC",sans-serif;color:var(--a);margin-bottom:auto}
+.tile .hello.ar{font-family:"Noto Naskh Arabic",serif;font-weight:700}
+.tile .nm{font-weight:600;font-size:17px}
+.tile .meta{font-size:14px;color:var(--soft)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--a);border-radius:3px}
+.tile:hover{outline:2px solid var(--a)}
+</style>
+<main id="home">
+  <div class="wrap intro">
+    <h1>Neun Sprachen, null Werbung.</h1>
+    <p>Alltagswortschatz für Anfänger, mit Aussprache. Wiederholt wird, was du gerade vergisst. Keine Streaks, keine Erinnerungen, keine Abos: Die App meldet sich nie von selbst.</p>
+  </div>
+  <div class="wrap langs" id="langs"></div>
+  <style>
+  .backup{padding-bottom:48px}
+  .backup .box{background:var(--card);border-radius:18px;padding:20px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+  .backup h3{font-size:20px;margin:0 0 4px}
+  .backup p{margin:0;color:var(--soft);font-size:15px;max-width:60ch}
+  .backup .btns{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+  .backup label.btn{display:inline-flex;align-items:center;cursor:pointer}
+  </style>
+  <div class="wrap backup">
+    <div class="box">
+      <div><h3>Sicherung</h3><p id="bkMsg">Dein Fortschritt wird nur auf diesem Gerät gespeichert. Exportiere ihn ab und zu, um ihn zu sichern oder auf ein anderes Gerät zu übertragen.</p></div>
+      <div class="btns">
+        <button class="btn" id="bkOut">Fortschritt exportieren</button>
+        <label class="btn" for="bkIn">Importieren</label>
+        <input type="file" id="bkIn" accept="application/json,.json" hidden>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ============ SPRACHE ============ -->
+<style>
+#lang .head{padding-top:28px;padding-bottom:18px;display:flex;flex-wrap:wrap;align-items:end;gap:16px 28px}
+#lang h2{font-size:clamp(34px,5vw,48px);color:var(--a)}
+#lang .native{font-size:20px;color:var(--soft)}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;padding:6px 0 20px}
+.stats div{font-size:14px;color:var(--soft)}
+.stats b{display:block;font:700 30px/1.1 Outfit,sans-serif;color:var(--ink)}
+.stats .due b{color:var(--a)}
+.go{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.btn{min-height:48px;padding:10px 22px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:600}
+.btn.pri{background:var(--a);border-color:var(--a);color:#fff;font-size:18px;padding:12px 28px}
+.btn.pri:disabled{opacity:.45;cursor:default}
+.hint{font-size:14px;color:var(--soft)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px;padding:26px 0 56px}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+.cols h3{font-size:22px;margin-bottom:12px}
+.sbox{background:var(--card);border-radius:18px;padding:20px;margin-bottom:26px}
+.sbox .pri{font-size:17px}
+.abox{border:2px solid var(--a)}
+.cbox{background:color-mix(in srgb,var(--a) 10%,var(--card))}
+.cbox select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:4px 8px;font-size:16px}
+.cbox .brow .pri{margin-left:0}
+.cbox details{margin-top:12px}
+.cbox summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.clines{max-height:320px;overflow:auto;display:grid;gap:4px;padding-right:4px}
+.cl{background:none;border:0;border-radius:10px;text-align:start;padding:8px 10px;font-size:15px;line-height:1.45;color:var(--soft)}
+.cl.ex{color:var(--a);font-size:20px;font-weight:600}
+.cl.now{background:var(--bg);color:var(--ink);box-shadow:inset 3px 0 0 var(--a)}
+.cl.ex.now{color:var(--a)}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chip{min-height:44px;border-radius:22px;border:1px solid var(--line);background:none;padding:8px 14px;font-size:15px;display:inline-flex;gap:8px;align-items:center}
+.chip[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#fff}
+.chip small{opacity:.8}
+.set{display:grid;gap:14px}
+.set label{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px}
+.set select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:6px 10px;font-size:16px;max-width:60%}
+.set input[type=checkbox]{width:22px;height:22px;accent-color:var(--a)}
+.modes{display:flex;flex-wrap:wrap;gap:8px}
+.danger{margin-top:20px;font-size:14px}
+.danger button{background:none;border:0;color:var(--bad);text-decoration:underline;padding:10px 0;min-height:44px}
+.confirm{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:6px}
+.search{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:8px 14px;font-size:16px;margin-bottom:10px}
+.list{display:grid;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.2fr) 70px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.row .t{font-weight:600}
+.row .r{font-size:13px;color:var(--soft);display:block;font-weight:400}
+.row .st{font-size:13px;color:var(--soft);text-align:end}
+.row .st.on{color:var(--a);font-weight:600}
+.play{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;display:grid;place-items:center}
+.play svg{width:16px;height:16px;fill:var(--a)}
+@media(max-width:520px){.row{grid-template-columns:44px minmax(0,1fr) 58px}.row .de{grid-column:2;grid-row:2;font-size:14px;color:var(--soft)}}
+</style>
+<main id="lang" hidden>
+  <div class="wrap">
+    <div class="head">
+      <div><h2 id="lName"></h2><div class="native" id="lNative"></div></div>
+    </div>
+    <div class="stats" id="lStats"></div>
+    <div class="go">
+      <button class="btn pri" id="start">Lernen</button>
+      <span class="hint" id="startHint"></span>
+      <button class="btn" id="startS2">Sätze üben</button>
+    </div>
+    <div class="cols">
+      <section>
+        <div class="sbox tbox" id="tBox" hidden>
+          <h3>Gespräch üben</h3>
+          <p class="hint" style="margin:0 0 12px">Sprich mit Claude wie mit einem echten Menschen: im Café, nach dem Weg fragen, beim Kennenlernen. Antworten werden vorgelesen, Fehler freundlich korrigiert.</p>
+          <button class="btn pri" id="openTalk">Gespräch starten</button>
+        </div>
+        <div class="sbox pbox" id="pbox">
+          <h3 id="pbTitle">Podcast</h3>
+          <p class="hint" id="pbMeta" style="margin:0 0 12px"></p>
+          <button class="btn pri" id="openPod">Folge anhören</button>
+        </div>
+        <div class="sbox cbox">
+          <h3 id="cTitle">Hörkurs</h3>
+          <p class="hint" id="cMeta" style="margin:0 0 12px"></p>
+          <div class="brow" style="margin:0">
+            <button class="btn pri" id="cplay">Abspielen</button>
+            <button class="btn" id="cstop" hidden>Stopp</button>
+            <label class="hint" style="display:flex;gap:8px;align-items:center;margin-left:auto">Tempo
+              <select id="crate"><option value="0.8">langsam</option><option value="1" selected>normal</option><option value="1.2">schnell</option></select></label>
+          </div>
+          <details id="ctext"><summary>Text mitlesen</summary><div class="clines" id="clines"></div></details>
+        </div>
+        <div class="sbox abox" id="abox" hidden>
+          <h3 id="aTitle">Schrift & Satzbau</h3>
+          <p class="hint" id="aText" style="margin:0 0 12px"></p>
+          <div class="brow" style="margin:0"><button class="btn pri" id="openAbc">Schrift & Satzbau ansehen</button><button class="btn" id="startA2">Zeichen üben</button></div>
+        </div>
+        <div class="sbox">
+          <h3>Sätze bauen</h3>
+          <p class="hint" style="margin:0 0 12px">Einfache Sätze aus Wort-Kacheln zusammensetzen: begrüßen, nach Orten fragen, den Weg erklären.</p>
+          <div class="topics" id="stopics"></div>
+          <button class="btn pri" id="startS">Sätze üben</button>
+          <span class="hint" id="startSHint"></span>
+        </div>
+        <h3>Wort-Themen</h3>
+        <div class="topics" id="topics"></div>
+        <h3>Einstellungen</h3>
+        <div class="set">
+          <label>Richtung
+            <select id="dir"><option value="mix">Gemischt</option><option value="de">Deutsch → Fremdsprache</option><option value="fx">Fremdsprache → Deutsch</option></select>
+          </label>
+          <label>Neue Wörter pro Runde
+            <select id="newN"><option>5</option><option selected>8</option><option>12</option><option>20</option></select>
+          </label>
+          <label>Umschrift anzeigen (Pinyin, Kyrillisch, Arabisch, Japanisch)
+            <input type="checkbox" id="rom" checked>
+          </label>
+          <label>Aussprache automatisch abspielen
+            <input type="checkbox" id="auto" checked>
+          </label>
+          <div>
+            <div style="font-size:15px;margin-bottom:8px">Übungsarten</div>
+            <div class="modes" id="modes"></div>
+          </div>
+        </div>
+        <div class="danger">
+          <button id="reset">Fortschritt dieser Sprache zurücksetzen</button>
+          <div class="confirm" id="resetAsk" hidden>
+            <span>Wirklich alles für diese Sprache löschen?</span>
+            <button class="btn" id="resetYes">Ja, löschen</button>
+            <button class="btn" id="resetNo">Abbrechen</button>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="tabs"><button class="chip" data-tab="w" id="tabW">Alle Wörter</button><button class="chip" data-tab="s" id="tabS">Alle Sätze</button></div>
+        <input class="search" id="q" type="search" placeholder="Suchen, deutsch oder fremdsprachig" aria-label="Wörter und Sätze suchen">
+        <div class="list" id="list"></div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<!-- ============ ÜBEN ============ -->
+<style>
+#learn .wrap{max-width:760px}
+.ptop{display:flex;align-items:center;gap:14px;padding:18px 0}
+.ptop .bar{flex:1;height:8px}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;font-size:20px;line-height:1}
+.kind{font-size:14px;color:var(--soft);margin:8px 0 10px}
+.prompt{background:var(--card);border-radius:22px;padding:clamp(24px,5vw,44px) 22px;text-align:center;min-height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;position:relative}
+.prompt .w{font:700 clamp(30px,6vw,46px)/1.15 Outfit,"Noto Naskh Arabic","PingFang SC",sans-serif;overflow-wrap:anywhere}
+.prompt .w.ar{font-family:"Noto Naskh Arabic",serif;font-size:clamp(34px,7vw,52px)}
+.prompt .rom{color:var(--soft);font-size:18px}
+.prompt .note{font-size:14px;color:var(--soft)}
+.prompt .play{position:absolute;top:14px;right:14px;width:48px;height:48px}
+.prompt .back{border-top:1px dashed var(--line);margin-top:12px;padding-top:16px;width:100%}
+.answers{display:grid;gap:10px;margin-top:16px}
+.opt{min-height:56px;border-radius:14px;border:1px solid var(--line);background:var(--bg);text-align:start;padding:10px 16px;font-size:18px;display:flex;gap:12px;align-items:center}
+.opt .k{font-size:13px;color:var(--soft);width:18px}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.typed{display:flex;gap:10px;margin-top:16px}
+.typed input{flex:1;min-height:56px;border-radius:14px;border:2px solid var(--line);background:var(--bg);padding:10px 16px;font-size:20px}
+.fb{min-height:28px;margin:14px 0 0;font-weight:600}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--bad)}
+.rate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}
+.rate button{min-height:56px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
+.rate button small{font-weight:400;font-size:12px;color:var(--soft)}
+.rate button:last-child{background:var(--a);border-color:var(--a);color:#fff}
+.rate button:last-child small{color:#fff;opacity:.85}
+.next{margin-top:16px;width:100%}
+.keys{font-size:13px;color:var(--soft);margin-top:14px;text-align:center}
+@media (pointer:coarse){.keys{display:none}}
+.slots{min-height:70px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 4px;margin-top:14px;border-bottom:2px solid var(--line)}
+.bank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:16px 0 4px}
+.tileb{min-height:48px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);border-bottom-width:3px;background:var(--bg);font-size:19px;font-family:inherit}
+.slots .tileb{border-color:var(--a);color:var(--a)}
+.tileb:disabled{opacity:.25;cursor:default}
+.slots .tileb:disabled{opacity:1}
+.slots.ok .tileb{border-color:var(--ok);color:var(--ok)}
+.slots.no .tileb{border-color:var(--bad);color:var(--bad)}
+.slots.ar .tileb,.bank.ar .tileb{font-size:22px}
+.brow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.brow .pri{margin-left:auto}
+.done{text-align:center;padding:40px 0 60px}
+.done h2{font-size:clamp(32px,5vw,44px);color:var(--a);margin-bottom:12px}
+.done .stats{justify-content:center}
+</style>
+<main id="learn" hidden>
+  <div class="wrap">
+    <div class="ptop">
+      <button class="x" id="quit" aria-label="Runde beenden">×</button>
+      <div class="bar"><i id="pbar" style="width:0%"></i></div>
+      <span class="hint" id="pcount"></span>
+    </div>
+    <div id="stage"></div>
+    <div class="keys" id="keys">Tastatur: Leertaste = umdrehen · 1–4 = bewerten oder wählen · Enter = prüfen/weiter</div>
+  </div>
+</main>
+
+<style>
+#abc .wrap{padding-bottom:56px}
+#abc .head{padding-top:24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#abc h2{font-size:clamp(30px,5vw,44px);color:var(--a);margin:14px 0 10px}
+#abc .lead{max-width:70ch;font-size:17px;margin:0 0 18px}
+#abc h3{font-size:24px;margin:34px 0 8px}
+.letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.letter{background:var(--card);border:1px solid transparent;border-radius:16px;padding:14px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+.letter.sits{border-color:var(--a)}
+.letter .sym{font:700 40px/1.15 Outfit,"Noto Naskh Arabic","PingFang SC",sans-serif;color:var(--a)}
+.letter .sym .ar{font-family:"Noto Naskh Arabic",serif;font-size:46px}
+.letter b{font-size:17px}
+.letter small{font-size:13px;color:var(--soft);line-height:1.3}
+.letter .ex{font-size:14px}
+.forms{display:flex;gap:16px;justify-content:center;margin-top:8px}
+.forms span{display:flex;flex-direction:column;align-items:center}
+.forms b{font-size:32px;font-weight:500}
+.forms small{font-size:12px;color:var(--soft)}
+.forms.mini{gap:10px;margin:2px 0}
+.forms.mini i{font-style:normal;font-size:22px;color:var(--soft)}
+.tones{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-top:12px}
+.tone{background:var(--card);border:0;border-radius:16px;padding:14px;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+.tone svg{width:100%;max-width:140px;height:64px}
+.tone line{stroke:var(--line);stroke-width:1}
+.tone polyline{fill:none;stroke:var(--a);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.tone circle{fill:var(--a)}
+.tone b{font-size:26px;font-family:Outfit,sans-serif}
+.tone small{font-size:13px;color:var(--soft);line-height:1.3}
+.zz{font-size:30px;font-weight:700}
+.pin{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 18px;margin-top:10px}
+.pin div{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.pin b{min-width:56px;color:var(--a);font-size:18px}
+.parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:12px}
+.part{background:var(--card);border:0;border-radius:16px;padding:12px 16px;display:flex;gap:14px;align-items:center;text-align:start}
+.part .zz{font-size:44px;color:var(--a)}
+.part small{display:block;color:var(--soft)}
+.rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px;margin-top:12px}
+.rule{background:var(--card);border-radius:16px;padding:18px}
+.rule h4{font:700 19px/1.2 Outfit,sans-serif;margin:0 0 6px}
+.rule p{margin:0 0 12px;color:var(--soft);font-size:15px}
+.exm{display:flex;gap:12px;align-items:flex-start}
+.exm .big{font-size:26px;font-weight:600;color:var(--a)}
+.exm .big.ar{font-size:30px}
+.lit{font-size:14px;font-style:italic}
+.exw{font-size:24px;font-weight:600;color:var(--a);vertical-align:middle;margin:0 6px}
+</style>
+<style>
+.pbox{background:var(--a);color:#fff}
+.pbox .hint{color:#fff;opacity:.9}
+.pbox .btn.pri{background:#fff;color:var(--a);border-color:#fff}
+#pod .wrap{padding-bottom:120px}
+#pod .head{padding-top:24px}
+#pod h2{font-size:clamp(30px,5vw,46px);color:var(--a);margin:14px 0 6px}
+.pgrid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;margin-top:20px}
+@media(max-width:820px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.pchs{display:grid;gap:6px;align-content:start}
+.pch{display:flex;gap:12px;align-items:center;text-align:start;background:var(--card);border:1px solid transparent;border-radius:14px;padding:10px 12px;min-height:56px}
+.pch.on{border-color:var(--a)}
+.pch .n{width:30px;height:30px;border-radius:50%;background:var(--a);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.pch small{display:block;color:var(--soft);font-size:13px}
+#podText h3{font-size:24px;margin:0 0 12px}
+#podText{max-width:70ch}
+.pl{display:block;width:100%;background:none;border:0;border-radius:12px;text-align:start;padding:10px 12px;font-size:17px;line-height:1.55}
+.pl .who{display:block;font-size:13px;font-weight:700;margin-bottom:2px}
+.who.A{color:var(--a)}.who.B{color:var(--soft)}
+.pl.ex{font-size:22px;font-weight:600;color:var(--a);padding-left:24px}
+.pl.now{background:var(--card);box-shadow:inset 3px 0 0 var(--a)}
+.pbar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px max(16px,4vw) calc(10px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;z-index:5}
+.pbar .pri{min-width:130px}
+.pbar select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:4px 8px;font-size:16px}
+.pbar .now{flex:1 1 200px;font-size:14px;color:var(--soft)}
+</style>
+<main id="pod" hidden>
+  <div class="wrap">
+    <div class="head"><button class="btn" id="podBack">← Zurück</button></div>
+    <h2 id="podTitle"></h2>
+    <p class="hint" id="podMeta"></p>
+    <div class="pgrid">
+      <nav class="pchs" id="podChapters" aria-label="Kapitel"></nav>
+      <section id="podText" aria-live="off"></section>
+    </div>
+  </div>
+  <div class="pbar">
+    <button class="btn" id="podPrev" aria-label="Vorheriges Kapitel">⏮</button>
+    <button class="btn pri" id="podPlay">Abspielen</button>
+    <button class="btn" id="podNext" aria-label="Nächstes Kapitel">⏭</button>
+    <select id="podRate" aria-label="Tempo"><option value="0.85">langsam</option><option value="1" selected>normal</option><option value="1.15">schneller</option></select>
+    <span class="now" id="podNow"></span>
+  </div>
+</main>
+
+<style>
+.tbox{border:2px solid var(--a)}
+#talk .wrap{max-width:860px;display:flex;flex-direction:column;height:calc(100dvh - 65px);padding-top:14px;padding-bottom:10px}
+.thead{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#talk h2{font-size:clamp(24px,4vw,34px);color:var(--a);margin:10px 0 4px}
+.tscenes{display:flex;gap:8px;overflow-x:auto;padding:8px 0;scrollbar-width:thin}
+.tscenes .chip{flex:none}
+.topts{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--soft)}
+.topts select{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:4px 8px;font-size:16px}
+#chat{flex:1;overflow-y:auto;padding:14px 2px;display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:8px}
+.msg{display:flex;flex-direction:column;max-width:88%}
+.msg.ai{align-self:flex-start}.msg.me{align-self:flex-end;align-items:flex-end}
+.msg .b{border-radius:18px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start}
+.msg.ai .b{background:var(--card);border-bottom-left-radius:6px}
+.msg.me .b{background:var(--a);color:#fff;border-bottom-right-radius:6px;font-size:17px}
+.msg .tt{font-size:20px;font-weight:600;line-height:1.35}
+.msg .tt.ar{font-size:24px}
+.msg .rom{color:var(--soft);font-size:14px}
+.msg .de{font-size:14px;color:var(--soft);margin-top:4px;cursor:pointer}
+.msg .de.hid{text-decoration:underline;text-underline-offset:3px}
+.msg .play{flex:none;width:38px;height:38px}
+.fixn{font-size:14px;background:color-mix(in srgb,var(--a) 10%,var(--bg));border-radius:12px;padding:8px 12px;margin-top:6px;max-width:100%}
+.mini{border:0;background:none;width:28px;height:28px;vertical-align:middle}.mini svg{width:14px;height:14px;fill:var(--a)}
+.typing{gap:6px!important;padding:16px!important}
+.typing i{width:8px;height:8px;border-radius:50%;background:var(--soft);animation:tb 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tb{0%,60%,100%{opacity:.3}30%{opacity:1}}
+.terr{color:var(--bad);font-size:14px;text-align:center}
+.ideas{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 0 0}
+.idea{display:flex;flex-direction:column;align-items:flex-start;text-align:start;border:1px dashed var(--a);background:var(--bg);border-radius:14px;padding:8px 12px;font-size:16px}
+.idea small{color:var(--soft);font-size:13px}
+.tbar{display:flex;gap:8px;align-items:center;padding-top:10px}
+.tbar input{flex:1;min-height:52px;border-radius:26px;border:1px solid var(--line);background:var(--card);padding:8px 18px;font-size:17px}
+.micb{min-height:56px;border-radius:28px;border:0;background:var(--a);color:#fff;font-weight:700;padding:0 22px;display:flex;align-items:center;gap:8px;font-size:17px}
+.micb svg{width:22px;height:22px;fill:#fff}
+.micb.rec{background:var(--bad);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--bad) 25%,transparent)}}
+.micb:disabled{opacity:.5}
+.tfoot{display:flex;flex-wrap:wrap;gap:8px;padding-top:8px}
+.tfoot .chip{min-height:40px;font-size:14px}
+.fbx{background:var(--card);border-radius:16px;padding:16px;border:2px solid var(--a)}
+.fbx h4{margin:0 0 6px;font:700 18px Outfit,sans-serif}
+.fbx ul{margin:6px 0 10px;padding-left:20px}
+.fw{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:600px){
+  #talk .wrap{padding-top:8px}
+  #talkMeta{display:none}
+  #talk h2{font-size:22px;margin:6px 0 0}
+  .thead .btn{min-height:40px;padding:6px 14px}
+  .tfoot{flex-wrap:nowrap;overflow-x:auto}
+  .tfoot .chip{flex:none}
+  .ideas{max-height:30vh;overflow-y:auto}
+  .micb{padding:0 16px}
+  #tSend{padding:10px 12px}
+}
+</style>
+<main id="talk" hidden>
+  <div class="wrap">
+    <div class="thead"><button class="btn" id="talkBack">← Zurück</button><button class="btn" id="tNew">Neu starten</button></div>
+    <h2 id="talkTitle"></h2>
+    <p class="hint" id="talkMeta" style="margin:0">Wähle eine Situation. Tippe auf „Sprechen“, sag deinen Satz und tippe auf „Fertig – senden“.</p>
+    <div class="tscenes" id="tScenes" role="group" aria-label="Situation"></div>
+    <div class="topts">
+      <label>Niveau <select id="tLevel"><option value="a1">Anfänger</option><option value="a2">Etwas Erfahrung</option><option value="b1">Fortgeschritten</option></select></label>
+      <label id="tMeRow">Ich bin <select id="tMe"><option value="x">keine Angabe</option><option value="m">ein Mann</option><option value="f">eine Frau</option></select></label>
+    </div>
+    <div id="chat" aria-live="polite"></div>
+    <div class="ideas" id="ideas" hidden></div>
+    <form class="tbar" id="tForm" autocomplete="off">
+      <input id="tIn" placeholder="Tippen oder sprechen …" aria-label="Deine Antwort" autocapitalize="off" spellcheck="false">
+      <button class="btn" id="tSend" aria-label="Senden">Senden</button>
+      <button type="button" class="micb" id="tMic" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg><span>Sprechen</span></button>
+    </form>
+    <p class="hint" id="tNoMic" style="font-size:13px;margin:6px 0 0">Spracheingabe gibt es in Chrome oder Edge am Computer und in der Claude-Desktop-App. Hier kannst du tippen.</p>
+    <div class="tfoot">
+      <button class="chip" id="tHelp">Was kann ich sagen?</button>
+      <button class="chip" id="tFb">Beenden & Feedback</button>
+      <button class="chip" id="tDe" aria-pressed="false">Übersetzungen immer zeigen</button>
+      <button class="chip" id="tSlow" aria-pressed="false">Langsamer sprechen</button>
+    </div>
+  </div>
+</main>
+
+<main id="abc" hidden>
+  <div class="wrap">
+    <div class="head"><button class="btn" id="abcBack">← Zurück</button><button class="btn pri" id="startA">Üben</button><span class="hint" id="abcCount"></span></div>
+    <h2 id="abcTitle"></h2>
+    <p class="lead" id="abcIntro"></p>
+    <div id="abcBody"></div>
+  </div>
+</main>
+
+<script>
+{
+/* ---------------- Daten ----------------
+   Felder: Thema | Deutsch | Englisch | Französisch | Spanisch | Russisch | Russ. Umschrift | Chinesisch | Pinyin | Arabisch | Arab. Umschrift | Hinweis */
+const TOPICS = {
+  gruss: "Begrüßen & Höflichkeit", ich: "Sich vorstellen", zahl: "Zahlen", essen: "Essen & Trinken",
+  weg: "Unterwegs", zeit: "Zeit & Tage", fam: "Familie & Menschen", kauf: "Einkaufen"
+};
+const RAW = `
+gruss|Hallo|Hello|Bonjour|Hola|Здравствуйте|Zdravstvuyte|你好|nǐ hǎo|مرحبا|marḥaban|
+gruss|Guten Morgen|Good morning|Bonjour|Buenos días|Доброе утро|Dobroye utro|早上好|zǎoshang hǎo|صباح الخير|ṣabāḥ al-khayr|
+gruss|Guten Abend|Good evening|Bonsoir|Buenas noches|Добрый вечер|Dobryy vecher|晚上好|wǎnshang hǎo|مساء الخير|masāʾ al-khayr|Spanisch: am frühen Abend auch „Buenas tardes“
+gruss|Auf Wiedersehen|Goodbye|Au revoir|Adiós|До свидания|Do svidaniya|再见|zàijiàn|مع السلامة|maʿa as-salāma|
+gruss|Danke|Thank you|Merci|Gracias|Спасибо|Spasibo|谢谢|xièxie|شكرا|shukran|
+gruss|Gern geschehen|You're welcome|De rien|De nada|Пожалуйста|Pozhaluysta|不客气|bú kèqi|عفوا|ʿafwan|Russisch: dasselbe Wort wie „bitte“
+gruss|Bitte (als Bitte)|Please|S'il vous plaît|Por favor|Пожалуйста|Pozhaluysta|请|qǐng|من فضلك|min faḍlak|Arabisch: zu einer Frau „min faḍliki“
+gruss|Entschuldigung|Excuse me|Excusez-moi|Perdón|Извините|Izvinite|不好意思|bù hǎo yìsi|عذرا|ʿudhran|
+gruss|Ja|Yes|Oui|Sí|Да|Da|是|shì|نعم|naʿam|Chinesisch: oft wiederholt man stattdessen das Verb
+gruss|Nein|No|Non|No|Нет|Net|不|bù|لا|lā|
+gruss|Wie geht es dir?|How are you?|Comment ça va ?|¿Cómo estás?|Как дела?|Kak dela?|你好吗？|nǐ hǎo ma?|كيف حالك؟|kayfa ḥāluk?|Arabisch: zu einer Frau „kayfa ḥāluki“
+gruss|Mir geht es gut|I'm fine|Ça va bien|Estoy bien|У меня всё хорошо|U menya vsyo khorosho|我很好|wǒ hěn hǎo|أنا بخير|anā bi-khayr|
+ich|Ich heiße …|My name is …|Je m'appelle …|Me llamo …|Меня зовут …|Menya zovut …|我叫…|wǒ jiào …|اسمي …|ismī …|
+ich|Wie heißt du?|What's your name?|Comment tu t'appelles ?|¿Cómo te llamas?|Как тебя зовут?|Kak tebya zovut?|你叫什么名字？|nǐ jiào shénme míngzi?|ما اسمك؟|mā ismuk?|
+ich|Ich komme aus Deutschland|I'm from Germany|Je viens d'Allemagne|Soy de Alemania|Я из Германии|Ya iz Germanii|我来自德国|wǒ láizì Déguó|أنا من ألمانيا|anā min Almāniyā|
+ich|Freut mich|Nice to meet you|Enchanté|Encantado|Очень приятно|Ochen' priyatno|很高兴认识你|hěn gāoxìng rènshi nǐ|تشرفنا|tasharrafnā|Französisch/Spanisch als Frau: „Enchantée“, „Encantada“
+ich|Ich verstehe nicht|I don't understand|Je ne comprends pas|No entiendo|Я не понимаю|Ya ne ponimayu|我不明白|wǒ bù míngbai|لا أفهم|lā afham|
+ich|Sprichst du Deutsch?|Do you speak German?|Tu parles allemand ?|¿Hablas alemán?|Ты говоришь по-немецки?|Ty govorish' po-nemetski?|你会说德语吗？|nǐ huì shuō Déyǔ ma?|هل تتكلم الألمانية؟|hal tatakallam al-almāniyya?|
+ich|Langsamer, bitte|More slowly, please|Plus lentement, s'il vous plaît|Más despacio, por favor|Помедленнее, пожалуйста|Pomedlenneye, pozhaluysta|请说慢一点|qǐng shuō màn yìdiǎn|ببطء من فضلك|bi-buṭʾ min faḍlak|
+ich|Ich bin Student|I'm a student|Je suis étudiant|Soy estudiante|Я студент|Ya student|我是学生|wǒ shì xuésheng|أنا طالب|anā ṭālib|Weiblich: étudiante · студентка · طالبة (ṭāliba)
+ich|Ich wohne in …|I live in …|J'habite à …|Vivo en …|Я живу в …|Ya zhivu v …|我住在…|wǒ zhù zài …|أسكن في …|askun fī …|
+ich|Wie alt bist du?|How old are you?|Quel âge as-tu ?|¿Cuántos años tienes?|Сколько тебе лет?|Skol'ko tebe let?|你多大？|nǐ duō dà?|كم عمرك؟|kam ʿumruk?|
+zahl|eins|one|un|uno|один|odin|一|yī|واحد|wāḥid|
+zahl|zwei|two|deux|dos|два|dva|二|èr|اثنان|ithnān|
+zahl|drei|three|trois|tres|три|tri|三|sān|ثلاثة|thalātha|
+zahl|vier|four|quatre|cuatro|четыре|chetyre|四|sì|أربعة|arbaʿa|
+zahl|fünf|five|cinq|cinco|пять|pyat'|五|wǔ|خمسة|khamsa|
+zahl|sechs|six|six|seis|шесть|shest'|六|liù|ستة|sitta|
+zahl|sieben|seven|sept|siete|семь|sem'|七|qī|سبعة|sabʿa|
+zahl|acht|eight|huit|ocho|восемь|vosem'|八|bā|ثمانية|thamāniya|
+zahl|neun|nine|neuf|nueve|девять|devyat'|九|jiǔ|تسعة|tisʿa|
+zahl|zehn|ten|dix|diez|десять|desyat'|十|shí|عشرة|ʿashara|
+zahl|zwanzig|twenty|vingt|veinte|двадцать|dvadtsat'|二十|èrshí|عشرون|ʿishrūn|
+zahl|hundert|one hundred|cent|cien|сто|sto|一百|yìbǎi|مئة|miʾa|
+essen|Wasser|water|l'eau|el agua|вода|voda|水|shuǐ|ماء|māʾ|
+essen|Kaffee|coffee|le café|el café|кофе|kofe|咖啡|kāfēi|قهوة|qahwa|
+essen|Tee|tea|le thé|el té|чай|chay|茶|chá|شاي|shāy|
+essen|Milch|milk|le lait|la leche|молоко|moloko|牛奶|niúnǎi|حليب|ḥalīb|
+essen|Brot|bread|le pain|el pan|хлеб|khleb|面包|miànbāo|خبز|khubz|
+essen|Reis|rice|le riz|el arroz|рис|ris|米饭|mǐfàn|أرز|aruzz|Chinesisch: 米饭 = gekochter Reis
+essen|Apfel|apple|la pomme|la manzana|яблоко|yabloko|苹果|píngguǒ|تفاحة|tuffāḥa|
+essen|Fleisch|meat|la viande|la carne|мясо|myaso|肉|ròu|لحم|laḥm|
+essen|lecker|delicious|délicieux|delicioso|вкусно|vkusno|好吃|hǎochī|لذيذ|ladhīdh|
+essen|Ich habe Hunger|I'm hungry|J'ai faim|Tengo hambre|Я голоден|Ya goloden|我饿了|wǒ è le|أنا جائع|anā jāʾiʿ|Weiblich: голодна (golodna) · جائعة (jāʾiʿa)
+essen|Ich möchte …|I would like …|Je voudrais …|Quisiera …|Я хотел бы …|Ya khotel by …|我想要…|wǒ xiǎng yào …|أريد …|urīd …|Russisch weiblich: хотела бы (khotela by)
+essen|Die Rechnung, bitte|The bill, please|L'addition, s'il vous plaît|La cuenta, por favor|Счёт, пожалуйста|Schyot, pozhaluysta|请买单|qǐng mǎidān|الحساب من فضلك|al-ḥisāb min faḍlak|
+weg|Wo ist …?|Where is …?|Où est … ?|¿Dónde está …?|Где …?|Gde …?|…在哪里？|… zài nǎlǐ?|أين …؟|ayna …?|
+weg|Bahnhof|train station|la gare|la estación|вокзал|vokzal|火车站|huǒchēzhàn|محطة القطار|maḥaṭṭat al-qiṭār|
+weg|Flughafen|airport|l'aéroport|el aeropuerto|аэропорт|aeroport|机场|jīchǎng|المطار|al-maṭār|
+weg|Hotel|hotel|l'hôtel|el hotel|гостиница|gostinitsa|酒店|jiǔdiàn|فندق|funduq|
+weg|Toilette|toilet|les toilettes|el baño|туалет|tualet|洗手间|xǐshǒujiān|الحمام|al-ḥammām|
+weg|links|left|à gauche|a la izquierda|налево|nalevo|左边|zuǒbiān|يسار|yasār|
+weg|rechts|right|à droite|a la derecha|направо|napravo|右边|yòubiān|يمين|yamīn|
+weg|geradeaus|straight ahead|tout droit|todo recto|прямо|pryamo|一直走|yìzhí zǒu|إلى الأمام|ilā al-amām|
+weg|Straße|street|la rue|la calle|улица|ulitsa|街|jiē|شارع|shāriʿ|
+weg|Taxi|taxi|le taxi|el taxi|такси|taksi|出租车|chūzūchē|سيارة أجرة|sayyārat ujra|
+weg|Fahrkarte|ticket|le billet|el billete|билет|bilet|票|piào|تذكرة|tadhkira|
+weg|Ist es weit?|Is it far?|C'est loin ?|¿Está lejos?|Это далеко?|Eto daleko?|远吗？|yuǎn ma?|هل هو بعيد؟|hal huwa baʿīd?|
+zeit|heute|today|aujourd'hui|hoy|сегодня|segodnya|今天|jīntiān|اليوم|al-yawm|
+zeit|morgen|tomorrow|demain|mañana|завтра|zavtra|明天|míngtiān|غدا|ghadan|
+zeit|gestern|yesterday|hier|ayer|вчера|vchera|昨天|zuótiān|أمس|ams|
+zeit|jetzt|now|maintenant|ahora|сейчас|seychas|现在|xiànzài|الآن|al-ān|
+zeit|Stunde|hour|l'heure|la hora|час|chas|小时|xiǎoshí|ساعة|sāʿa|
+zeit|Woche|week|la semaine|la semana|неделя|nedelya|星期|xīngqī|أسبوع|usbūʿ|
+zeit|Jahr|year|l'année|el año|год|god|年|nián|سنة|sana|
+zeit|Abend|evening|le soir|la noche|вечер|vecher|晚上|wǎnshang|مساء|masāʾ|Spanisch: früher Abend „la tarde“
+zeit|Montag|Monday|lundi|lunes|понедельник|ponedel'nik|星期一|xīngqīyī|الاثنين|al-ithnayn|
+zeit|Freitag|Friday|vendredi|viernes|пятница|pyatnitsa|星期五|xīngqīwǔ|الجمعة|al-jumʿa|
+zeit|Sonntag|Sunday|dimanche|domingo|воскресенье|voskresen'ye|星期天|xīngqītiān|الأحد|al-aḥad|
+zeit|Wie spät ist es?|What time is it?|Quelle heure est-il ?|¿Qué hora es?|Который час?|Kotoryy chas?|几点了？|jǐ diǎn le?|كم الساعة؟|kam as-sāʿa?|
+fam|Mutter|mother|la mère|la madre|мама|mama|妈妈|māma|أم|umm|
+fam|Vater|father|le père|el padre|папа|papa|爸爸|bàba|أب|ab|
+fam|Bruder|brother|le frère|el hermano|брат|brat|哥哥|gēge|أخ|akh|Chinesisch: 哥哥 älterer, 弟弟 (dìdi) jüngerer Bruder
+fam|Schwester|sister|la sœur|la hermana|сестра|sestra|姐姐|jiějie|أخت|ukht|Chinesisch: 姐姐 ältere, 妹妹 (mèimei) jüngere Schwester
+fam|Freund|friend|l'ami|el amigo|друг|drug|朋友|péngyou|صديق|ṣadīq|
+fam|Kind|child|l'enfant|el niño|ребёнок|rebyonok|孩子|háizi|طفل|ṭifl|
+fam|Mann|man|l'homme|el hombre|мужчина|muzhchina|男人|nánrén|رجل|rajul|
+fam|Frau|woman|la femme|la mujer|женщина|zhenshchina|女人|nǚrén|امرأة|imraʾa|
+fam|Familie|family|la famille|la familia|семья|sem'ya|家人|jiārén|عائلة|ʿāʾila|
+fam|Ich liebe dich|I love you|Je t'aime|Te quiero|Я тебя люблю|Ya tebya lyublyu|我爱你|wǒ ài nǐ|أحبك|uḥibbuk|Arabisch: zu einer Frau „uḥibbuki“
+kauf|Wie viel kostet das?|How much is this?|Combien ça coûte ?|¿Cuánto cuesta?|Сколько это стоит?|Skol'ko eto stoit?|多少钱？|duōshao qián?|كم الثمن؟|kam ath-thaman?|
+kauf|zu teuer|too expensive|trop cher|demasiado caro|слишком дорого|slishkom dorogo|太贵了|tài guì le|غالٍ جدا|ghālin jiddan|
+kauf|billig|cheap|bon marché|barato|дёшево|dyoshevo|便宜|piányi|رخيص|rakhīṣ|
+kauf|Geld|money|l'argent|el dinero|деньги|den'gi|钱|qián|نقود|nuqūd|
+kauf|Laden|shop|le magasin|la tienda|магазин|magazin|商店|shāngdiàn|متجر|matjar|
+kauf|Kann ich mit Karte zahlen?|Can I pay by card?|Je peux payer par carte ?|¿Puedo pagar con tarjeta?|Можно оплатить картой?|Mozhno oplatit' kartoy?|可以刷卡吗？|kěyǐ shuākǎ ma?|هل يمكنني الدفع بالبطاقة؟|hal yumkinunī ad-dafʿ bil-biṭāqa?|
+kauf|groß|big|grand|grande|большой|bol'shoy|大|dà|كبير|kabīr|
+kauf|klein|small|petit|pequeño|маленький|malen'kiy|小|xiǎo|صغير|ṣaghīr|
+kauf|geöffnet|open|ouvert|abierto|открыто|otkryto|开门|kāimén|مفتوح|maftūḥ|
+kauf|geschlossen|closed|fermé|cerrado|закрыто|zakryto|关门|guānmén|مغلق|mughlaq|
+`;
+
+/* Sätze: Thema | Deutsch | Englisch | Französisch | Spanisch | Russisch | Umschrift | Chinesisch (Wörter mit Leerzeichen getrennt) | Pinyin | Arabisch | Umschrift
+   Ein Leerzeichen trennt Kacheln, „_“ ist ein Leerzeichen innerhalb einer Kachel. */
+const STOPICS = {hallo: "Begrüßen & Smalltalk", ort: "Nach Orten fragen", weg: "Wegbeschreibung"};
+const SRAW = `
+hallo|Hallo, wie geht es dir?|Hello, how are you?|Bonjour, comment ça va_?|Hola, ¿cómo estás?|Привет, как дела?|Privet, kak dela?|你好， 你 好 吗？|nǐ hǎo, nǐ hǎo ma?|مرحبا، كيف حالك؟|marḥaban, kayfa ḥāluk?
+hallo|Mir geht es gut, danke.|I am fine, thank you.|Je vais bien, merci.|Estoy bien, gracias.|Я в порядке, спасибо.|Ya v poryadke, spasibo.|我 很 好， 谢谢。|wǒ hěn hǎo, xièxie.|أنا بخير، شكرا.|anā bi-khayr, shukran.
+hallo|Guten Morgen, ich heiße Anna.|Good morning, my name is Anna.|Bonjour, je m'appelle Anna.|Buenos días, me llamo Anna.|Доброе утро, меня зовут Анна.|Dobroye utro, menya zovut Anna.|早上好， 我 叫 安娜。|zǎoshang hǎo, wǒ jiào Ānnà.|صباح الخير، اسمي آنا.|ṣabāḥ al-khayr, ismī Ānā.
+hallo|Freut mich, dich kennenzulernen.|Nice to meet you.|Ravi de te rencontrer.|Mucho gusto en conocerte.|Очень приятно познакомиться.|Ochen' priyatno poznakomit'sya.|很 高兴 认识 你。|hěn gāoxìng rènshi nǐ.|تشرفت بمعرفتك.|tasharraftu bi-maʿrifatik.
+hallo|Woher kommst du?|Where are you from?|Tu viens d'où_?|¿De dónde eres?|Откуда ты?|Otkuda ty?|你 是 哪里 人？|nǐ shì nǎlǐ rén?|من أين أنت؟|min ayna anta?
+hallo|Ich komme aus Deutschland.|I am from Germany.|Je viens d'Allemagne.|Soy de Alemania.|Я из Германии.|Ya iz Germanii.|我 来自 德国。|wǒ láizì Déguó.|أنا من ألمانيا.|anā min Almāniyā.
+hallo|Bis morgen!|See you tomorrow!|À demain_!|¡Hasta mañana!|До завтра!|Do zavtra!|明天 见！|míngtiān jiàn!|إلى اللقاء غدا!|ilā al-liqāʾ ghadan!
+hallo|Einen schönen Tag noch!|Have a nice day!|Bonne journée_!|¡Que tengas un buen día!|Хорошего дня!|Khoroshego dnya!|祝 你 今天 愉快！|zhù nǐ jīntiān yúkuài!|أتمنى لك يوما سعيدا!|atamannā laka yawman saʿīdan!
+ort|Entschuldigung, wo ist der Bahnhof?|Excuse me, where is the train station?|Excusez-moi, où est la gare_?|Perdón, ¿dónde está la estación?|Извините, где вокзал?|Izvinite, gde vokzal?|不好意思， 火车站 在 哪里？|bù hǎo yìsi, huǒchēzhàn zài nǎlǐ?|عذرا، أين محطة القطار؟|ʿudhran, ayna maḥaṭṭat al-qiṭār?
+ort|Wo ist die Toilette?|Where is the toilet?|Où sont les toilettes_?|¿Dónde está el baño?|Где туалет?|Gde tualet?|洗手间 在 哪里？|xǐshǒujiān zài nǎlǐ?|أين الحمام؟|ayna al-ḥammām?
+ort|Gibt es hier ein Hotel?|Is there a hotel here?|Il y a un hôtel ici_?|¿Hay un hotel aquí?|Здесь есть гостиница?|Zdes' yest' gostinitsa?|这里 有 酒店 吗？|zhèlǐ yǒu jiǔdiàn ma?|هل يوجد فندق هنا؟|hal yūjad funduq hunā?
+ort|Wie komme ich zum Flughafen?|How do I get to the airport?|Comment aller à l'aéroport_?|¿Cómo llego al aeropuerto?|Как доехать до аэропорта?|Kak doyekhat' do aeroporta?|去 机场 怎么 走？|qù jīchǎng zěnme zǒu?|كيف أصل إلى المطار؟|kayfa aṣil ilā al-maṭār?
+ort|Ist das Museum weit von hier?|Is the museum far from here?|Le musée est loin d'ici_?|¿El museo está lejos de aquí?|Музей далеко отсюда?|Muzey daleko otsyuda?|博物馆 离 这里 远 吗？|bówùguǎn lí zhèlǐ yuǎn ma?|هل المتحف بعيد من هنا؟|hal al-matḥaf baʿīd min hunā?
+ort|Wo ist die nächste Apotheke?|Where is the nearest pharmacy?|Où est la pharmacie la plus proche_?|¿Dónde está la farmacia más cercana?|Где ближайшая аптека?|Gde blizhayshaya apteka?|最近 的 药店 在 哪里？|zuìjìn de yàodiàn zài nǎlǐ?|أين أقرب صيدلية؟|ayna aqrab ṣaydaliyya?
+ort|Wo kann ich eine Fahrkarte kaufen?|Where can I buy a ticket?|Où est-ce que je peux acheter un billet_?|¿Dónde puedo comprar un billete?|Где можно купить билет?|Gde mozhno kupit' bilet?|在 哪里 买 票？|zài nǎlǐ mǎi piào?|أين يمكنني شراء تذكرة؟|ayna yumkinunī shirāʾ tadhkira?
+ort|Ist der Laden heute geöffnet?|Is the shop open today?|Le magasin est ouvert aujourd'hui_?|¿La tienda está abierta hoy?|Магазин сегодня открыт?|Magazin segodnya otkryt?|商店 今天 开门 吗？|shāngdiàn jīntiān kāimén ma?|هل المتجر مفتوح اليوم؟|hal al-matjar maftūḥ al-yawm?
+weg|Gehen Sie geradeaus.|Go straight ahead.|Allez tout droit.|Siga todo recto.|Идите прямо.|Idite pryamo.|一直 往前 走。|yìzhí wǎng qián zǒu.|امش إلى الأمام.|imshi ilā al-amām.
+weg|Biegen Sie links ab.|Turn left.|Tournez à gauche.|Gire a la izquierda.|Поверните налево.|Povernite nalevo.|往 左 拐。|wǎng zuǒ guǎi.|انعطف يسارا.|inʿaṭif yasāran.
+weg|Biegen Sie an der Ampel rechts ab.|Turn right at the traffic light.|Tournez à droite au feu.|Gire a la derecha en el semáforo.|На светофоре поверните направо.|Na svetofore povernite napravo.|在 红绿灯 往 右 拐。|zài hónglǜdēng wǎng yòu guǎi.|انعطف يمينا عند الإشارة.|inʿaṭif yamīnan ʿinda al-ishāra.
+weg|Der Bahnhof ist neben dem Hotel.|The train station is next to the hotel.|La gare est à côté de l'hôtel.|La estación está al lado del hotel.|Вокзал рядом с гостиницей.|Vokzal ryadom s gostinitsey.|火车站 在 酒店 旁边。|huǒchēzhàn zài jiǔdiàn pángbiān.|محطة القطار بجانب الفندق.|maḥaṭṭat al-qiṭār bi-jānib al-funduq.
+weg|Es sind fünf Minuten zu Fuß.|It is five minutes on foot.|C'est à cinq minutes à pied.|Está a cinco minutos a pie.|Это пять минут пешком.|Eto pyat' minut peshkom.|走路 五 分钟。|zǒulù wǔ fēnzhōng.|خمس دقائق مشيا.|khams daqāʾiq mashyan.
+weg|Nehmen Sie den Bus Nummer drei.|Take bus number three.|Prenez le bus numéro trois.|Tome el autobús número tres.|Садитесь на автобус номер три.|Sadites' na avtobus nomer tri.|坐 三 路 公交车。|zuò sān lù gōngjiāochē.|اركب الحافلة رقم ثلاثة.|irkab al-ḥāfila raqm thalātha.
+weg|Die Apotheke ist gegenüber der Bank.|The pharmacy is opposite the bank.|La pharmacie est en face de la banque.|La farmacia está enfrente del banco.|Аптека напротив банка.|Apteka naprotiv banka.|药店 在 银行 对面。|yàodiàn zài yínháng duìmiàn.|الصيدلية مقابل البنك.|aṣ-ṣaydaliyya muqābil al-bank.
+weg|Am Ende der Straße.|At the end of the street.|Au bout de la rue.|Al final de la calle.|В конце улицы.|V kontse ulitsy.|在 街 的 尽头。|zài jiē de jìntóu.|في نهاية الشارع.|fī nihāyat ash-shāriʿ.
+`;
+const sc = {};
+const SENTS = SRAW.trim().split("\n").map(l => {
+  const f = l.split("|");
+  sc[f[0]] = (sc[f[0]] || 0) + 1;
+  return {id: "satz-" + f[0] + "-" + sc[f[0]], topic: f[0], de: f[1], en: f[2], fr: f[3], es: f[4],
+          ru: f[5], ruR: f[6], zh: f[7], zhR: f[8], ar: f[9], arR: f[10], note: "", sent: true};
+});
+const tiles = (it, lang) => (it[lang] || "").split(" ").map(t => t.replace(/_/g, " "));
+const sentText = (it, lang) => lang === "zh" || lang === "ja" ? tiles(it, lang).join("") : tiles(it, lang).join(" ");
+const NEWL = ["tr", "nl", "ja"];
+const noteOf = it => it["n_" + cur] !== undefined ? it["n_" + cur] : NEWL.includes(cur) ? "" : (it.note || "");
+/* ---------------- Schrift & Satzbau ----------------
+   Buchstaben: Zeichen | Umschrift | Aussprache-Hinweis | Beispielwort | Umschrift | Bedeutung */
+const ABC_RAW = {
+ru: `А а|a|wie a in „Vater“|мама|mama|Mama
+Б б|b|wie b|банк|bank|Bank
+В в|v|wie w in „Wasser“|вода|voda|Wasser
+Г г|g|wie g in „gut“|год|god|Jahr
+Д д|d|wie d|дом|dom|Haus
+Е е|ye|wie je in „jetzt“|есть|yest'|es gibt
+Ё ё|yo|wie jo in „Joghurt“, immer betont|ёлка|yolka|Tannenbaum
+Ж ж|zh|wie g in „Garage“|жена|zhena|Ehefrau
+З з|z|stimmhaftes s wie in „Sonne“|зима|zima|Winter
+И и|i|wie i in „Liebe“|игра|igra|Spiel
+Й й|y|kurzes j wie in „ja“|мой|moy|mein
+К к|k|wie k|кот|kot|Kater
+Л л|l|dunkles l|лето|leto|Sommer
+М м|m|wie m|мир|mir|Welt, Frieden
+Н н|n|wie n|нос|nos|Nase
+О о|o|wie o; unbetont fast wie a|окно|okno|Fenster
+П п|p|wie p|папа|papa|Papa
+Р р|r|gerolltes Zungen-r|рыба|ryba|Fisch
+С с|s|stimmloses s wie in „Wasser“|сок|sok|Saft
+Т т|t|wie t|такси|taksi|Taxi
+У у|u|wie u in „Mut“|утро|utro|Morgen
+Ф ф|f|wie f|фото|foto|Foto
+Х х|kh|wie ch in „Bach“|хлеб|khleb|Brot
+Ц ц|ts|wie z in „Zeit“|цирк|tsirk|Zirkus
+Ч ч|ch|wie tsch in „tschüss“|чай|chay|Tee
+Ш ш|sh|wie sch in „Schule“|школа|shkola|Schule
+Щ щ|shch|langes, weiches sch|щи|shchi|Kohlsuppe
+Ъ ъ|"|Härtezeichen: kein Laut, trennt Silben|объект|ob"yekt|Objekt
+Ы ы|y|dumpfes i, Zunge weit hinten|мы|my|wir
+Ь ь|'|Weichheitszeichen: kein Laut, macht den Laut davor weich|мать|mat'|Mutter
+Э э|e|wie e in „Ende“|это|eto|das
+Ю ю|yu|wie ju in „Jugend“|юг|yug|Süden
+Я я|ya|wie ja|я|ya|ich`,
+ar: `ا|ā|alif: langes a oder Träger für einen Vokal|باب|bāb|Tür
+ب|b|bāʾ: wie b|بيت|bayt|Haus
+ت|t|tāʾ: wie t|تمر|tamr|Datteln
+ث|th|thāʾ: wie engl. th in „think“|ثلاثة|thalātha|drei
+ج|j|jīm: wie dsch in „Dschungel“|جميل|jamīl|schön
+ح|ḥ|ḥāʾ: kräftig gehauchtes h aus dem Rachen|حليب|ḥalīb|Milch
+خ|kh|khāʾ: wie ch in „Bach“|خبز|khubz|Brot
+د|d|dāl: wie d|دار|dār|Haus, Wohnsitz
+ذ|dh|dhāl: wie engl. th in „this“|ذهب|dhahab|Gold
+ر|r|rāʾ: gerolltes r|رجل|rajul|Mann
+ز|z|zāy: stimmhaftes s wie in „Sonne“|زيت|zayt|Öl
+س|s|sīn: stimmloses s|سنة|sana|Jahr
+ش|sh|shīn: wie sch|شاي|shāy|Tee
+ص|ṣ|ṣād: dumpfes, „schweres“ s|صديق|ṣadīq|Freund
+ض|ḍ|ḍād: dumpfes, schweres d|ضيف|ḍayf|Gast
+ط|ṭ|ṭāʾ: dumpfes, schweres t|طفل|ṭifl|Kind
+ظ|ẓ|ẓāʾ: dumpfes th wie in „this“|ظهر|ẓuhr|Mittag
+ع|ʿ|ʿayn: gepresster Kehllaut, gibt es im Deutschen nicht|عين|ʿayn|Auge
+غ|gh|ghayn: wie das Zäpfchen-r in „Rabe“|غدا|ghadan|morgen
+ف|f|fāʾ: wie f|فندق|funduq|Hotel
+ق|q|qāf: k ganz hinten im Rachen|قهوة|qahwa|Kaffee
+ك|k|kāf: wie k|كبير|kabīr|groß
+ل|l|lām: wie l|لحم|laḥm|Fleisch
+م|m|mīm: wie m|ماء|māʾ|Wasser
+ن|n|nūn: wie n|نعم|naʿam|ja
+ه|h|hāʾ: wie h in „Haus“|هنا|hunā|hier
+و|w / ū|wāw: wie engl. w oder langes u|ولد|walad|Junge
+ي|y / ī|yāʾ: wie j oder langes i|يمين|yamīn|rechts`,
+zh: `人|rén|Mensch|人|rén|Mensch
+口|kǒu|Mund, Öffnung|口|kǒu|Mund
+日|rì|Sonne, Tag|日|rì|Sonne
+月|yuè|Mond, Monat|月|yuè|Mond
+山|shān|Berg|山|shān|Berg
+水|shuǐ|Wasser|水|shuǐ|Wasser
+火|huǒ|Feuer|火|huǒ|Feuer
+木|mù|Baum, Holz|木|mù|Baum
+女|nǚ|Frau|女|nǚ|Frau
+子|zǐ|Kind|子|zǐ|Kind
+大|dà|groß|大|dà|groß
+小|xiǎo|klein|小|xiǎo|klein
+中|zhōng|Mitte|中|zhōng|Mitte
+上|shàng|oben|上|shàng|oben
+下|xià|unten|下|xià|unten
+手|shǒu|Hand|手|shǒu|Hand
+目|mù|Auge|目|mù|Auge
+田|tián|Feld|田|tián|Feld
+力|lì|Kraft|力|lì|Kraft
+马|mǎ|Pferd|马|mǎ|Pferd
+我|wǒ|ich|我|wǒ|ich
+你|nǐ|du|你|nǐ|du
+不|bù|nicht|不|bù|nicht
+是|shì|sein, ja|是|shì|sein`
+};
+const NOJOIN = "اددذرزو";
+const ABC = {};
+for (const [lang, txt] of Object.entries(ABC_RAW)) {
+  ABC[lang] = txt.split("\n").map((l, i) => {
+    const f = l.split("|");
+    return {id: "abc-" + lang + "-" + (i + 1), abc: true, lang, sym: f[0], rom: f[1], hint: f[2], ex: f[3], exR: f[4], exDe: f[5]};
+  });
+}
+const INTRO = {
+  ru: "Russisch schreibt man mit dem kyrillischen Alphabet: 33 Buchstaben, von links nach rechts. Einige sehen aus wie lateinische Buchstaben, klingen aber anders (Р = r, Н = n, С = s, В = w). Gelesen wird fast immer so, wie es geschrieben steht. Nur unbetontes о klingt wie a.",
+  ar: "Arabisch schreibt man von rechts nach links mit 28 Buchstaben. Fast alle verbinden sich mit dem nächsten Buchstaben und ändern dabei ihre Form: allein, am Wortanfang, in der Mitte, am Ende. Geschrieben werden vor allem Konsonanten und lange Vokale. Kurze Vokale (a, i, u) lässt man meist weg, deshalb hilft am Anfang die Umschrift.",
+  zh: "Chinesisch hat kein Alphabet. Jedes Zeichen ist eine Silbe und hat eine Bedeutung. Viele Zeichen sind aus einfachen Bausteinen zusammengesetzt. Damit man die Aussprache lesen kann, gibt es Pinyin: Lautschrift mit lateinischen Buchstaben und Tonzeichen. Der Ton gehört fest zum Wort und ändert die Bedeutung."
+};
+const ZH_TONES = [
+  {p: "mā", z: "妈", de: "Mutter", t: "1. Ton: hoch und gerade", c: [5, 5]},
+  {p: "má", z: "麻", de: "Hanf", t: "2. Ton: steigt, wie eine Frage „Hm?“", c: [3, 5]},
+  {p: "mǎ", z: "马", de: "Pferd", t: "3. Ton: tief, fällt und steigt", c: [2, 1, 4]},
+  {p: "mà", z: "骂", de: "schimpfen", t: "4. Ton: fällt kurz und scharf, wie „Nein!“", c: [5, 1]},
+  {p: "ma", z: "吗", de: "Fragewort", t: "Neutraler Ton: kurz und leicht", c: [3]}
+];
+const ZH_PINYIN = [
+  ["x", "wie ch in „ich“"], ["q", "wie tch in „Kitchen“, mit ch-Laut wie „ich“"], ["j", "weiches dj"],
+  ["zh", "wie dsch"], ["ch", "wie tsch, behaucht"], ["sh", "wie sch"], ["z", "wie ds"], ["c", "wie ts, behaucht"],
+  ["r", "zwischen engl. r und frz. j"], ["b, d, g", "unbehaucht, klingen wie b, d, g"], ["p, t, k", "stark behaucht"], ["e", "dumpfes e, fast wie in „bitte“"], ["ü", "wie ü; nach j, q, x, y nur „u“ geschrieben"]
+];
+const ZH_PARTS = [
+  ["好", "hǎo", "gut", "女 Frau + 子 Kind"], ["明", "míng", "hell", "日 Sonne + 月 Mond"], ["林", "lín", "Wäldchen", "木 Baum + 木 Baum"],
+  ["森", "sēn", "dichter Wald", "3 × 木 Baum"], ["休", "xiū", "ausruhen", "亻 Mensch + 木 Baum"], ["男", "nán", "Mann", "田 Feld + 力 Kraft"],
+  ["看", "kàn", "schauen", "手 Hand über 目 Auge"], ["妈", "mā", "Mama", "女 Frau + 马 mǎ (gibt den Klang)"]
+];
+/* Satzbau: Titel | Erklärung | Beispiel | Umschrift | wörtlich | Bedeutung */
+const RULES = {
+ru: [
+  ["Kein „sein“ in der Gegenwart", "Im Präsens lässt man „bin, ist, sind“ einfach weg.", "Я студент.", "Ya student.", "ich · Student", "Ich bin Student."],
+  ["Keine Artikel", "Es gibt kein „der, die, das“ und kein „ein“.", "Где вокзал?", "Gde vokzal?", "wo · Bahnhof", "Wo ist der Bahnhof?"],
+  ["Fragen über die Stimme", "Ja/Nein-Fragen sehen aus wie Aussagen. Die Stimme geht auf dem wichtigen Wort hoch.", "Это далеко?", "Eto daleko?", "das · weit", "Ist es weit?"],
+  ["Endungen zeigen die Rolle", "Wörter ändern ihre Endung je nach Fall, zum Beispiel nach „из“ (aus): Германия wird zu Германии.", "Я из Германии.", "Ya iz Germanii.", "ich · aus · Deutschland(s)", "Ich komme aus Deutschland."],
+  ["Wortstellung ist frei", "Grundmuster Subjekt–Verb–Objekt, aber Pronomen stehen oft vor dem Verb.", "Я тебя люблю.", "Ya tebya lyublyu.", "ich · dich · liebe", "Ich liebe dich."],
+  ["Höflich mit „Sie“", "Befehle und Bitten an Fremde enden auf -те.", "Поверните налево.", "Povernite nalevo.", "biegen-Sie · nach-links", "Biegen Sie links ab."]
+],
+ar: [
+  ["Rechts nach links, kurze Vokale fehlen", "Man liest von rechts. Geschrieben stehen nur Konsonanten und lange Vokale: لحم = l-ḥ-m, gesprochen laḥm.", "لحم", "laḥm", "l · ḥ · m", "Fleisch"],
+  ["Kein „sein“ in der Gegenwart", "Ein Satz kann ganz ohne Verb sein: Subjekt plus Beschreibung.", "أنا طالب.", "anā ṭālib.", "ich · Student", "Ich bin Student."],
+  ["Der Artikel hängt am Wort", "„al-“ (ال) wird vorne angehängt. Vor manchen Lauten („Sonnenbuchstaben“) gleicht sich das l an.", "الشارع", "ash-shāriʿ", "die-Straße (al-sh → ash-sh)", "die Straße"],
+  ["Das Adjektiv steht hinter dem Nomen", "Erst das Ding, dann die Eigenschaft.", "يوما سعيدا", "yawman saʿīdan", "Tag · glücklich", "einen schönen Tag"],
+  ["Ja/Nein-Fragen mit هل", "Das Fragewort هل (hal) kommt an den Anfang, der Rest bleibt wie eine Aussage.", "هل هو بعيد؟", "hal huwa baʿīd?", "Frage · er · weit", "Ist es weit?"],
+  ["„Mein“ und „dein“ als Endung", "Besitz hängt man hinten an: -ī = mein, -uk/-ik = dein.", "اسمي", "ismī", "Name-mein", "mein Name"]
+],
+zh: [
+  ["Verben ändern sich nie", "Kein Konjugieren: 是 (shì, sein) bleibt für ich, du, er gleich. Auch keine Zeitform-Endungen.", "我是学生。", "wǒ shì xuésheng.", "ich · sein · Student", "Ich bin Student."],
+  ["Subjekt – Verb – Objekt", "Wie im Deutschen in einfachen Sätzen.", "我爱你。", "wǒ ài nǐ.", "ich · lieben · du", "Ich liebe dich."],
+  ["Ja/Nein-Frage mit 吗", "Hängt man 吗 (ma) an eine Aussage, wird sie zur Frage.", "你好吗？", "nǐ hǎo ma?", "du · gut · (Frage)?", "Wie geht es dir?"],
+  ["Fragewort steht dort, wo die Antwort steht", "Man stellt den Satz nicht um. Antwort: 洗手间在那里 (dort).", "洗手间在哪里？", "xǐshǒujiān zài nǎlǐ?", "Toilette · befindet-sich · wo", "Wo ist die Toilette?"],
+  ["Zeit vor dem Verb", "Zeitangaben stehen vorne, meist direkt nach dem Subjekt.", "商店今天开门吗？", "shāngdiàn jīntiān kāimén ma?", "Laden · heute · öffnen · (Frage)?", "Ist der Laden heute geöffnet?"],
+  ["Adjektive brauchen kein „sein“", "Statt 是 steht meist 很 (hěn, eigentlich „sehr“) vor dem Adjektiv.", "我很好。", "wǒ hěn hǎo.", "ich · sehr · gut", "Mir geht es gut."]
+]
+};
+const LANGS = [
+  {id:"en", name:"Englisch",    native:"English",  hello:"Hello",   color:"#1f57c3", tts:"en", web:"en-GB"},
+  {id:"fr", name:"Französisch", native:"Français", hello:"Bonjour", color:"#8b2fc9", tts:"fr", web:"fr-FR"},
+  {id:"es", name:"Spanisch",    native:"Español",  hello:"¡Hola!",  color:"#e2552b", tts:"es", web:"es-ES"},
+  {id:"zh", name:"Chinesisch",  native:"中文 · Hochchinesisch", hello:"你好", color:"#d4202f", tts:"zh", web:"zh-CN", rom:true},
+  {id:"ar", name:"Arabisch",    native:"العربية · Hocharabisch", hello:"مرحبا", color:"#0a7d6b", tts:"ar", web:"ar-SA", rom:true, rtl:true},
+  {id:"ru", name:"Russisch",    native:"Русский",  hello:"Привет",  color:"#a66a00", tts:"ru", web:"ru-RU", rom:true},
+  {id:"tr", name:"Türkisch",    native:"Türkçe",   hello:"Merhaba", color:"#9f1239", tts:"tr", web:"tr-TR"},
+  {id:"nl", name:"Niederländisch", native:"Nederlands", hello:"Hoi", color:"#0369a1", tts:"nl", web:"nl-NL"},
+  {id:"ja", name:"Japanisch",   native:"日本語",    hello:"こんにちは", color:"#c026d3", tts:"ja", web:"ja-JP", rom:true}
+];
+const COL = {en:2, fr:3, es:4, ru:5, zh:7, ar:9};
+const counters = {};
+const ITEMS = RAW.trim().split("\n").map(l => {
+  const f = l.split("|");
+  counters[f[0]] = (counters[f[0]] || 0) + 1;
+  return {id: f[0] + "-" + counters[f[0]], topic: f[0], de: f[1], en: f[2], fr: f[3], es: f[4],
+          ru: f[5], ruR: f[6], zh: f[7], zhR: f[8], ar: f[9], arR: f[10], note: f[11] || ""};
+});
+const L = id => LANGS.find(l => l.id === id);
+const ALL = () => ITEMS.concat(SENTS, ABC[cur] || []);
+const fx = (it, lang) => it.abc ? it.ex : it.sent ? sentText(it, lang) : it[lang];
+const romOf = (it, lang) => it[lang + "R"] || "";
+
+/* ---------------- Speicher ---------------- */
+const IV = [0, 1, 2, 4, 8, 16, 35, 80];        // Tage je Stufe
+const DAY = 864e5;
+let S = {settings: {dir: "mix", newN: 8, rom: true, auto: true, modes: {flip: true, choice: true, type: true, listen: true}, topics: {}}, prog: {}, upd: {}};
+try { const s = JSON.parse(localStorage.getItem("wortweise.v1") || "null"); if (s) S = Object.assign(S, s, {settings: Object.assign(S.settings, s.settings || {})}); } catch (e) {}
+const saveLocal = () => { try { localStorage.setItem("wortweise.v1", JSON.stringify(S)); } catch (e) {} };
+
+let DB = null, UID = null;
+const timers = {};
+function persist(lang) {
+  S.upd[lang] = Date.now();
+  saveLocal();
+  if (!DB || !UID) return;
+  clearTimeout(timers[lang]);
+  timers[lang] = setTimeout(() => {
+    const key = lang === "settings" ? "settings" : lang;
+    const body = key === "settings" ? {settings: S.settings, upd: S.upd.settings} : {cards: S.prog[lang] || {}, upd: S.upd[lang]};
+    DB.doc("data/users/" + UID + "/" + key).set(body).catch(() => {});
+  }, 1200);
+}
+async function connect() {
+  try {
+    if (!window.claude || !window.claude.use) return;
+    const [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+    if (!db || !user) return;
+    const id = await user.id();
+    if (!id) return;
+    DB = db; UID = id;
+    for (const key of ["settings", ...LANGS.map(l => l.id)]) {
+      const snap = await db.doc("data/users/" + id + "/" + key).get();
+      if (snap.exists) {
+        const d = snap.data();
+        if ((d.upd || 0) > (S.upd[key] || 0)) {
+          if (key === "settings") S.settings = Object.assign({}, S.settings, JSON.parse(JSON.stringify(d.settings || {})));
+          else S.prog[key] = JSON.parse(JSON.stringify(d.cards || {}));
+          S.upd[key] = d.upd;
+        } else if ((S.upd[key] || 0) > (d.upd || 0)) persist(key);
+      } else if (!snap.metadata || snap.metadata.fromCache === false) {
+        if (S.upd[key]) persist(key);
+      }
+    }
+    saveLocal();
+    $("sync").textContent = "Fortschritt: in deinem Konto gespeichert";
+    rerender();
+  } catch (e) {}
+}
+
+/* ---------------- Aussprache ---------------- */
+let TTS = null;
+(async () => { try { if (window.claude && window.claude.use) TTS = await window.claude.use("tts"); } catch (e) {} })();
+const clean = t => t.replace(/[…]/g, "").replace(/\s+/g, " ").trim();
+function speak(text, lang) {
+  if (typeof stopCourse === "function") stopCourse();
+  if (typeof stopPod === "function") stopPod();
+  const l = L(lang), t = clean(text);
+  if (!t) return;
+  const web = () => {
+    try {
+      const u = new SpeechSynthesisUtterance(t); u.lang = l.web; u.rate = .9;
+      const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith(l.tts));
+      if (v) u.voice = v;
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    } catch (e) {}
+  };
+  if (TTS) TTS.speak(t, {language: l.tts, rate: .9}).catch(e => { if (!e || e.code !== "viewer_stopped") web(); });
+  else web();
+}
+const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+
+/* ---------------- Hilfen ---------------- */
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const prog = lang => (S.prog[lang] = S.prog[lang] || {});
+function counts(lang, list) {
+  const p = prog(lang), now = Date.now();
+  let neu = 0, work = 0, sits = 0, due = 0;
+  list = list || ITEMS;
+  for (const it of list) {
+    const c = p[it.id];
+    if (!c) { neu++; continue; }
+    if (c.b >= 3) sits++; else work++;
+    if (c.d <= now) due++;
+  }
+  return {neu, work, sits, due, total: list.length};
+}
+const topicOn = (lang, t) => (S.settings.topics[lang] || {})[t] !== false;
+const stopicOn = (lang, t) => (S.settings.topics[lang] || {})["s:" + t] !== false;
+function wordSpan(text, lang, cls) {
+  const l = L(lang);
+  return `<span class="${cls || ""}${l.rtl ? " ar" : ""}" lang="${l.id}"${l.rtl ? ' dir="rtl"' : ""}>${esc(text)}</span>`;
+}
+function norm(s) {
+  return s.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/[’`´]/g, "'")
+    .replace(/\([^)]*\)/g, "").replace(/[^\p{L}\p{N}' ]/gu, " ").replace(/\s+/g, " ").trim();
+}
+const noArt = s => s.replace(/^(l'|le |la |les |el |los |las |the |a |an |un |une )/, "");
+function lev(a, b) {
+  const m = a.length, n = b.length; if (Math.abs(m - n) > 1) return 2;
+  const d = Array.from({length: m + 1}, (_, i) => [i]);
+  for (let j = 1; j <= n; j++) d[0][j] = j;
+  for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++)
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[m][n];
+}
+function check(input, targets) {
+  const a = norm(input), a2 = noArt(a).replace(/ /g, "");
+  if (!a) return 0;
+  let best = 0;
+  for (const t of targets.filter(Boolean)) {
+    const b = norm(t), b2 = noArt(b).replace(/ /g, "");
+    if (a === b || a2 === b2) return 2;
+    if (b2.length >= 5 && lev(a2, b2) <= 1) best = 1;
+  }
+  return best;
+}
+
+/* ---------------- Ansichten ---------------- */
+let cur = null; // aktuelle Sprache
+function show(view) {
+  for (const v of ["home", "lang", "learn", "abc", "pod", "talk"]) $(v).hidden = v !== view;
+  if (view !== "talk" && typeof TK !== "undefined" && TK.listening && DICT) { TK.listening = false; try { DICT.stop(); } catch (e) {} }
+  if (view !== "pod" && typeof stopPod === "function") stopPod();
+  window.scrollTo(0, 0);
+}
+function renderHome() {
+  document.documentElement.style.setProperty("--a", "#1f57c3");
+  $("langs").innerHTML = LANGS.map(l => {
+    const c = counts(l.id), cs = counts(l.id, SENTS), pct = Math.round(100 * (c.sits + cs.sits + (c.work + cs.work) * .4) / (c.total + cs.total));
+    return `<button class="tile" style="--a:${l.color}" data-lang="${l.id}">
+      <span class="hello${l.rtl ? " ar" : ""}" lang="${l.id}"${l.rtl ? ' dir="rtl"' : ""}>${esc(l.hello)}</span>
+      <span class="nm">${l.name}</span>
+      <span class="bar"><i style="width:${pct}%"></i></span>
+      <span class="meta">${c.sits} Wörter sitzen · ${cs.sits}/${cs.total} Sätze · ${c.due + cs.due ? (c.due + cs.due) + " fällig" : c.neu + " neue Wörter"}</span>
+    </button>`;
+  }).join("");
+}
+function renderLang() {
+  const l = L(cur), c = counts(cur);
+  document.documentElement.style.setProperty("--a", l.color);
+  $("lName").textContent = l.name;
+  $("lNative").textContent = l.native;
+  $("lStats").innerHTML = [["sitzen", c.sits], ["in Arbeit", c.work], ["neu", c.neu], ["heute fällig", c.due]]
+    .map(([k, v], i) => `<div class="${i === 3 ? "due" : ""}"><b>${v}</b>${k}</div>`).join("");
+  const q = buildQueue(true);
+  $("start").disabled = !q.length;
+  $("start").textContent = q.length ? `Lernen (${q.length})` : "Alles erledigt";
+  $("startHint").textContent = q.length ? `${q.filter(x => x.isNew).length} neue, ${q.filter(x => !x.isNew).length} Wiederholungen` : "Komm später wieder oder wähle mehr Themen.";
+  if (!CP.on) renderCourse();
+  podBoxRender();
+  $("abox").hidden = !ABC[cur];
+  if (ABC[cur]) {
+    const ca = counts(cur, ABC[cur]), qa = buildQueue(true, "abc");
+    const unit = cur === "zh" ? "Grundzeichen" : cur === "ja" ? "Hiragana" : "Buchstaben";
+    $("aTitle").textContent = cur === "zh" ? "Zeichen, Töne & Satzbau" : cur === "ar" ? "Arabisches Alphabet & Satzbau" : cur === "ja" ? "Hiragana & Satzbau" : "Kyrillisches Alphabet & Satzbau";
+    $("aText").textContent = (cur === "zh" ? "Wie chinesische Zeichen funktionieren, die vier Töne und Pinyin. " : cur === "ja" ? "Die drei japanischen Schriften und alle 46 Hiragana mit Beispielwort. " : "Alle Buchstaben mit Aussprache und Beispielwort. ") + `${ca.sits} von ${ca.total} ${unit} sitzen.`;
+    $("startA2").disabled = !qa.length; $("startA2").textContent = qa.length ? `${cur === "zh" ? "Zeichen" : cur === "ja" ? "Hiragana" : "Buchstaben"} üben (${qa.length})` : "Alles erledigt";
+  }
+  const qs = buildQueue(true, true), cs = counts(cur, SENTS);
+  $("startS").disabled = $("startS2").disabled = !qs.length;
+  $("startS").textContent = qs.length ? `Sätze üben (${qs.length})` : "Sätze: alles erledigt";
+  $("startS2").textContent = qs.length ? `Sätze üben (${qs.length})` : "Sätze erledigt";
+  $("startSHint").textContent = `${cs.sits} von ${cs.total} Sätzen sitzen`;
+  $("stopics").innerHTML = Object.entries(STOPICS).map(([k, v]) => {
+    const n = SENTS.filter(i => i.topic === k), s = n.filter(i => (prog(cur)[i.id] || {}).b >= 3).length;
+    return `<button class="chip" data-stopic="${k}" aria-pressed="${stopicOn(cur, k)}">${v} <small>${s}/${n.length}</small></button>`;
+  }).join("");
+  $("topics").innerHTML = Object.entries(TOPICS).map(([k, v]) => {
+    const n = ITEMS.filter(i => i.topic === k), s = n.filter(i => (prog(cur)[i.id] || {}).b >= 3).length;
+    return `<button class="chip" data-topic="${k}" aria-pressed="${topicOn(cur, k)}">${v} <small>${s}/${n.length}</small></button>`;
+  }).join("");
+  $("dir").value = S.settings.dir; $("newN").value = String(S.settings.newN);
+  $("rom").checked = S.settings.rom; $("auto").checked = S.settings.auto;
+  $("rom").closest("label").hidden = !l.rom;
+  const M = {flip: "Karteikarte", choice: "Auswahl", type: "Tippen", listen: "Hören"};
+  $("modes").innerHTML = Object.entries(M).map(([k, v]) => `<button class="chip" data-mode="${k}" aria-pressed="${!!S.settings.modes[k]}">${v}</button>`).join("");
+  $("resetAsk").hidden = true;
+  renderList();
+}
+function stateLabel(c) {
+  if (!c) return ["neu", false];
+  if (c.b >= 3) return ["sitzt", true];
+  return ["in Arbeit", false];
+}
+let LISTTAB = "w";
+function renderList() {
+  $("tabW").setAttribute("aria-pressed", LISTTAB === "w"); $("tabS").setAttribute("aria-pressed", LISTTAB === "s");
+  const term = norm($("q").value || "");
+  const rows = (LISTTAB === "s" ? SENTS : ITEMS).filter(i => !term || [i.de, fx(i, cur), romOf(i, cur)].some(x => norm(x).includes(term)));
+  $("list").innerHTML = rows.map(i => {
+    const [lab, on] = stateLabel(prog(cur)[i.id]), r = romOf(i, cur);
+    return `<div class="row">
+      <button class="play" data-say="${esc(i.id)}" aria-label="Aussprache: ${esc(i.de)}">${PLAY}</button>
+      <div class="t">${wordSpan(fx(i, cur), cur)}${r && S.settings.rom ? `<span class="r">${esc(r)}</span>` : ""}</div>
+      <div class="de">${esc(i.de)}</div>
+      <div class="st${on ? " on" : ""}">${lab}</div></div>`;
+  }).join("") || `<p class="hint">Nichts gefunden.</p>`;
+}
+function rerender() {
+  if (!$("home").hidden) renderHome();
+  if (!$("lang").hidden) renderLang();
+}
+
+/* ---------------- Lernrunde ---------------- */
+function buildQueue(dry, sent) {
+  const p = prog(cur), now = Date.now();
+  const pool = sent === "abc" ? (ABC[cur] || []) : sent ? SENTS.filter(i => stopicOn(cur, i.topic)) : ITEMS.filter(i => topicOn(cur, i.topic));
+  const due = pool.filter(i => p[i.id] && p[i.id].d <= now).sort((a, b) => p[a.id].d - p[b.id].d).slice(0, 25);
+  const fresh = pool.filter(i => !p[i.id]).slice(0, S.settings.newN);
+  return [...due.map(i => ({it: i, isNew: false})), ...fresh.map(i => ({it: i, isNew: true}))];
+}
+let R = null; // Runde
+function startRound(sent) {
+  const q = buildQueue(false, sent);
+  if (!q.length) return;
+  R = {queue: shuffle(q.filter(x => !x.isNew)).concat(q.filter(x => x.isNew)), total: q.length, done: 0, right: 0, wrong: 0, seen: new Set()};
+  // Neue Wörter auf die Runde verteilen
+  const old = R.queue.filter(x => !x.isNew), neu = R.queue.filter(x => x.isNew);
+  R.queue = [];
+  while (old.length || neu.length) { if (neu.length) R.queue.push(neu.shift()); if (old.length) R.queue.push(old.shift()); if (old.length) R.queue.push(old.shift()); }
+  show("learn");
+  nextCard();
+}
+function rate(it, q) {
+  const p = prog(cur), now = Date.now();
+  const c = p[it.id] || {b: 0, d: now, n: 0, l: 0};
+  c.n++;
+  if (q === 0) { c.b = 0; c.l++; c.d = now; }
+  else if (q === 1) { c.b = Math.max(1, c.b); c.d = now + Math.max(.5, IV[c.b] * .5) * DAY; }
+  else if (q === 2) { c.b = Math.min(7, c.b + 1); c.d = now + IV[c.b] * DAY; }
+  else { c.b = Math.min(7, c.b + 2); c.d = now + IV[c.b] * DAY; }
+  p[it.id] = c;
+  persist(cur);
+  return c;
+}
+function pickMode(x) {
+  const m = S.settings.modes, l = L(cur);
+  if (x.it.sent) return "build";
+  if (x.it.abc) return "abcq";
+  if (x.isNew && !R.seen.has(x.it.id)) return "flip";
+  const opts = ["flip", "choice", "type", "listen"].filter(k => m[k]);
+  if (!opts.length) return "flip";
+  return opts[Math.floor(Math.random() * opts.length)];
+}
+function dirFor() {
+  const d = S.settings.dir;
+  return d === "mix" ? (Math.random() < .5 ? "de" : "fx") : d;
+}
+function nextCard() {
+  $("pbar").style.width = (100 * R.done / R.total) + "%";
+  $("pcount").textContent = `${R.done}/${R.total}`;
+  if (!R.queue.length) return finish();
+  R.x = R.queue.shift();
+  R.mode = pickMode(R.x);
+  R.dir = R.mode === "listen" ? "fx" : (R.mode === "build" || R.mode === "abcq") ? "de" : dirFor();
+  R.answered = false;
+  draw();
+}
+function frontHTML(it, dir) {
+  const r = romOf(it, cur), l = L(cur);
+  if (dir === "fx") return `${wordSpan(fx(it, cur), cur, "w")}${r && S.settings.rom ? `<div class="rom">${esc(r)}</div>` : ""}`;
+  return `<span class="w">${esc(it.de)}</span>`;
+}
+function backHTML(it, dir) {
+  const r = romOf(it, cur);
+  const ans = dir === "fx" ? `<span class="w" style="font-size:28px">${esc(it.de)}</span>`
+    : `${wordSpan(fx(it, cur), cur, "w")}${r && S.settings.rom ? `<div class="rom">${esc(r)}</div>` : ""}`;
+  const nt = noteOf(it);
+  return `<div class="back">${ans}${nt ? `<div class="note">${esc(nt)}</div>` : ""}</div>`;
+}
+function drawBuild() {
+  const {it} = R.x, l = L(cur), t = tiles(it, cur);
+  const own = new Set(t);
+  const extra = shuffle(SENTS.filter(s => s.id !== it.id).flatMap(s => tiles(s, cur)).filter(w => !own.has(w))).filter((w, i, a) => a.indexOf(w) === i).slice(0, t.length > 3 ? 3 : 2);
+  R.bank = shuffle(t.concat(extra)).map((w, i) => ({w, i, used: false}));
+  R.built = []; R.hint = false;
+  const dirA = l.rtl ? ' dir="rtl"' : "";
+  $("stage").innerHTML = `<div class="kind">Bilde den Satz auf ${l.name}${R.x.isNew && !R.seen.has(it.id) ? " · neu" : ""}</div>
+    <div class="prompt" id="card"><span class="w" style="font-size:clamp(24px,5vw,34px)">${esc(it.de)}</span></div>
+    <div class="slots${l.rtl ? " ar" : ""}" id="slots"${dirA} lang="${l.id}" aria-label="Dein Satz"></div>
+    <div class="bank${l.rtl ? " ar" : ""}" id="bank"${dirA} lang="${l.id}"></div>
+    <div class="brow"><button class="btn" id="hint">Hinweis</button><button class="btn" id="clear">Leeren</button><button class="btn pri" id="checkB">Prüfen</button></div>
+    <div class="fb" id="fb"></div><div id="after"></div>`;
+  drawTiles();
+}
+function drawTiles() {
+  $("slots").innerHTML = R.built.map((b, k) => `<button class="tileb on" data-built="${k}">${esc(R.bank[b].w)}</button>`).join("") || `<span class="hint">Tippe die Wörter in der richtigen Reihenfolge an.</span>`;
+  $("bank").innerHTML = R.bank.map((b, k) => `<button class="tileb" data-bank="${k}"${b.used ? " disabled" : ""}>${esc(b.w)}</button>`).join("");
+}
+function checkBuild() {
+  if (R.answered) return;
+  const {it} = R.x, want = tiles(it, cur).join("\u0001"), got = R.built.map(b => R.bank[b].w).join("\u0001");
+  const ok = want === got;
+  R.answered = true;
+  document.querySelectorAll(".tileb,#hint,#clear,#checkB").forEach(b => b.disabled = true);
+  $("slots").classList.add(ok ? "ok" : "no");
+  const fb = $("fb");
+  fb.textContent = ok ? (R.hint ? "Richtig – mit Hinweis." : "Richtig!") : "Nicht ganz. So heißt der Satz:";
+  fb.className = "fb " + (ok ? "ok" : "no");
+  const r = romOf(it, cur);
+  $("card").insertAdjacentHTML("beforeend", `<div class="back"><button class="play" data-say="${esc(it.id)}" aria-label="Aussprache abspielen" style="position:static;margin:0 auto 8px">${PLAY}</button>${wordSpan(fx(it, cur), cur, "w")}${r && S.settings.rom ? `<div class="rom">${esc(r)}</div>` : ""}</div>`);
+  if (S.settings.auto) speak(fx(it, cur), cur);
+  R.pendingQ = ok ? (R.hint ? 1 : 2) : 0;
+  $("after").innerHTML = `<button class="btn pri next" id="cont">Weiter</button>`;
+  $("cont").focus();
+}
+function draw() {
+  const {it} = R.x, mode = R.mode, dir = R.dir, l = L(cur);
+  if (mode === "build") return drawBuild();
+  if (mode === "abcq") return drawAbcQ();
+  const kindTxt = {flip: R.x.isNew && !R.seen.has(it.id) ? "Neues Wort" : "Karteikarte", choice: "Wähle die richtige Bedeutung", type: dir === "de" ? `Schreib auf ${l.name}` + (l.rom ? " (Umschrift geht auch)" : "") : "Schreib auf Deutsch", listen: "Hör zu und wähle"}[mode];
+  const playBtn = `<button class="play" data-say="${esc(it.id)}" aria-label="Aussprache abspielen">${PLAY}</button>`;
+  let h = `<div class="kind">${kindTxt}</div><div class="prompt" id="card">`;
+  if (mode === "listen") h += `${playBtn}<span class="w" style="font-size:28px">?</span><div class="hint">Tippe auf den Lautsprecher, um es nochmal zu hören.</div>`;
+  else h += `${dir === "fx" ? playBtn : ""}${frontHTML(it, dir)}`;
+  h += `</div>`;
+  if (mode === "flip") h += `<button class="btn pri next" id="flip">Umdrehen</button>`;
+  if (mode === "choice" || mode === "listen") {
+    const others = shuffle(ITEMS.filter(i => i.id !== it.id && i.topic === it.topic)).slice(0, 3);
+    while (others.length < 3) others.push(shuffle(ITEMS.filter(i => i.id !== it.id && !others.includes(i)))[0]);
+    R.opts = shuffle([it, ...others]);
+    h += `<div class="answers">${R.opts.map((o, i) => `<button class="opt" data-opt="${i}"><span class="k">${i + 1}</span>${dir === "fx" ? esc(o.de) : wordSpan(fx(o, cur), cur)}</button>`).join("")}</div>`;
+  }
+  if (mode === "type") h += `<form class="typed" id="tform" autocomplete="off"><input id="tin" ${dir === "de" && l.rtl ? 'dir="auto"' : ""} placeholder="Antwort" aria-label="Antwort eingeben" autocapitalize="off" spellcheck="false"><button class="btn pri">Prüfen</button></form>`;
+  h += `<div class="fb" id="fb"></div><div id="after"></div>`;
+  $("stage").innerHTML = h;
+  if (mode === "type") $("tin").focus();
+  if (S.settings.auto && (mode === "listen" || (dir === "fx" && mode !== "type"))) speak(fx(it, cur), cur);
+}
+function reveal() {
+  if (R.answered) return;
+  R.answered = true;
+  const {it} = R.x;
+  $("card").insertAdjacentHTML("beforeend", backHTML(it, R.dir));
+  const f = $("flip"); if (f) f.remove();
+  if (R.dir === "de" && S.settings.auto) speak(fx(it, cur), cur);
+  if (R.dir === "de") $("card").insertAdjacentHTML("afterbegin", `<button class="play" data-say="${esc(it.id)}" aria-label="Aussprache abspielen">${PLAY}</button>`);
+  const isNew = R.x.isNew && !R.seen.has(it.id);
+  $("after").innerHTML = `<div class="rate">
+    <button data-rate="0">Nochmal<small>gleich wieder</small></button>
+    <button data-rate="1">Schwer<small>bald</small></button>
+    <button data-rate="2">Gut<small>${isNew ? "morgen" : "später"}</small></button>
+    <button data-rate="3">Leicht<small>viel später</small></button></div>`;
+}
+function afterAnswer(q, msg, ok) {
+  R.answered = true;
+  const fb = $("fb"); fb.textContent = msg; fb.className = "fb " + (ok ? "ok" : "no");
+  $("card").insertAdjacentHTML("beforeend", R.x.it.abc ? abcBack(R.x.it) : backHTML(R.x.it, R.dir));
+  if (R.mode === "listen" || R.dir === "de") speak(fx(R.x.it, cur), cur);
+  R.pendingQ = q;
+  $("after").innerHTML = `<button class="btn pri next" id="cont">Weiter</button>`;
+  $("cont").focus();
+}
+function commit(q) {
+  const x = R.x;
+  R.seen.add(x.it.id);
+  rate(x.it, q);
+  if (q === 0) { R.wrong++; R.queue.splice(Math.min(3, R.queue.length), 0, {it: x.it, isNew: false, again: true}); R.total++; }
+  else R.right++;
+  R.done++;
+  nextCard();
+}
+function choose(i) {
+  if (R.answered) return;
+  const o = R.opts[i], ok = o.id === R.x.it.id;
+  document.querySelectorAll(".opt").forEach((b, k) => { if (R.opts[k].id === R.x.it.id) b.classList.add("good"); else if (k === i) b.classList.add("wrong"); });
+  afterAnswer(ok ? 2 : 0, ok ? "Richtig!" : "Leider falsch.", ok);
+}
+function submitTyped() {
+  if (R.answered) return;
+  const v = $("tin").value, it = R.x.it;
+  const targets = R.dir === "de" ? [fx(it, cur), romOf(it, cur)] : it.de.split(/[\/(]/).map(s => s.replace(/\)/g, ""));
+  const r = check(v, targets);
+  $("tin").disabled = true;
+  afterAnswer(r === 2 ? 2 : r === 1 ? 1 : 0, r === 2 ? "Richtig!" : r === 1 ? "Fast – kleiner Tippfehler." : "Nicht ganz. So ist es richtig:", r > 0);
+}
+function finish() {
+  const c = counts(cur);
+  $("stage").innerHTML = `<div class="done"><h2>Runde geschafft</h2>
+    <p class="hint">${R.right} richtig, ${R.wrong} nochmal geübt.</p>
+    <div class="stats"><div><b>${c.sits}</b>sitzen</div><div><b>${c.work}</b>in Arbeit</div><div><b>${c.neu}</b>neu</div></div>
+    <button class="btn pri" id="backLang">Zurück zur Übersicht</button></div>`;
+  $("pbar").style.width = "100%";
+  R = null;
+}
+
+function arForms(ch) {
+  const T = "\u0640", nj = NOJOIN.includes(ch);
+  return [["allein", ch], ["Anfang", nj ? ch : ch + T], ["Mitte", T + ch + (nj ? "" : T)], ["Ende", T + ch]];
+}
+function symHTML(it, big) {
+  const ar = it.lang === "ar";
+  return `<span class="${big ? "w " : ""}${ar ? "ar" : ""}" lang="${it.lang}"${ar ? ' dir="rtl"' : ""} style="${big ? "font-size:clamp(56px,14vw,96px)" : ""}">${esc(it.sym)}</span>`;
+}
+function drawAbcQ() {
+  const {it} = R.x, list = ABC[cur], zh = cur === "zh";
+  const lab = o => zh ? `${o.rom} – ${o.hint}` : o.rom;
+  const others = shuffle(list.filter(o => o.id !== it.id && lab(o) !== lab(it))).filter((o, i, a) => a.findIndex(x => lab(x) === lab(o)) === i).slice(0, 3);
+  R.opts = shuffle([it, ...others]);
+  const isNew = R.x.isNew && !R.seen.has(it.id);
+  $("stage").innerHTML = `<div class="kind">${zh ? "Was bedeutet das Zeichen, wie spricht man es?" : "Welcher Laut ist das?"}${isNew ? " · neu" : ""}</div>
+    <div class="prompt" id="card">${symHTML(it, true)}${cur === "ar" ? `<div class="forms" dir="rtl">${arForms(it.sym).map(([k, v]) => `<span><b class="ar">${esc(v)}</b><small>${k}</small></span>`).join("")}</div>` : ""}</div>
+    <div class="answers">${R.opts.map((o, i) => `<button class="opt" data-opt="${i}"><span class="k">${i + 1}</span>${esc(lab(o))}</button>`).join("")}</div>
+    <div class="fb" id="fb"></div><div id="after"></div>`;
+}
+function abcBack(it) {
+  return `<div class="back"><div class="note" style="font-size:16px">${esc(it.hint)}</div>
+    <div style="margin-top:10px"><button class="play" data-say="${esc(it.id)}" aria-label="Beispiel anhören" style="position:static;display:inline-grid;vertical-align:middle">${PLAY}</button>
+    ${wordSpan(it.ex, it.lang, "exw")} <span class="hint">${esc(it.exR)} = ${esc(it.exDe)}</span></div></div>`;
+}
+function renderAbc() {
+  const l = L(cur), list = ABC[cur], ca = counts(cur, list), qa = buildQueue(true, "abc");
+  document.documentElement.style.setProperty("--a", l.color);
+  $("abcTitle").textContent = cur === "zh" ? "Chinesisch: Zeichen, Töne & Satzbau" : cur === "ar" ? "Arabisch: Alphabet & Satzbau" : cur === "ja" ? "Japanisch: Schrift & Satzbau" : "Russisch: Alphabet & Satzbau";
+  $("abcIntro").textContent = INTRO[cur];
+  $("startA").disabled = !qa.length;
+  $("startA").textContent = qa.length ? `${cur === "zh" ? "Zeichen" : cur === "ja" ? "Hiragana" : "Buchstaben"} üben (${qa.length})` : "Alles erledigt";
+  $("abcCount").textContent = `${ca.sits} von ${ca.total} sitzen`;
+  let h = "";
+  if (cur === "zh") {
+    h += `<h3>Die Töne</h3><p class="hint">Dieselbe Silbe „ma“ bedeutet je nach Tonhöhe etwas anderes. Tippe zum Anhören.</p><div class="tones">${ZH_TONES.map(t => {
+      const pts = t.c.map((v, i) => `${t.c.length === 1 ? 50 : 10 + i * 80 / (t.c.length - 1)},${54 - v * 10}`).join(" ");
+      return `<button class="tone" data-txt="${esc(t.z)}"><svg viewBox="0 0 100 60" aria-hidden="true">${[1, 2, 3, 4, 5].map(v => `<line x1="0" x2="100" y1="${54 - v * 10}" y2="${54 - v * 10}"/>`).join("")}${t.c.length === 1 ? `<circle cx="50" cy="${54 - t.c[0] * 10}" r="5"/>` : `<polyline points="${pts}"/>`}</svg>
+        <b>${esc(t.p)}</b><span class="zz">${esc(t.z)}</span><span>${esc(t.de)}</span><small>${esc(t.t)}</small></button>`;
+    }).join("")}</div>
+    <h3>Pinyin: Laute, die anders klingen als im Deutschen</h3><div class="pin">${ZH_PINYIN.map(([a, b]) => `<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("")}</div>
+    <h3>Grundzeichen</h3><p class="hint">Diese Bausteine stecken in vielen anderen Zeichen. Tippe zum Anhören.</p>`;
+  } else {
+    h += `<h3>Die ${list.length} ${cur === "ja" ? "Hiragana" : "Buchstaben"}</h3><p class="hint">Tippe auf einen Buchstaben, um das Beispielwort zu hören.${cur === "ar" ? " Darunter siehst du die Formen allein, am Anfang, in der Mitte und am Ende. Buchstaben mit nur zwei Formen verbinden sich nicht mit dem nächsten." : ""}</p>`;
+  }
+  h += `<div class="letters${cur === "ar" ? " arl" : ""}">${list.map(it => {
+    const st = (prog(cur)[it.id] || {}).b >= 3;
+    return `<button class="letter${st ? " sits" : ""}" data-say="${esc(it.id)}">
+      <span class="sym">${symHTML(it)}</span><b>${esc(it.rom)}</b>
+      ${cur === "ar" ? `<span class="forms mini" dir="rtl">${arForms(it.sym).slice(1).map(([, v]) => `<i class="ar">${esc(v)}</i>`).join("")}</span>` : ""}
+      <small>${esc(cur === "zh" ? it.hint : it.hint.replace(/^[^:]+: /, ""))}</small>
+      ${cur === "zh" ? "" : `<span class="ex">${wordSpan(it.ex, it.lang)} · ${esc(it.exDe)}</span>`}</button>`;
+  }).join("")}</div>`;
+  if (cur === "zh") h += `<h3>Zusammengesetzte Zeichen</h3><p class="hint">Viele Zeichen ergeben sich aus ihren Teilen, mal über die Bedeutung, mal über den Klang.</p><div class="parts">${ZH_PARTS.map(([z, p, de, how]) => `<button class="part" data-txt="${esc(z)}"><span class="zz">${esc(z)}</span><span><b>${esc(p)} · ${esc(de)}</b><small>${esc(how)}</small></span></button>`).join("")}</div>`;
+  h += `<h3>So werden Sätze gebaut</h3><div class="rules">${RULES[cur].map(([t, e, ex, r, lit, de]) => `<div class="rule">
+    <h4>${esc(t)}</h4><p>${esc(e)}</p>
+    <div class="exm"><button class="play" data-txt="${esc(ex)}" aria-label="Beispiel anhören">${PLAY}</button>
+      <div>${wordSpan(ex, cur, "big")}<div class="hint">${esc(r)}</div><div class="lit">wörtlich: ${esc(lit)}</div><div><b>${esc(de)}</b></div></div></div></div>`).join("")}</div>`;
+  $("abcBody").innerHTML = h;
+}
+
+/* ---------------- Hörkurs: Erklär-Tonspur je Sprache ----------------
+   Jede Zeile: [Sprache, Text]. "de" = Erklärung, sonst Beispiel in der Fremdsprache. */
+const COURSE = {
+en: [
+["de","Willkommen zum Überblick Englisch. In wenigen Minuten erfährst du, wie englische Sätze gebaut sind."],
+["de","Erstens: Die Wortstellung ist fest. Subjekt, Verb, Objekt, fast immer in dieser Reihenfolge. Anders als im Deutschen rutscht das Verb nie ans Satzende."],
+["en","I love you."],
+["de","Wörtlich: Ich, liebe, dich. Auch nach „dass“ bleibt die Reihenfolge gleich. Ich weiß, dass du mich liebst, heißt:"],
+["en","I know that you love me."],
+["de","Zweitens: Verben ändern sich kaum. Nur bei he, she und it kommt in der Gegenwart ein s dazu."],
+["en","I work. You work. She works."],
+["de","Drittens: Es gibt nur einen bestimmten Artikel, the, für alle Wörter. Kein der, die, das. Nomen haben kein Geschlecht."],
+["en","the man, the woman, the child."],
+["de","Viertens: Fragen und Verneinungen bildet man meist mit dem Hilfsverb do. Aus „you speak German“ wird die Frage:"],
+["en","Do you speak German?"],
+["de","Und die Verneinung, ich verstehe nicht, heißt:"],
+["en","I don't understand."],
+["de","Bei to be, also sein, und bei can braucht man kein do. Man stellt das Verb einfach nach vorne:"],
+["en","Is it far? Can I pay by card?"],
+["de","Fünftens: Für das, was gerade passiert, nimmt man die Verlaufsform mit i n g."],
+["en","I am learning English."],
+["de","Ein Tipp zum Schluss: Im Englischen folgt die Aussprache oft nicht der Schreibung. Hör dir deshalb die Wörter in der App immer an. Viel Erfolg!"]
+],
+fr: [
+["de","Willkommen zum Überblick Französisch. Hier erfährst du, wie französische Sätze aufgebaut sind."],
+["de","Erstens: Die Grundstellung ist Subjekt, Verb, Objekt."],
+["fr","Je voudrais un café."],
+["de","Wörtlich: Ich, möchte, einen Kaffee."],
+["de","Zweitens: Jedes Nomen ist männlich oder weiblich. Das zeigt der Artikel: le für männlich, la für weiblich, les für die Mehrzahl. Vor einem Vokal wird daraus l mit Apostroph."],
+["fr","le pain, la gare, les toilettes, l'eau."],
+["de","Drittens: Adjektive stehen meistens hinter dem Nomen und passen sich an. Ein blaues Haus heißt:"],
+["fr","une maison bleue."],
+["de","Ein paar kurze, häufige Adjektive wie grand, petit und bon stehen aber davor."],
+["de","Viertens: Die Verneinung umrahmt das Verb mit ne und pas."],
+["fr","Je ne comprends pas."],
+["de","Wörtlich: Ich, nicht, verstehe, nicht. Im Alltag fällt das ne oft weg."],
+["de","Fünftens: Fragen. Am einfachsten lässt man die Stimme am Ende hochgehen."],
+["fr","Tu parles allemand ?"],
+["de","Oder man setzt est-ce que davor:"],
+["fr","Est-ce que tu parles allemand ?"],
+["de","Fragewörter wie où, also wo, stehen vorne oder im Alltag auch hinten:"],
+["fr","Où est la gare ? Tu viens d'où ?"],
+["de","Sechstens: Verben werden gebeugt, aber viele Endungen hört man gar nicht. Diese drei klingen gleich:"],
+["fr","Je parle, tu parles, il parle."],
+["de","Siebtens: Fremde siezt man mit vous, Freunde duzt man mit tu."],
+["de","Und ein Tipp zur Aussprache: Konsonanten am Wortende spricht man meist nicht. Bei Paris hört man kein s. Viel Erfolg!"]
+],
+es: [
+["de","Willkommen zum Überblick Spanisch. Spanisch ist für Deutschsprachige gut zugänglich, weil man fast alles so spricht, wie man es schreibt."],
+["de","Erstens: Die Grundstellung ist Subjekt, Verb, Objekt. Das Subjekt lässt man aber oft weg, denn die Verbendung zeigt schon, wer etwas tut."],
+["es","Hablo alemán."],
+["de","Wörtlich: Spreche Deutsch. Das o am Ende bedeutet: ich. So ändern sich die Endungen:"],
+["es","hablo, hablas, habla."],
+["de","Ich spreche, du sprichst, er oder sie spricht."],
+["de","Zweitens: Nomen sind männlich oder weiblich. Männlich mit el, oft auf o. Weiblich mit la, oft auf a."],
+["es","el amigo, la amiga."],
+["de","Drittens: Adjektive stehen meist hinter dem Nomen und passen sich an."],
+["es","la tienda abierta."],
+["de","Wörtlich: der Laden, geöffnet. Also: der offene Laden."],
+["de","Viertens: Die Verneinung ist einfach. No steht vor dem Verb."],
+["es","No entiendo."],
+["de","Fünftens: Fragen. Die Wortstellung bleibt oft gleich, nur die Stimme geht hoch. Geschrieben steht am Anfang ein umgedrehtes Fragezeichen."],
+["es","¿Hablas alemán?"],
+["de","Sechstens: Es gibt zwei Verben für sein. Ser für Dauerhaftes und Herkunft, estar für Zustände und Orte."],
+["es","Soy de Alemania. Estoy bien. ¿Dónde está la estación?"],
+["de","Ich bin aus Deutschland. Mir geht es gut. Wo ist der Bahnhof? Ein Tipp zum Schluss: Achte auf die Betonung, sie kann Wörter unterscheiden. Viel Erfolg!"]
+],
+ru: [
+["de","Willkommen zum Überblick Russisch. Russisch klingt zuerst fremd, ist aber logisch gebaut. Hier die wichtigsten Regeln."],
+["de","Erstens: Es gibt keine Artikel, also kein der, die, das und kein ein."],
+["ru","Где вокзал?"],
+["de","Wörtlich: Wo Bahnhof?"],
+["de","Zweitens: In der Gegenwart lässt man das Verb sein einfach weg."],
+["ru","Я студент."],
+["de","Ich Student. Das heißt: Ich bin Student."],
+["de","Drittens: Nomen haben drei Geschlechter. Man erkennt es meist am Ende: Konsonant für männlich, a oder ja für weiblich, o oder e für sächlich."],
+["ru","вокзал, улица, окно."],
+["de","Bahnhof, Straße, Fenster."],
+["de","Viertens, und das ist das Wichtigste: Es gibt sechs Fälle. Je nach Rolle im Satz und nach Präposition ändert sich die Endung. Aus Germanija, Deutschland, wird nach iz, dem Wort für aus:"],
+["ru","Я из Германии."],
+["de","Weil die Endungen die Rolle zeigen, ist die Wortstellung recht frei. Pronomen stehen oft vor dem Verb."],
+["ru","Я тебя люблю."],
+["de","Wörtlich: Ich, dich, liebe."],
+["de","Fünftens: Die Verneinung ne steht direkt vor dem Verb."],
+["ru","Я не понимаю."],
+["de","Sechstens: Ja-Nein-Fragen sehen aus wie Aussagen. Nur die Stimme geht auf dem wichtigen Wort hoch."],
+["ru","Это далеко?"],
+["de","Siebtens: Viele Verben gibt es als Paar, je nachdem, ob eine Handlung abgeschlossen ist oder nicht. Das kommt später. Für den Anfang reichen feste Wendungen."],
+["de","Ein Tipp zur Aussprache: Ein unbetontes o klingt wie a. Das Wort für Milch, moloko, spricht man ungefähr malakó. Viel Erfolg!"]
+],
+ar: [
+["de","Willkommen zum Überblick Arabisch. In der App lernst du Hocharabisch. Das versteht man in der ganzen arabischen Welt. Im Alltag sprechen die Menschen zusätzlich regionale Dialekte."],
+["de","Erstens: Man schreibt und liest von rechts nach links. Kurze Vokale werden meist nicht geschrieben."],
+["de","Zweitens: Ein Satz kann ganz ohne Verb sein. In der Gegenwart gibt es kein ist."],
+["ar","أنا طالب."],
+["de","Wörtlich: Ich Student. Das heißt: Ich bin Student."],
+["de","Drittens: Der Artikel al wird vorne an das Wort gehängt, für alle Geschlechter gleich."],
+["ar","المطار."],
+["de","Al-matar, der Flughafen. Vor bestimmten Lauten gleicht sich das l an. Aus al-schari wird asch-schari, die Straße."],
+["ar","الشارع."],
+["de","Viertens: Nomen sind männlich oder weiblich. Weibliche Wörter enden oft auf a, geschrieben mit einem eigenen Zeichen, der Ta marbuta."],
+["ar","طالب، طالبة."],
+["de","Student, Studentin."],
+["de","Fünftens: Adjektive stehen hinter dem Nomen und passen sich an."],
+["ar","يوما سعيدا."],
+["de","Wörtlich: einen Tag, einen glücklichen. Also: einen schönen Tag."],
+["de","Sechstens: Besitz hängt man als Endung an. i heißt mein, uk heißt dein."],
+["ar","اسمي، اسمك."],
+["de","Siebtens: Ja-Nein-Fragen beginnen mit dem Fragewort hal."],
+["ar","هل هو بعيد؟"],
+["de","Ist es weit? Achtens: Viele Wörter ändern sich, je nachdem, ob man einen Mann oder eine Frau anspricht. Deshalb findest du in der App Hinweise zur weiblichen Form."],
+["de","Ein Tipp zum Schluss: Viele Wörter sind aus drei Grundkonsonanten gebaut. Aus k, t, b entstehen kitab, Buch, und maktab, Büro. Wer die Wurzel erkennt, errät viele Wörter. Viel Erfolg!"]
+],
+zh: [
+["de","Willkommen zum Überblick Chinesisch. Die gute Nachricht zuerst: Die chinesische Grammatik ist in vielem einfacher als die deutsche."],
+["de","Erstens: Verben verändern sich nie. Es gibt keine Endungen für ich, du oder er und keine Zeitformen wie im Deutschen."],
+["zh","我是学生。你是学生。"],
+["de","Ich bin Student, du bist Student. Das Verb shi bleibt gleich."],
+["de","Zweitens: Die Grundreihenfolge ist Subjekt, Verb, Objekt."],
+["zh","我爱你。"],
+["de","Ich liebe dich."],
+["de","Drittens: Zeit und Ort stehen vor dem Verb. Erst wann, dann wo, dann was passiert."],
+["zh","我今天在家吃饭。"],
+["de","Wörtlich: Ich, heute, zu Hause, essen. Also: Ich esse heute zu Hause."],
+["de","Viertens: Eine Ja-Nein-Frage bildet man, indem man ma ans Ende setzt."],
+["zh","你好吗？"],
+["de","Fünftens: Fragewörter stehen dort, wo die Antwort stehen würde. Der Satz wird nicht umgestellt."],
+["zh","洗手间在哪里？"],
+["de","Wörtlich: Toilette, befindet sich, wo?"],
+["de","Sechstens: Die Verneinung bu steht vor dem Verb."],
+["zh","我不明白。"],
+["de","Ich verstehe nicht. Siebtens: Adjektive brauchen kein sein. Man setzt meist hen davor, das eigentlich sehr heißt."],
+["zh","我很好。"],
+["de","Achtens: Beim Zählen braucht man ein Zählwort zwischen Zahl und Nomen, so wie im Deutschen ein Glas Wasser. Das häufigste ist ge."],
+["zh","一个朋友。"],
+["de","Ein Freund. Und das Wichtigste zum Schluss: die Töne. Jede Silbe hat einen Ton, und er verändert die Bedeutung. Übe sie im Bereich Zeichen, Töne und Satzbau. Viel Erfolg!"]
+]
+};
+let CP = {on: false, paused: false, idx: -1, rate: 1, web: false};
+let ttsHooked = false;
+function hookTTS() {
+  if (ttsHooked || !TTS) return; ttsHooked = true;
+  try {
+    TTS.onLine(({id}) => {
+      const s = String(id == null ? "" : id);
+      if (CP.on && s.startsWith("c")) markLine(+s.slice(1));
+      if (PP.on && s.startsWith("p")) { const [c, i] = s.slice(1).split("-").map(Number); podMark(c, i); }
+    });
+    TTS.onState(({state}) => {
+      if (PP.on && !PP.web) { if (state === "paused") PP.paused = true; else if (state === "speaking") PP.paused = false; podBtn(); }
+      if (!CP.on || CP.web) return;
+      if (state === "paused") CP.paused = true;
+      else if (state === "speaking") CP.paused = false;
+      else if (state === "idle") { CP.on = false; CP.paused = false; }
+      courseBtn();
+    });
+  } catch (e) {}
+}
+function markLine(i) {
+  CP.idx = i;
+  document.querySelectorAll(".cl").forEach(b => b.classList.toggle("now", +b.dataset.cl === i));
+  const el = document.querySelector(`.cl[data-cl="${i}"]`), box = $("ctext");
+  if (el && box && box.open !== false) el.scrollIntoView({block: "nearest", behavior: "smooth"});
+}
+function courseBtn() {
+  const b = $("cplay"); if (!b) return;
+  b.textContent = CP.on && !CP.paused ? "Pause" : CP.on && CP.paused ? "Weiter anhören" : CP.idx > 0 ? "Von vorn abspielen" : "Abspielen";
+  $("cstop").hidden = !CP.on;
+}
+function stopCourse() {
+  if (!CP.on) return;
+  CP.on = false; CP.paused = false;
+  try { if (CP.web) speechSynthesis.cancel(); else if (TTS) TTS.stop(); } catch (e) {}
+  courseBtn();
+}
+function playCourse(from) {
+  stopCourse(); stopPod();
+  const c = COURSE[cur], l = L(cur);
+  CP.on = true; CP.paused = false;
+  markLine(from);
+  if (TTS) {
+    hookTTS(); CP.web = false;
+    const lines = c.slice(from).map(([lg, text], k) => ({text, language: lg === "de" ? "de" : l.tts, voice: lg === "de" ? "rounded" : "airy", rate: CP.rate, id: "c" + (from + k)}));
+    TTS.speak(lines).catch(e => { if (e && e.code !== "viewer_stopped" && CP.on && !CP.web) webCourse(from); });
+  } else webCourse(from);
+  courseBtn();
+}
+function webCourse(from) {
+  CP.web = true;
+  try {
+    speechSynthesis.cancel();
+    const c = COURSE[cur], l = L(cur), voices = speechSynthesis.getVoices();
+    c.slice(from).forEach(([lg, text], k) => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = lg === "de" ? "de-DE" : l.web; u.rate = .95 * CP.rate;
+      const v = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(lg === "de" ? "de" : l.tts)); if (v) u.voice = v;
+      u.onstart = () => { if (CP.on) markLine(from + k); };
+      if (k === c.length - from - 1) u.onend = () => { CP.on = false; courseBtn(); };
+      speechSynthesis.speak(u);
+    });
+  } catch (e) { CP.on = false; }
+  courseBtn();
+}
+function toggleCourse() {
+  if (!CP.on) return playCourse(0);
+  try {
+    if (CP.paused) { CP.paused = false; CP.web ? speechSynthesis.resume() : TTS.resume(); }
+    else { CP.paused = true; CP.web ? speechSynthesis.pause() : TTS.pause(); }
+  } catch (e) {}
+  courseBtn();
+}
+function renderCourse() {
+  const c = COURSE[cur], l = L(cur);
+  const sec = Math.round(c.reduce((s, [, t]) => s + t.length, 0) / 14 + c.length * .6);
+  $("cTitle").textContent = `So funktioniert ${l.name}`;
+  $("cMeta").textContent = `Hörkurs · etwa ${Math.max(1, Math.round(sec / 60))} Minuten · Aufbau, Grammatik, Wortstellung`;
+  $("clines").innerHTML = c.map(([lg, t], i) => lg === "de"
+    ? `<button class="cl" data-cl="${i}">${esc(t)}</button>`
+    : `<button class="cl ex" data-cl="${i}">${wordSpan(t, cur)}</button>`).join("");
+  CP.idx = -1; courseBtn();
+}
+
+/* ---------------- Podcast ----------------
+   Folgen liegen als Textdateien in podcast/<sprache>.txt:
+   "# Kapitel", "A: Mia", "B: Jonas", "<sprache>: Beispiel in der Fremdsprache" */
+const POD_LANGS = ["fr", "en", "es", "ru", "ar", "zh", "tr", "nl", "ja"];
+const POD = {};
+const WHO = {A: "Mia", B: "Jonas"};
+let PP = {on: false, paused: false, web: false, ch: 0, idx: 0, rate: 1};
+async function loadPod(lang) {
+  if (POD[lang]) return POD[lang];
+  const r = await fetch("podcast/" + lang + ".txt");
+  if (!r.ok) throw new Error("load");
+  const txt = await r.text(), chapters = [];
+  for (const raw of txt.split("\n")) {
+    const line = raw.trim(); if (!line) continue;
+    if (line.startsWith("# ")) { chapters.push({title: line.slice(2), lines: []}); continue; }
+    const m = line.match(/^([A-Za-z]+):\s*(.*)$/); if (!m || !chapters.length) continue;
+    const who = m[1] === "A" || m[1] === "B" ? m[1] : "X";
+    chapters[chapters.length - 1].lines.push({who, lang: who === "X" ? m[1] : "de", text: m[2]});
+  }
+  chapters.forEach(c => c.sec = Math.round(c.lines.reduce((s, l) => s + l.text.length, 0) / 14 + c.lines.length * .5));
+  return POD[lang] = {chapters, sec: chapters.reduce((s, c) => s + c.sec, 0)};
+}
+const podPos = () => ((S.settings.pod || {})[cur]) || {ch: 0, idx: 0};
+function savePodPos() {
+  S.settings.pod = S.settings.pod || {};
+  S.settings.pod[cur] = {ch: PP.ch, idx: PP.idx};
+  persist("settings");
+}
+const mins = s => Math.max(1, Math.round(s / 60));
+function podBoxRender() {
+  const box = $("pbox"), has = POD_LANGS.includes(cur);
+  $("pbTitle").textContent = `Podcast: ${L(cur).name} verstehen`;
+  $("openPod").disabled = !has;
+  if (!has) { $("pbMeta").textContent = "Diese Folge ist in Arbeit und kommt bald."; return; }
+  const p = podPos();
+  $("pbMeta").textContent = "Eine ausführliche Folge mit Mia und Jonas: Aussprache, Satzbau, Verben, Fragen, Alltagsszenen. Etwa 20–25 Minuten.";
+  $("openPod").textContent = p.ch || p.idx ? "Weiterhören" : "Folge anhören";
+  loadPod(cur).then(d => { if (POD_LANGS.includes(cur)) $("pbMeta").textContent = `Eine ausführliche Folge mit Mia und Jonas, ${d.chapters.length} Kapitel, etwa ${mins(d.sec)} Minuten.` + (p.ch || p.idx ? ` Du warst in Kapitel ${p.ch + 1}.` : ""); }).catch(() => {});
+}
+async function openPod() {
+  stopCourse();
+  show("pod");
+  $("podTitle").textContent = `${L(cur).name} verstehen`;
+  $("podChapters").innerHTML = ""; $("podText").innerHTML = `<p class="hint">Folge wird geladen …</p>`;
+  try { await loadPod(cur); } catch (e) { $("podText").innerHTML = `<p class="hint">Die Folge konnte nicht geladen werden. Versuch es später nochmal.</p>`; return; }
+  const p = podPos(); PP.ch = Math.min(p.ch, POD[cur].chapters.length - 1); PP.idx = p.idx || 0;
+  renderPod();
+}
+function renderPod() {
+  const d = POD[cur];
+  $("podMeta").textContent = `Podcast · ${d.chapters.length} Kapitel · etwa ${mins(d.sec)} Minuten · mit Mia und Jonas`;
+  $("podChapters").innerHTML = d.chapters.map((c, i) => `<button class="pch${i === PP.ch ? " on" : ""}" data-pch="${i}"><span class="n">${i + 1}</span><span>${esc(c.title)}<small>${mins(c.sec)} Min.</small></span></button>`).join("");
+  const c = d.chapters[PP.ch];
+  $("podText").innerHTML = `<h3>${PP.ch + 1}. ${esc(c.title)}</h3>` + c.lines.map((l, i) => l.who === "X"
+    ? `<button class="pl ex${i === PP.idx && (PP.on || PP.idx) ? " now" : ""}" data-pl="${i}">${wordSpan(l.text, cur)}</button>`
+    : `<button class="pl${i === PP.idx && (PP.on || PP.idx) ? " now" : ""}" data-pl="${i}"><b class="who ${l.who}">${WHO[l.who]}</b>${esc(l.text)}</button>`).join("");
+  podBtn();
+}
+function podMark(ch, i) {
+  if (ch !== PP.ch) { PP.ch = ch; renderPod(); }
+  PP.idx = i;
+  document.querySelectorAll(".pl").forEach(b => b.classList.toggle("now", +b.dataset.pl === i));
+  const el = document.querySelector(`.pl[data-pl="${i}"]`);
+  if (el) el.scrollIntoView({block: "center", behavior: "smooth"});
+  savePodPos();
+}
+function podBtn() {
+  const b = $("podPlay"); if (!b) return;
+  b.textContent = PP.on && !PP.paused ? "Pause" : "Abspielen";
+  b.setAttribute("aria-label", b.textContent);
+  $("podNow").textContent = POD[cur] ? `Kapitel ${PP.ch + 1} von ${POD[cur].chapters.length}: ${POD[cur].chapters[PP.ch].title}` : "";
+}
+function stopPod() {
+  if (!PP.on) return;
+  PP.on = false; PP.paused = false;
+  try { if (PP.web) speechSynthesis.cancel(); else if (TTS) TTS.stop(); } catch (e) {}
+  podBtn();
+}
+function playPod(ch, from) {
+  stopPod(); stopCourse();
+  const d = POD[cur], l = L(cur);
+  if (!d) return;
+  if (ch >= d.chapters.length) { PP.ch = 0; PP.idx = 0; savePodPos(); renderPod(); return; }
+  PP.on = true; PP.paused = false;
+  podMark(ch, from);
+  const lines = d.chapters[ch].lines.slice(from);
+  if (TTS) {
+    hookTTS(); PP.web = false;
+    TTS.speak(lines.map((x, k) => ({text: x.text, language: x.who === "X" ? l.tts : "de", voice: x.who === "A" ? "rounded" : x.who === "B" ? "glassy" : "airy", rate: PP.rate, id: "p" + ch + "-" + (from + k)})))
+      .then(() => { if (PP.on && !PP.web) { PP.on = false; playPod(ch + 1, 0); } })
+      .catch(e => { if (e && e.code !== "viewer_stopped" && PP.on && !PP.web) webPod(ch, from); });
+  } else webPod(ch, from);
+  podBtn();
+}
+function webPod(ch, from) {
+  PP.web = true;
+  try {
+    speechSynthesis.cancel();
+    const d = POD[cur], l = L(cur), voices = speechSynthesis.getVoices(), lines = d.chapters[ch].lines;
+    const deVoices = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith("de"));
+    lines.slice(from).forEach((x, k) => {
+      const u = new SpeechSynthesisUtterance(x.text);
+      u.lang = x.who === "X" ? l.web : "de-DE"; u.rate = .95 * PP.rate;
+      const v = x.who === "X" ? voices.find(v => v.lang && v.lang.toLowerCase().startsWith(l.tts)) : deVoices[x.who === "B" && deVoices.length > 1 ? 1 : 0];
+      if (v) u.voice = v;
+      u.onstart = () => { if (PP.on) podMark(ch, from + k); };
+      if (from + k === lines.length - 1) u.onend = () => { if (PP.on) { PP.on = false; playPod(ch + 1, 0); } };
+      speechSynthesis.speak(u);
+    });
+  } catch (e) { PP.on = false; }
+  podBtn();
+}
+function togglePod() {
+  if (!PP.on) return playPod(PP.ch, PP.idx);
+  try {
+    if (PP.paused) { PP.paused = false; PP.web ? speechSynthesis.resume() : TTS.resume(); }
+    else { PP.paused = true; PP.web ? speechSynthesis.pause() : TTS.pause(); }
+  } catch (e) {}
+  podBtn();
+}
+
+/* ---------------- Gespräch mit KI ---------------- */
+const SCENES = {
+  kennen: ["Kennenlernen", "Du bist eine freundliche, etwa gleichaltrige Person, die den Lernenden gerade auf einer Feier kennenlernt. Smalltalk über Name, Herkunft, Wohnort, Arbeit oder Studium, Hobbys."],
+  cafe: ["Im Café", "Du bist Bedienung in einem Café. Der Lernende ist Gast. Begrüße, nimm die Bestellung auf, frag nach Größe oder Extras, ob hier oder zum Mitnehmen, und kassiere am Ende."],
+  weg: ["Nach dem Weg fragen", "Du bist ein hilfsbereiter Passant in einer Stadt. Der Lernende sucht einen Ort (zum Beispiel Bahnhof, Apotheke, Museum, Hotel). Beschreibe den Weg einfach: geradeaus, links, rechts, an der Ampel, Minuten zu Fuß."],
+  restaurant: ["Im Restaurant", "Du bist Kellner oder Kellnerin in einem Restaurant. Tisch zuweisen, Getränke, Essen empfehlen, Bestellung aufnehmen, später fragen ob es geschmeckt hat, Rechnung."],
+  hotel: ["Hotel-Check-in", "Du arbeitest an der Rezeption eines Hotels. Der Lernende checkt ein: Name, Reservierung, Anzahl der Nächte, Frühstück, WLAN, Zimmernummer."],
+  markt: ["Auf dem Markt", "Du bist Verkäufer oder Verkäuferin an einem Obst- und Gemüsestand. Preise, Mengen, Empfehlungen, Bezahlen."],
+  frei: ["Freies Gespräch", "Du bist ein neugieriger, freundlicher Gesprächspartner. Frag den Lernenden, worüber er sprechen möchte, und führe ein lockeres Gespräch über sein Thema."]
+};
+const LEVELS = {a1: ["Anfänger", "Sehr kurze, einfache Sätze mit den häufigsten Wörtern, höchstens zwei Sätze, Gegenwart. Sprich langsam und klar."], a2: ["Etwas Erfahrung", "Einfache Sätze, höchstens drei, Alltagswortschatz, auch einfache Vergangenheit und Zukunft."], b1: ["Fortgeschritten", "Natürliche Alltagssprache, normale Sätze, auch Nebensätze, aber kein Fachjargon."]};
+let SAMPLE = null, DICT = null;
+(async () => { try { if (window.claude && window.claude.use) { SAMPLE = await window.claude.use("sample"); DICT = await window.claude.use("dictation"); talkUI(); } } catch (e) {} })();
+let TK = {scene: "kennen", level: "a1", hist: [], busy: false, listening: false, heard: "", partial: "", showDe: false, slow: false, ideas: [], ac: null};
+const talkSet = () => (S.settings.talk = S.settings.talk || {level: "a1", me: "x"});
+function talkUI() {
+  if (!$("talk")) return;
+  $("tMic").hidden = !DICT;
+  $("tNoMic").hidden = !!DICT;
+  $("tBox").hidden = !SAMPLE;
+  hookDict();
+  if (!SAMPLE) { $("talkMeta").textContent = "Gespräche brauchen Claude. In dieser Ansicht ist das gerade nicht verfügbar."; }
+}
+function talkPrompt(extra) {
+  const l = L(cur), st = talkSet(), sc = SCENES[TK.scene], lv = LEVELS[st.level];
+  const me = st.me === "m" ? "Der Lernende ist ein Mann." : st.me === "f" ? "Die Lernende ist eine Frau." : "Das Geschlecht des Lernenden ist unbekannt; vermeide wenn möglich Formen, die davon abhängen.";
+  const rom = l.rom ? `"rom": Umschrift von reply (${cur === "zh" ? "Pinyin mit Tonzeichen" : cur === "ar" ? "wissenschaftliche Umschrift mit Längen" : cur === "ja" ? "Hepburn-Romaji mit Längenstrichen" : "lateinische Umschrift"}),` : `"rom": "",`;
+  const lines = TK.hist.map(h => (h.who === "ai" ? "Du: " : "Lernender: ") + h.text).join("\n");
+  return `Du bist Gesprächspartner in der Sprachlern-App Wortweise. Der Lernende spricht Deutsch als Muttersprache und übt ${l.name}${cur === "ar" ? " (modernes Hocharabisch)" : cur === "zh" ? " (Hochchinesisch, Kurzzeichen)" : cur === "ja" ? " (Standardjapanisch, höfliche desu/masu-Form, Kanji mit Kana gemischt wie üblich)" : ""}.
+Rolle und Situation: ${sc[1]}
+Niveau: ${lv[0]}. ${lv[1]}
+${me}
+Regeln:
+- Antworte IMMER nur auf ${l.name}, bleib in deiner Rolle, wie in einem echten Gespräch. Kein Deutsch in "reply".
+- Sei natürlich und freundlich, reagiere auf das Gesagte und stell meistens eine Rückfrage, damit das Gespräch weiterläuft.
+- Der Lernende spricht über Spracherkennung: ignoriere fehlende Satzzeichen, Groß-/Kleinschreibung und kleine Erkennungsfehler.
+- Sagt der Lernende etwas auf Deutsch oder weiß nicht weiter, antworte trotzdem einfach auf ${l.name} und hilf ihm in der Rolle weiter.
+- "fix": Wenn die letzte Äußerung des Lernenden einen echten Fehler hatte (Grammatik, falsches Wort, unnatürlich), erkläre ihn in höchstens einem kurzen deutschen Satz, sonst "". Keine Korrektur bei Satzzeichen oder Erkennungsfehlern.
+- "better": die korrigierte, natürliche Version seiner Äußerung auf ${l.name}, nur wenn "fix" nicht leer ist, sonst "".
+- "ideas": zwei kurze, passende Antworten, die der Lernende als Nächstes sagen könnte, auf seinem Niveau.
+${extra || ""}
+Bisheriges Gespräch:
+${lines || "(noch nichts – beginne du das Gespräch passend zur Situation)"}
+
+Antworte nur mit JSON in genau dieser Form:
+{"reply": "deine Antwort auf ${l.name}", ${rom} "de": "deutsche Übersetzung von reply", "fix": "", "better": "", "ideas": [{"fx": "Satz auf ${l.name}", "rom": "${l.rom ? "Umschrift" : ""}", "de": "Übersetzung"}]}`;
+}
+async function talkAsk() {
+  if (!SAMPLE || TK.busy) return;
+  TK.busy = true; talkRender();
+  TK.ac = new AbortController();
+  try {
+    const r = await SAMPLE.json(talkPrompt(), {modelTier: "default", cache: false, signal: TK.ac.signal});
+    const last = TK.hist[TK.hist.length - 1];
+    if (last && last.who === "me" && r.fix) { last.fix = String(r.fix); last.better = String(r.better || ""); }
+    TK.hist.push({who: "ai", text: String(r.reply || ""), rom: String(r.rom || ""), de: String(r.de || "")});
+    TK.ideas = Array.isArray(r.ideas) ? r.ideas.slice(0, 2).map(x => ({fx: String(x.fx || ""), rom: String(x.rom || ""), de: String(x.de || "")})) : [];
+    TK.busy = false; talkRender();
+    talkSay(TK.hist[TK.hist.length - 1].text);
+  } catch (e) {
+    TK.busy = false;
+    const msg = e && e.code === "rate_limited" ? "Gerade zu viele Anfragen. Warte einen Moment und versuch es dann nochmal." : e && e.code === "not_granted" ? "Claude-Antworten sind für diese Seite nicht erlaubt." : e && e.name === "AbortError" ? "" : "Die Antwort hat nicht geklappt. Versuch es nochmal.";
+    if (msg) TK.err = msg;
+    talkRender();
+  }
+}
+function talkSay(text) {
+  const l = L(cur), t = clean(text); if (!t) return;
+  if (TTS) TTS.speak(t, {language: l.tts, voice: "airy", rate: TK.slow ? .8 : 1}).catch(() => {});
+  else speak(t, cur);
+}
+function talkStart() {
+  stopCourse(); stopPod();
+  TK.hist = []; TK.ideas = []; TK.err = ""; TK.heard = ""; TK.partial = "";
+  if (TK.ac) try { TK.ac.abort(); } catch (e) {}
+  TK.busy = false;
+  $("tIn").value = "";
+  talkRender();
+  talkAsk();
+}
+function talkSend(text) {
+  text = (text || "").trim();
+  if (!text || TK.busy) return;
+  TK.err = "";
+  try { if (TTS) TTS.stop(); } catch (e) {}
+  TK.hist.push({who: "me", text});
+  TK.ideas = []; $("tIn").value = ""; TK.heard = ""; TK.partial = "";
+  talkRender(); talkAsk();
+}
+function micClick() {
+  if (!DICT) return;
+  if (!TK.listening) {
+    TK.heard = ""; TK.partial = "";
+    const p = DICT.start();
+    try { if (TTS) TTS.stop(); } catch (e) {}
+    TK.listening = true; talkMicBtn();
+    p.catch(e => { TK.listening = false; if (e && e.code === "not_granted") { DICT = null; talkUI(); TK.err = "Mikrofon nicht erlaubt. Du kannst stattdessen tippen."; } talkMicBtn(); talkRender(); });
+  } else {
+    TK.listening = false; talkMicBtn();
+    Promise.resolve(DICT.stop()).catch(() => {}).then(() => {
+      const t = (TK.heard + " " + (TK.partial || "")).trim();
+      if (t) talkSend(t); else { TK.err = "Ich habe nichts verstanden. Versuch es nochmal oder tippe."; talkRender(); }
+    });
+  }
+}
+let dictHooked = false;
+function hookDict() {
+  if (dictHooked || !DICT) return; dictHooked = true;
+  DICT.onPartial(({text}) => { TK.partial = text || ""; $("tIn").value = (TK.heard + " " + TK.partial).trim(); });
+  DICT.onFinal(({text}) => { TK.heard = (TK.heard + " " + (text || "")).trim(); TK.partial = ""; $("tIn").value = TK.heard; });
+  DICT.onState(({state}) => { if (state === "idle" && TK.listening) { TK.listening = false; talkMicBtn(); } });
+}
+function talkMicBtn() {
+  const b = $("tMic"); if (!b) return;
+  b.classList.toggle("rec", TK.listening);
+  b.querySelector("span").textContent = TK.listening ? "Fertig – senden" : "Sprechen";
+}
+function bubble(h, i) {
+  const l = L(cur);
+  if (h.who === "me") return `<div class="msg me"><div class="b">${esc(h.text)}</div>${h.fix ? `<div class="fixn"><b>Tipp:</b> ${esc(h.fix)}${h.better ? `<br><span>Besser: </span>${wordSpan(h.better, cur)} <button class="mini" data-tsay="${esc(h.better)}" aria-label="Anhören">${PLAY}</button>` : ""}</div>` : ""}</div>`;
+  return `<div class="msg ai"><div class="b"><button class="play" data-tsay="${esc(h.text)}" aria-label="Nochmal anhören">${PLAY}</button>
+    <div>${wordSpan(h.text, cur, "tt")}${h.rom && S.settings.rom ? `<div class="rom">${esc(h.rom)}</div>` : ""}
+    <div class="de${TK.showDe || h.open ? "" : " hid"}" data-tde="${i}">${TK.showDe || h.open ? esc(h.de) : "Übersetzung zeigen"}</div></div></div></div>`;
+}
+function talkRender() {
+  if ($("talk").hidden) return;
+  const st = talkSet(), l = L(cur);
+  $("talkTitle").textContent = `Gespräch auf ${l.name}`;
+  $("tScenes").innerHTML = Object.entries(SCENES).map(([k, v]) => `<button class="chip" data-scene="${k}" aria-pressed="${TK.scene === k}">${v[0]}</button>`).join("");
+  $("tLevel").value = st.level; $("tMe").value = st.me;
+  $("tMeRow").hidden = !["fr", "es", "ru", "ar"].includes(cur);
+  $("tDe").setAttribute("aria-pressed", TK.showDe); $("tSlow").setAttribute("aria-pressed", TK.slow);
+  $("chat").innerHTML = TK.hist.map(bubble).join("") + (TK.busy ? `<div class="msg ai"><div class="b typing"><i></i><i></i><i></i></div></div>` : "") + (TK.err ? `<p class="terr">${esc(TK.err)}</p>` : "");
+  $("ideas").innerHTML = TK.ideas.length && !TK.busy ? `<span class="hint">Du könntest sagen:</span>` + TK.ideas.map((x, i) => `<button class="idea" data-idea="${i}">${wordSpan(x.fx, cur)}${x.rom && S.settings.rom ? `<small>${esc(x.rom)}</small>` : ""}<small>${esc(x.de)}</small></button>`).join("") : "";
+  $("ideas").hidden = !TK.showIdeas;
+  $("tHelp").textContent = TK.showIdeas ? "Vorschläge ausblenden" : "Was kann ich sagen?";
+  $("tSend").disabled = TK.busy; $("tMic").disabled = TK.busy;
+  const c = $("chat"); c.scrollTop = c.scrollHeight;
+}
+async function talkFeedback() {
+  if (!SAMPLE || TK.busy || TK.hist.filter(h => h.who === "me").length < 2) { TK.err = "Sprich erst ein paar Sätze, dann gibt es Feedback."; talkRender(); return; }
+  TK.busy = true; talkRender();
+  const l = L(cur), lines = TK.hist.map(h => (h.who === "ai" ? "Partner: " : "Lernender: ") + h.text).join("\n");
+  try {
+    const r = await SAMPLE.json(`Ein deutschsprachiger Lernender hat in einer Sprachlern-App ein Übungsgespräch auf ${l.name} geführt (Niveau: ${LEVELS[talkSet().level][0]}). Gib ermutigendes, konkretes Feedback auf Deutsch.
+Gespräch:
+${lines}
+
+Antworte nur mit JSON: {"lob": "ein bis zwei Sätze, was gut lief", "tipps": ["bis zu drei konkrete Verbesserungen, jeweils mit Beispiel auf ${l.name}"], "woerter": [{"fx": "nützliches Wort oder Wendung aus dem Gespräch auf ${l.name}", "rom": "${l.rom ? "Umschrift" : ""}", "de": "Bedeutung"}]}`, {modelTier: "default", cache: false});
+    TK.busy = false;
+    TK.fb = r; talkRender();
+    $("chat").insertAdjacentHTML("beforeend", `<div class="fbx"><h4>Dein Feedback</h4><p>${esc(r.lob || "")}</p>${(r.tipps || []).length ? `<ul>${r.tipps.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}${(r.woerter || []).length ? `<h4>Merk dir</h4><div class="fw">${r.woerter.map(w => `<button class="idea" data-tsay="${esc(w.fx || "")}">${wordSpan(String(w.fx || ""), cur)}${w.rom && S.settings.rom ? `<small>${esc(w.rom)}</small>` : ""}<small>${esc(w.de || "")}</small></button>`).join("")}</div>` : ""}</div>`);
+    $("chat").scrollTop = $("chat").scrollHeight;
+  } catch (e) { TK.busy = false; TK.err = "Feedback hat nicht geklappt. Versuch es nochmal."; talkRender(); }
+}
+function openTalk() {
+  stopCourse(); stopPod();
+  show("talk");
+  hookDict();
+  talkUI();
+  if (TK.lang !== cur) { TK.lang = cur; TK.hist = []; TK.ideas = []; }
+  talkRender();
+  if (!TK.hist.length && SAMPLE) talkAsk();
+}
+
+/* ---------------- Zusätzliche Sprachen: Türkisch, Niederländisch, Japanisch ----------------
+   Wörter: ID | Text | Umschrift | Hinweis   ·   Sätze: ID | Kacheln (Leerzeichen trennt) | Umschrift */
+const XW = {
+tr: `gruss-1|Merhaba||
+gruss-2|Günaydın||
+gruss-3|İyi akşamlar||
+gruss-4|Hoşça kal||Wer bleibt, antwortet „Güle güle“
+gruss-5|Teşekkür ederim||Kürzer: „Teşekkürler“ oder „Sağ ol“
+gruss-6|Rica ederim||
+gruss-7|Lütfen||
+gruss-8|Affedersiniz||
+gruss-9|Evet||
+gruss-10|Hayır||
+gruss-11|Nasılsın?||Höflich: „Nasılsınız?“
+gruss-12|İyiyim||
+ich-1|Benim adım …||
+ich-2|Adın ne?||
+ich-3|Almanya'dan geliyorum||
+ich-4|Memnun oldum||
+ich-5|Anlamıyorum||
+ich-6|Almanca konuşuyor musun?||
+ich-7|Daha yavaş, lütfen||
+ich-8|Öğrenciyim||
+ich-9|…'da yaşıyorum||Endung je nach Ort: Berlin'de, İstanbul'da
+ich-10|Kaç yaşındasın?||
+zahl-1|bir||
+zahl-2|iki||
+zahl-3|üç||
+zahl-4|dört||
+zahl-5|beş||
+zahl-6|altı||
+zahl-7|yedi||
+zahl-8|sekiz||
+zahl-9|dokuz||
+zahl-10|on||
+zahl-11|yirmi||
+zahl-12|yüz||
+essen-1|su||
+essen-2|kahve||
+essen-3|çay||
+essen-4|süt||
+essen-5|ekmek||
+essen-6|pirinç||Gekocht als Gericht: „pilav“
+essen-7|elma||
+essen-8|et||
+essen-9|lezzetli||
+essen-10|Acıktım||Wörtlich: Ich bin hungrig geworden
+essen-11|… istiyorum||
+essen-12|Hesap, lütfen||
+weg-1|… nerede?||
+weg-2|tren istasyonu||
+weg-3|havalimanı||
+weg-4|otel||
+weg-5|tuvalet||
+weg-6|sol||„nach links“: sola
+weg-7|sağ||„nach rechts“: sağa
+weg-8|düz||„Geh geradeaus“: Düz git
+weg-9|sokak||Große Straße: cadde
+weg-10|taksi||
+weg-11|bilet||
+weg-12|Uzak mı?||
+zeit-1|bugün||
+zeit-2|yarın||
+zeit-3|dün||
+zeit-4|şimdi||
+zeit-5|saat||Heißt auch „Uhr“
+zeit-6|hafta||
+zeit-7|yıl||
+zeit-8|akşam||
+zeit-9|Pazartesi||
+zeit-10|Cuma||
+zeit-11|Pazar||
+zeit-12|Saat kaç?||
+fam-1|anne||
+fam-2|baba||
+fam-3|erkek kardeş||Älterer Bruder: abi
+fam-4|kız kardeş||Ältere Schwester: abla
+fam-5|arkadaş||
+fam-6|çocuk||
+fam-7|adam||
+fam-8|kadın||
+fam-9|aile||
+fam-10|Seni seviyorum||
+kauf-1|Bu ne kadar?||
+kauf-2|çok pahalı||
+kauf-3|ucuz||
+kauf-4|para||
+kauf-5|dükkân||
+kauf-6|Kartla ödeyebilir miyim?||
+kauf-7|büyük||
+kauf-8|küçük||
+kauf-9|açık||
+kauf-10|kapalı||`,
+nl: `gruss-1|Hallo||Locker: „Hoi“
+gruss-2|Goedemorgen||
+gruss-3|Goedenavond||
+gruss-4|Tot ziens||Locker: „Doei“
+gruss-5|Dank je wel||Höflich: „Dank u wel“
+gruss-6|Graag gedaan||
+gruss-7|Alsjeblieft||Höflich: „Alstublieft“; sagt man auch beim Überreichen
+gruss-8|Pardon||
+gruss-9|Ja||
+gruss-10|Nee||
+gruss-11|Hoe gaat het?||
+gruss-12|Het gaat goed||
+ich-1|Ik heet …||
+ich-2|Hoe heet je?||
+ich-3|Ik kom uit Duitsland||
+ich-4|Aangenaam||
+ich-5|Ik begrijp het niet||
+ich-6|Spreek je Duits?||
+ich-7|Langzamer, alsjeblieft||
+ich-8|Ik ben student||
+ich-9|Ik woon in …||
+ich-10|Hoe oud ben je?||
+zahl-1|één||
+zahl-2|twee||
+zahl-3|drie||
+zahl-4|vier||
+zahl-5|vijf||
+zahl-6|zes||
+zahl-7|zeven||
+zahl-8|acht||
+zahl-9|negen||
+zahl-10|tien||
+zahl-11|twintig||
+zahl-12|honderd||
+essen-1|het water||
+essen-2|de koffie||
+essen-3|de thee||
+essen-4|de melk||
+essen-5|het brood||
+essen-6|de rijst||
+essen-7|de appel||
+essen-8|het vlees||
+essen-9|lekker||
+essen-10|Ik heb honger||
+essen-11|Ik wil graag …||
+essen-12|De rekening, alstublieft||
+weg-1|Waar is …?||
+weg-2|het station||
+weg-3|het vliegveld||
+weg-4|het hotel||
+weg-5|het toilet||Auch: de wc
+weg-6|links||
+weg-7|rechts||
+weg-8|rechtdoor||
+weg-9|de straat||
+weg-10|de taxi||
+weg-11|het kaartje||
+weg-12|Is het ver?||
+zeit-1|vandaag||
+zeit-2|morgen||
+zeit-3|gisteren||
+zeit-4|nu||
+zeit-5|het uur||
+zeit-6|de week||
+zeit-7|het jaar||
+zeit-8|de avond||
+zeit-9|maandag||
+zeit-10|vrijdag||
+zeit-11|zondag||
+zeit-12|Hoe laat is het?||
+fam-1|de moeder||
+fam-2|de vader||
+fam-3|de broer||
+fam-4|de zus||
+fam-5|de vriend||Freundin: de vriendin
+fam-6|het kind||
+fam-7|de man||
+fam-8|de vrouw||
+fam-9|de familie||Die engere Familie zu Hause: het gezin
+fam-10|Ik hou van je||
+kauf-1|Hoeveel kost dit?||
+kauf-2|te duur||
+kauf-3|goedkoop||
+kauf-4|het geld||
+kauf-5|de winkel||
+kauf-6|Kan ik pinnen?||„pinnen“ = mit Karte zahlen
+kauf-7|groot||
+kauf-8|klein||
+kauf-9|open||
+kauf-10|gesloten||Auch: dicht`,
+ja: `gruss-1|こんにちは|konnichiwa|
+gruss-2|おはようございます|ohayō gozaimasu|Unter Freunden: おはよう (ohayō)
+gruss-3|こんばんは|konbanwa|
+gruss-4|さようなら|sayōnara|Unter Freunden eher: じゃあね (jā ne)
+gruss-5|ありがとうございます|arigatō gozaimasu|Locker: ありがとう (arigatō)
+gruss-6|どういたしまして|dō itashimashite|
+gruss-7|お願いします|onegaishimasu|Beim Anbieten: どうぞ (dōzo)
+gruss-8|すみません|sumimasen|Heißt auch „Entschuldigung, darf ich stören?“
+gruss-9|はい|hai|
+gruss-10|いいえ|iie|
+gruss-11|お元気ですか？|o-genki desu ka?|
+gruss-12|元気です|genki desu|
+ich-1|私は…です|watashi wa … desu|Wörtlich: Ich bin …
+ich-2|お名前は？|o-namae wa?|
+ich-3|ドイツから来ました|Doitsu kara kimashita|
+ich-4|はじめまして|hajimemashite|Danach oft: よろしくお願いします
+ich-5|わかりません|wakarimasen|
+ich-6|ドイツ語を話しますか？|Doitsugo o hanashimasu ka?|
+ich-7|もう少しゆっくりお願いします|mō sukoshi yukkuri onegaishimasu|
+ich-8|学生です|gakusei desu|
+ich-9|…に住んでいます|… ni sunde imasu|
+ich-10|何歳ですか？|nansai desu ka?|
+zahl-1|一|ichi|
+zahl-2|二|ni|
+zahl-3|三|san|
+zahl-4|四|yon|Auch: shi
+zahl-5|五|go|
+zahl-6|六|roku|
+zahl-7|七|nana|Auch: shichi
+zahl-8|八|hachi|
+zahl-9|九|kyū|
+zahl-10|十|jū|
+zahl-11|二十|nijū|
+zahl-12|百|hyaku|
+essen-1|水|mizu|
+essen-2|コーヒー|kōhī|
+essen-3|お茶|o-cha|
+essen-4|牛乳|gyūnyū|
+essen-5|パン|pan|
+essen-6|ご飯|gohan|Gekochter Reis, heißt auch „Mahlzeit“
+essen-7|りんご|ringo|
+essen-8|肉|niku|
+essen-9|おいしい|oishii|
+essen-10|おなかがすきました|onaka ga sukimashita|Wörtlich: Der Bauch ist leer geworden
+essen-11|…をください|… o kudasai|
+essen-12|お会計お願いします|o-kaikei onegaishimasu|
+weg-1|…はどこですか？|… wa doko desu ka?|
+weg-2|駅|eki|
+weg-3|空港|kūkō|
+weg-4|ホテル|hoteru|
+weg-5|トイレ|toire|
+weg-6|左|hidari|
+weg-7|右|migi|
+weg-8|まっすぐ|massugu|
+weg-9|道|michi|Heißt auch „Weg“; große Straße: 通り (tōri)
+weg-10|タクシー|takushī|
+weg-11|切符|kippu|
+weg-12|遠いですか？|tōi desu ka?|
+zeit-1|今日|kyō|
+zeit-2|明日|ashita|
+zeit-3|昨日|kinō|
+zeit-4|今|ima|
+zeit-5|時間|jikan|Als Dauer; Uhrzeit: …時 (ji)
+zeit-6|週|shū|
+zeit-7|年|toshi|
+zeit-8|晩|ban|
+zeit-9|月曜日|getsuyōbi|
+zeit-10|金曜日|kin'yōbi|
+zeit-11|日曜日|nichiyōbi|
+zeit-12|何時ですか？|nanji desu ka?|
+fam-1|母|haha|Die Mutter anderer: お母さん (okāsan)
+fam-2|父|chichi|Der Vater anderer: お父さん (otōsan)
+fam-3|兄|ani|Älterer Bruder; jüngerer: 弟 (otōto)
+fam-4|姉|ane|Ältere Schwester; jüngere: 妹 (imōto)
+fam-5|友達|tomodachi|
+fam-6|子供|kodomo|
+fam-7|男の人|otoko no hito|
+fam-8|女の人|onna no hito|
+fam-9|家族|kazoku|
+fam-10|愛してる|aishiteru|Sehr stark; im Alltag eher 好きだよ (suki da yo)
+kauf-1|いくらですか？|ikura desu ka?|
+kauf-2|高すぎます|takasugimasu|
+kauf-3|安い|yasui|
+kauf-4|お金|o-kane|
+kauf-5|店|mise|
+kauf-6|カードで払えますか？|kādo de haraemasu ka?|
+kauf-7|大きい|ōkii|
+kauf-8|小さい|chiisai|
+kauf-9|開いています|aite imasu|
+kauf-10|閉まっています|shimatte imasu|`
+};
+const XS = {
+tr: `satz-hallo-1|Merhaba, nasılsın?|
+satz-hallo-2|İyiyim, teşekkür ederim.|
+satz-hallo-3|Günaydın, benim adım Anna.|
+satz-hallo-4|Tanıştığımıza memnun oldum.|
+satz-hallo-5|Sen nerelisin?|
+satz-hallo-6|Ben Almanya'dan geliyorum.|
+satz-hallo-7|Yarın görüşürüz!|
+satz-hallo-8|İyi günler dilerim!|
+satz-ort-1|Affedersiniz, tren istasyonu nerede?|
+satz-ort-2|Tuvalet nerede?|
+satz-ort-3|Burada otel var mı?|
+satz-ort-4|Havalimanına nasıl giderim?|
+satz-ort-5|Müze buradan uzak mı?|
+satz-ort-6|En yakın eczane nerede?|
+satz-ort-7|Nereden bilet alabilirim?|
+satz-ort-8|Dükkân bugün açık mı?|
+satz-weg-1|Düz gidin.|
+satz-weg-2|Sola dönün.|
+satz-weg-3|Trafik ışıklarından sağa dönün.|
+satz-weg-4|Tren istasyonu otelin yanında.|
+satz-weg-5|Yürüyerek beş dakika.|
+satz-weg-6|Üç numaralı otobüse binin.|
+satz-weg-7|Eczane bankanın karşısında.|
+satz-weg-8|Sokağın sonunda.|`,
+nl: `satz-hallo-1|Hallo, hoe gaat het?|
+satz-hallo-2|Het gaat goed, dank je.|
+satz-hallo-3|Goedemorgen, ik heet Anna.|
+satz-hallo-4|Leuk je te ontmoeten.|
+satz-hallo-5|Waar kom je vandaan?|
+satz-hallo-6|Ik kom uit Duitsland.|
+satz-hallo-7|Tot morgen!|
+satz-hallo-8|Nog een fijne dag!|
+satz-ort-1|Pardon, waar is het station?|
+satz-ort-2|Waar is het toilet?|
+satz-ort-3|Is hier een hotel?|
+satz-ort-4|Hoe kom ik bij het vliegveld?|
+satz-ort-5|Is het museum ver hiervandaan?|
+satz-ort-6|Waar is de dichtstbijzijnde apotheek?|
+satz-ort-7|Waar kan ik een kaartje kopen?|
+satz-ort-8|Is de winkel vandaag open?|
+satz-weg-1|Ga rechtdoor.|
+satz-weg-2|Sla linksaf.|
+satz-weg-3|Sla bij het stoplicht rechtsaf.|
+satz-weg-4|Het station is naast het hotel.|
+satz-weg-5|Het is vijf minuten lopen.|
+satz-weg-6|Neem bus nummer drie.|
+satz-weg-7|De apotheek is tegenover de bank.|
+satz-weg-8|Aan het einde van de straat.|`,
+ja: `satz-hallo-1|こんにちは、 お元気 ですか？|konnichiwa, o-genki desu ka?
+satz-hallo-2|元気 です、 ありがとう。|genki desu, arigatō.
+satz-hallo-3|おはよう ございます、 アンナ です。|ohayō gozaimasu, Anna desu.
+satz-hallo-4|はじめまして、 よろしく お願いします。|hajimemashite, yoroshiku onegaishimasu.
+satz-hallo-5|どこ から 来ました か？|doko kara kimashita ka?
+satz-hallo-6|ドイツ から 来ました。|Doitsu kara kimashita.
+satz-hallo-7|また 明日！|mata ashita!
+satz-hallo-8|よい 一日 を！|yoi ichinichi o!
+satz-ort-1|すみません、 駅 は どこ ですか？|sumimasen, eki wa doko desu ka?
+satz-ort-2|トイレ は どこ ですか？|toire wa doko desu ka?
+satz-ort-3|この 近く に ホテル は ありますか？|kono chikaku ni hoteru wa arimasu ka?
+satz-ort-4|空港 へ は どう 行けば いい ですか？|kūkō e wa dō ikeba ii desu ka?
+satz-ort-5|博物館 は ここ から 遠い ですか？|hakubutsukan wa koko kara tōi desu ka?
+satz-ort-6|一番 近い 薬局 は どこ ですか？|ichiban chikai yakkyoku wa doko desu ka?
+satz-ort-7|切符 は どこ で 買えますか？|kippu wa doko de kaemasu ka?
+satz-ort-8|お店 は 今日 開いて います か？|o-mise wa kyō aite imasu ka?
+satz-weg-1|まっすぐ 行って ください。|massugu itte kudasai.
+satz-weg-2|左 に 曲がって ください。|hidari ni magatte kudasai.
+satz-weg-3|信号 を 右 に 曲がって ください。|shingō o migi ni magatte kudasai.
+satz-weg-4|駅 は ホテル の 隣 です。|eki wa hoteru no tonari desu.
+satz-weg-5|歩いて 五分 です。|aruite gofun desu.
+satz-weg-6|三番 の バス に 乗って ください。|sanban no basu ni notte kudasai.
+satz-weg-7|薬局 は 銀行 の 向かい です。|yakkyoku wa ginkō no mukai desu.
+satz-weg-8|通り の 突き当たり です。|tōri no tsukiatari desu.`
+};
+for (const [lang, txt] of Object.entries(XW)) for (const l of txt.split("\n")) {
+  const [id, t, r, n] = l.split("|"), it = ITEMS.find(i => i.id === id);
+  if (it) { it[lang] = t; it[lang + "R"] = r || ""; it["n_" + lang] = n || ""; }
+}
+for (const [lang, txt] of Object.entries(XS)) for (const l of txt.split("\n")) {
+  const [id, t, r] = l.split("|"), it = SENTS.find(i => i.id === id);
+  if (it) { it[lang] = t; it[lang + "R"] = r || ""; }
+}
+ABC_RAW.ja = `あ|a|wie a|あさ|asa|Morgen
+い|i|wie i|いぬ|inu|Hund
+う|u|kurzes u, oft fast verschluckt|うみ|umi|Meer
+え|e|wie e in „Ende“|えき|eki|Bahnhof
+お|o|wie o|おちゃ|ocha|Tee
+か|ka|wie ka|かさ|kasa|Regenschirm
+き|ki|wie ki|きって|kitte|Briefmarke
+く|ku|wie ku|くつ|kutsu|Schuh
+け|ke|wie ke|けさ|kesa|heute Morgen
+こ|ko|wie ko|こども|kodomo|Kind
+さ|sa|stimmloses s wie in „Wasser“|さかな|sakana|Fisch
+し|shi|wie schi|しお|shio|Salz
+す|su|kurzes su|すし|sushi|Sushi
+せ|se|wie se|せんせい|sensei|Lehrer
+そ|so|wie so|そら|sora|Himmel
+た|ta|wie ta|たまご|tamago|Ei
+ち|chi|wie tschi|ちず|chizu|Landkarte
+つ|tsu|wie zu in „Zug“|つくえ|tsukue|Schreibtisch
+て|te|wie te|て|te|Hand
+と|to|wie to|とり|tori|Vogel
+な|na|wie na|なつ|natsu|Sommer
+に|ni|wie ni|にく|niku|Fleisch
+ぬ|nu|wie nu|いぬ|inu|Hund
+ね|ne|wie ne|ねこ|neko|Katze
+の|no|wie no|のみもの|nomimono|Getränk
+は|ha|ha; als Partikel „wa“|はな|hana|Blume
+ひ|hi|wie hi, fast wie „ich“|ひと|hito|Mensch
+ふ|fu|zwischen f und h, mit fast geschlossenen Lippen|ふゆ|fuyu|Winter
+へ|he|he; als Partikel „e“|へや|heya|Zimmer
+ほ|ho|wie ho|ほん|hon|Buch
+ま|ma|wie ma|まど|mado|Fenster
+み|mi|wie mi|みず|mizu|Wasser
+む|mu|wie mu|むし|mushi|Insekt
+め|me|wie me|め|me|Auge
+も|mo|wie mo|もり|mori|Wald
+や|ya|wie ja|やま|yama|Berg
+ゆ|yu|wie ju|ゆき|yuki|Schnee
+よ|yo|wie jo|よる|yoru|Nacht
+ら|ra|r zwischen r, l und d, kurzer Zungenschlag|らいねん|rainen|nächstes Jahr
+り|ri|wie ri, kurzer Zungenschlag|りんご|ringo|Apfel
+る|ru|wie ru, kurzer Zungenschlag|はる|haru|Frühling
+れ|re|wie re, kurzer Zungenschlag|れきし|rekishi|Geschichte
+ろ|ro|wie ro, kurzer Zungenschlag|ろく|roku|sechs
+わ|wa|weiches wa wie engl. „water“|わたし|watashi|ich
+を|o|o; nur als Objekt-Partikel|みずをのむ|mizu o nomu|Wasser trinken
+ん|n|n, steht allein am Silbenende|ほん|hon|Buch`;
+ABC.ja = ABC_RAW.ja.split("\n").map((l, i) => { const f = l.split("|"); return {id: "abc-ja-" + (i + 1), abc: true, lang: "ja", sym: f[0], rom: f[1], hint: f[2], ex: f[3], exR: f[4], exDe: f[5]}; });
+INTRO.ja = "Japanisch benutzt drei Schriften gleichzeitig. Hiragana ist eine Silbenschrift für Endungen, kleine Wörter und alles Japanische. Katakana sieht eckiger aus und wird für Fremdwörter benutzt, zum Beispiel コーヒー (kōhī, Kaffee). Kanji sind aus China übernommene Zeichen für Bedeutungen, zum Beispiel 駅 (eki, Bahnhof). Jedes Kana-Zeichen ist eine Silbe. Mit den 46 Hiragana unten kannst du jedes japanische Wort schreiben, und so lernen auch japanische Kinder zuerst.";
+RULES.ja = [
+  ["Das Verb steht am Ende", "Grundmuster: Thema – Objekt – Verb. Das Verb schließt den Satz immer ab.", "私はコーヒーを飲みます。", "watashi wa kōhī o nomimasu.", "ich (Thema) · Kaffee (Objekt) · trinke", "Ich trinke Kaffee."],
+  ["Partikel zeigen die Rolle", "Kleine Wörter hinter dem Wort sagen, wer was tut: は wa (Thema), を o (Objekt), に ni (Ziel), で de (Ort der Handlung).", "駅に行きます。", "eki ni ikimasu.", "Bahnhof · zu · gehe", "Ich gehe zum Bahnhof."],
+  ["Fragen mit か", "Hängt man か (ka) an den Satz, wird er zur Frage. Die Wortstellung bleibt gleich.", "学生ですか？", "gakusei desu ka?", "Student · sein · (Frage)", "Bist du Student?"],
+  ["Das Subjekt fällt oft weg", "Ist klar, wer gemeint ist, sagt man es nicht. „Ich“ hört man deshalb selten.", "行きます。", "ikimasu.", "gehe", "Ich gehe. (oder: Wir gehen.)"],
+  ["Höflichkeit steckt im Verb", "Die Endung -masu ist höflich und passt für den Anfang immer. Unter Freunden nimmt man die kurze Form.", "食べます。食べる。", "tabemasu. taberu.", "esse (höflich) · esse (vertraut)", "Ich esse."],
+  ["Verneinung als Endung", "Aus -masu wird -masen. Ein eigenes „nicht“-Wort gibt es dafür nicht.", "わかりません。", "wakarimasen.", "versteh-nicht", "Ich verstehe nicht."]
+];
+COURSE.tr = [
+["de","Willkommen zum Überblick Türkisch. Türkisch funktioniert ganz anders als Deutsch, aber erstaunlich regelmäßig."],
+["de","Erstens: Türkisch klebt Endungen aneinander, wie Lego-Steine. Ein Wort kann so einen ganzen deutschen Satzteil ausdrücken. Ev heißt Haus."],
+["tr","ev, evler, evlerim, evlerimde."],
+["de","Haus, Häuser, meine Häuser, in meinen Häusern."],
+["de","Zweitens: Die Vokalharmonie. Die Endungen passen ihre Vokale an das Wort an. Die Mehrzahl ist ler oder lar, je nachdem, ob das Wort helle oder dunkle Vokale hat."],
+["tr","evler, arabalar."],
+["de","Häuser, Autos. Drittens: Das Verb steht am Ende des Satzes."],
+["tr","Ben çay içiyorum."],
+["de","Wörtlich: Ich, Tee, trinke. Und das Wort ben, ich, lässt man oft weg, weil die Verbendung es schon zeigt."],
+["de","Viertens: Es gibt keine Artikel und kein grammatisches Geschlecht. Er, sie und es heißen alle o."],
+["de","Fünftens: Ja-Nein-Fragen bildet man mit dem kleinen Wort mi, das selbst der Vokalharmonie folgt."],
+["tr","Uzak mı? Çay var mı?"],
+["de","Ist es weit? Gibt es Tee? Sechstens: Verneinung steckt im Verb, mit me oder ma."],
+["tr","Anlıyorum. Anlamıyorum."],
+["de","Ich verstehe. Ich verstehe nicht. Und ein Tipp zur Aussprache: Türkisch spricht man fast genau so, wie man es schreibt. Merk dir nur ein paar Buchstaben: ç ist tsch, ş ist sch, c ist dsch, und das ı ohne Punkt ist ein dumpfes i. Viel Erfolg!"]
+];
+COURSE.nl = [
+["de","Willkommen zum Überblick Niederländisch. Für Deutschsprachige ist Niederländisch eine der leichtesten Sprachen überhaupt, weil sie eng mit dem Deutschen verwandt ist."],
+["de","Erstens: Viele Wörter erkennst du sofort, oft mit kleinen Lautverschiebungen. Wo wir pf, z oder ss haben, steht oft p, t oder t."],
+["nl","appel, tien, water, maken."],
+["de","Apfel, zehn, Wasser, machen. Zweitens: Die Wortstellung ist fast wie im Deutschen. Im Hauptsatz steht das Verb an zweiter Stelle, im Nebensatz am Ende."],
+["nl","Morgen ga ik naar Amsterdam. Ik weet dat hij morgen komt."],
+["de","Morgen fahre ich nach Amsterdam. Ich weiß, dass er morgen kommt. Genau wie bei uns."],
+["de","Drittens: Es gibt nur zwei Artikel: de und het. Fälle gibt es praktisch keine mehr."],
+["nl","de man, de vrouw, het kind."],
+["de","Viertens: Die Verben sind einfach. Ich arbeite, du arbeitest, er arbeitet:"],
+["nl","ik werk, jij werkt, hij werkt, wij werken."],
+["de","Fünftens: Fragen bildet man wie im Deutschen durch Umstellen."],
+["nl","Spreek je Duits?"],
+["de","Sechstens: Verneinung mit niet oder geen, wie unser nicht und kein."],
+["nl","Ik begrijp het niet. Ik heb geen tijd."],
+["de","Ein Tipp zur Aussprache: Das g spricht man wie ch in „Bach“, und ui klingt fast wie das französische „œil“. Hör dir die Wörter in der App an. Veel succes, viel Erfolg!"]
+];
+COURSE.ja = [
+["de","Willkommen zum Überblick Japanisch. Japanisch ist für Deutschsprachige fremd, aber sehr logisch aufgebaut."],
+["de","Erstens: Das Verb steht immer am Ende. Davor steht, wer, was und wo."],
+["ja","私はコーヒーを飲みます。"],
+["de","Wörtlich: Ich, Kaffee, trinke. Zweitens: Kleine Partikel hinter den Wörtern zeigen deren Rolle. Wa markiert das Thema, o das Objekt, ni das Ziel."],
+["ja","駅に行きます。"],
+["de","Bahnhof zu gehe. Also: Ich gehe zum Bahnhof."],
+["de","Drittens: Das Subjekt lässt man oft weg, wenn klar ist, wer gemeint ist. Ein einziges Wort kann ein ganzer Satz sein."],
+["ja","行きます。"],
+["de","Ich gehe. Viertens: Verben ändern sich nicht nach der Person, aber nach Höflichkeit. Die Endung masu ist höflich und für den Anfang immer richtig."],
+["de","Fünftens: Fragen bildet man mit ka am Ende."],
+["ja","学生ですか？"],
+["de","Bist du Student? Sechstens: Verneinung ist eine Endung. Aus masu wird masen."],
+["ja","わかります。わかりません。"],
+["de","Ich verstehe. Ich verstehe nicht. Siebtens: Beschreibungen stehen vor dem Nomen, wie im Deutschen."],
+["ja","大きい駅。"],
+["de","Ein großer Bahnhof. Zum Schluss die Schrift: Japanisch mischt drei Schriften, Hiragana, Katakana und Kanji. Fang mit den Hiragana im Bereich Schrift und Satzbau an. Viel Erfolg!"]
+];
+
+/* ---------------- Ereignisse ---------------- */
+document.addEventListener("click", e => {
+  const t = e.target.closest("button"); if (!t) return;
+  if (t.dataset.lang) { stopCourse(); cur = t.dataset.lang; renderLang(); show("lang"); location.hash = cur; return; }
+  if (t.dataset.say) { const it = ALL().find(i => i.id === t.dataset.say); if (it) speak(fx(it, cur), cur); return; }
+  if (t.dataset.topic) { const m = S.settings.topics[cur] = S.settings.topics[cur] || {}; m[t.dataset.topic] = !topicOn(cur, t.dataset.topic); persist("settings"); renderLang(); return; }
+  if (t.dataset.mode) { S.settings.modes[t.dataset.mode] = !S.settings.modes[t.dataset.mode]; persist("settings"); renderLang(); return; }
+  if (t.dataset.opt) { choose(+t.dataset.opt); return; }
+  if (t.dataset.bank) { const b = R.bank[+t.dataset.bank]; if (!b.used && !R.answered) { b.used = true; R.built.push(+t.dataset.bank); drawTiles(); } return; }
+  if (t.dataset.built) { if (R.answered) return; const k = +t.dataset.built; R.bank[R.built[k]].used = false; R.built.splice(k, 1); drawTiles(); return; }
+  if (t.dataset.stopic) { const m = S.settings.topics[cur] = S.settings.topics[cur] || {}; m["s:" + t.dataset.stopic] = !stopicOn(cur, t.dataset.stopic); persist("settings"); renderLang(); return; }
+  if (t.dataset.tab) { LISTTAB = t.dataset.tab; renderList(); return; }
+  if (t.dataset.txt) { speak(t.dataset.txt, cur); return; }
+  if (t.dataset.cl) { playCourse(+t.dataset.cl); return; }
+  if (t.dataset.tsay) { talkSay(t.dataset.tsay); return; }
+  if (t.dataset.scene) { TK.scene = t.dataset.scene; talkStart(); return; }
+  if (t.dataset.idea) { const x = TK.ideas[+t.dataset.idea]; if (x) talkSend(x.fx); return; }
+  if (t.dataset.pch) { stopPod(); PP.ch = +t.dataset.pch; PP.idx = 0; savePodPos(); renderPod(); window.scrollTo(0, 0); return; }
+  if (t.dataset.pl) { playPod(PP.ch, +t.dataset.pl); return; }
+  if (t.dataset.rate) { commit(+t.dataset.rate); return; }
+  switch (t.id) {
+    case "toHome": stopCourse(); cur = null; renderHome(); show("home"); history.replaceState(null, "", location.pathname); break;
+    case "start": stopCourse(); startRound(false); break;
+    case "startS": case "startS2": stopCourse(); startRound(true); break;
+    case "checkB": checkBuild(); break;
+    case "clear": R.built.forEach(b => R.bank[b].used = false); R.built = []; drawTiles(); break;
+    case "hint": {
+      const want = tiles(R.x.it, cur);
+      // falsche Kacheln ab der ersten Abweichung zurücklegen, dann die nächste richtige setzen
+      let k = 0; while (k < R.built.length && R.bank[R.built[k]].w === want[k]) k++;
+      R.built.splice(k).forEach(b => R.bank[b].used = false);
+      if (k < want.length) { const n = R.bank.findIndex(b => !b.used && b.w === want[k]); if (n >= 0) { R.bank[n].used = true; R.built.push(n); } }
+      R.hint = true; drawTiles(); break;
+    }
+    case "flip": reveal(); break;
+    case "cont": commit(R.pendingQ); break;
+    case "quit": case "backLang": R = null; renderLang(); show("lang"); break;
+    case "openAbc": stopCourse(); renderAbc(); show("abc"); break;
+    case "cplay": toggleCourse(); break;
+    case "openPod": openPod(); break;
+    case "openTalk": openTalk(); break;
+    case "talkBack": if (TK.ac) try { TK.ac.abort(); } catch (x) {} try { if (TTS) TTS.stop(); } catch (x) {} renderLang(); show("lang"); break;
+    case "tNew": talkStart(); break;
+    case "tFb": talkFeedback(); break;
+    case "tMic": micClick(); break;
+    case "tHelp": TK.showIdeas = !TK.showIdeas; talkRender(); break;
+    case "tDe": TK.showDe = !TK.showDe; talkRender(); break;
+    case "tSlow": TK.slow = !TK.slow; talkRender(); break;
+    case "podBack": stopPod(); renderLang(); show("lang"); break;
+    case "podPlay": togglePod(); break;
+    case "podPrev": { const was = PP.on; stopPod(); PP.ch = Math.max(0, PP.idx > 1 ? PP.ch : PP.ch - 1); PP.idx = 0; savePodPos(); renderPod(); if (was) playPod(PP.ch, 0); break; }
+    case "podNext": { const was = PP.on; stopPod(); PP.ch = Math.min(POD[cur].chapters.length - 1, PP.ch + 1); PP.idx = 0; savePodPos(); renderPod(); if (was) playPod(PP.ch, 0); break; }
+    case "cstop": stopCourse(); markLine(-1); CP.idx = -1; courseBtn(); break;
+    case "abcBack": renderLang(); show("lang"); break;
+    case "startA": case "startA2": startRound("abc"); break;
+    case "reset": $("resetAsk").hidden = false; break;
+    case "resetNo": $("resetAsk").hidden = true; break;
+    case "resetYes": S.prog[cur] = {}; persist(cur); renderLang(); break;
+  }
+});
+document.addEventListener("submit", e => {
+  if (e.target.id === "tform") { e.preventDefault(); submitTyped(); }
+  if (e.target.id === "tForm") { e.preventDefault(); if (TK.listening) micClick(); else talkSend($("tIn").value); }
+});
+document.addEventListener("click", e => { const d = e.target.closest("[data-tde]"); if (d) { const h = TK.hist[+d.dataset.tde]; if (h) { h.open = true; talkRender(); } } });
+$("q").addEventListener("input", renderList);
+$("dir").addEventListener("change", e => { S.settings.dir = e.target.value; persist("settings"); });
+$("newN").addEventListener("change", e => { S.settings.newN = +e.target.value; persist("settings"); renderLang(); });
+$("rom").addEventListener("change", e => { S.settings.rom = e.target.checked; persist("settings"); renderList(); });
+$("tLevel").addEventListener("change", e => { talkSet().level = e.target.value; persist("settings"); talkStart(); });
+$("tMe").addEventListener("change", e => { talkSet().me = e.target.value; persist("settings"); });
+$("podRate").addEventListener("change", e => { PP.rate = +e.target.value; if (PP.on && !PP.web && TTS) { try { TTS.setRate(PP.rate); } catch (x) {} } else if (PP.on) playPod(PP.ch, PP.idx); });
+$("crate").addEventListener("change", e => { CP.rate = +e.target.value; if (CP.on && !CP.web && TTS) { try { TTS.setRate(CP.rate); } catch (x) {} } else if (CP.on) playCourse(Math.max(0, CP.idx)); });
+$("auto").addEventListener("change", e => { S.settings.auto = e.target.checked; persist("settings"); });
+document.addEventListener("keydown", e => {
+  if (!R || $("learn").hidden) return;
+  const typing = e.target.tagName === "INPUT";
+  if (e.key === " " && !typing && R.mode === "flip" && !R.answered) { e.preventDefault(); reveal(); return; }
+  if (e.key === "Enter" && !typing && R.answered && R.pendingQ !== undefined && $("cont")) { e.preventDefault(); commit(R.pendingQ); return; }
+  if (e.key === "Enter" && !typing && R.mode === "build" && !R.answered) { e.preventDefault(); checkBuild(); return; }
+  if (!typing && /^[1-4]$/.test(e.key)) {
+    const n = +e.key - 1;
+    if (!R.answered && (R.mode === "choice" || R.mode === "listen")) choose(n);
+    else if (R.answered && document.querySelector("[data-rate]")) commit(n);
+  }
+});
+addEventListener("claude:export", e => e.detail.setRows("#list", ITEMS.map(i => ({
+  Thema: TOPICS[i.topic], Deutsch: i.de, Englisch: i.en, Französisch: i.fr, Spanisch: i.es,
+  Chinesisch: i.zh + " (" + i.zhR + ")", Arabisch: i.ar + " (" + i.arR + ")", Russisch: i.ru + " (" + i.ruR + ")",
+  Türkisch: i.tr || "", Niederländisch: i.nl || "", Japanisch: (i.ja || "") + (i.jaR ? " (" + i.jaR + ")" : ""), Hinweis: i.note
+}))));
+
+/* ---------------- Start ---------------- */
+function route() {
+  const h = location.hash.slice(1);
+  if (L(h)) { cur = h; renderLang(); show("lang"); } else { renderHome(); show("home"); }
+}
+addEventListener("hashchange", () => { if (!R) route(); });
+route();
+setTimeout(connect, 0);
+
+/* ---------------- Sicherung (Export/Import) ---------------- */
+$("bkOut").addEventListener("click", () => {
+  const d = new Date(), p = n => String(n).padStart(2, "0");
+  const name = `wortweise-sicherung-${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}.json`;
+  const blob = new Blob([JSON.stringify({app: "wortweise", v: 1, data: S}, null, 1)], {type: "application/json"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  $("bkMsg").textContent = "Sicherung gespeichert: " + name;
+});
+$("bkIn").addEventListener("change", async e => {
+  const f = e.target.files && e.target.files[0]; if (!f) return;
+  try {
+    const j = JSON.parse(await f.text());
+    if (!j || j.app !== "wortweise" || !j.data || typeof j.data.prog !== "object") throw 0;
+    S = Object.assign({settings: S.settings, prog: {}, upd: {}}, j.data);
+    saveLocal(); renderHome();
+    $("bkMsg").textContent = "Fortschritt importiert.";
+  } catch (x) { $("bkMsg").textContent = "Diese Datei ist keine gültige Wortweise-Sicherung."; }
+  e.target.value = "";
+});
+
+/* ---------------- Offline-Fähigkeit ---------------- */
+if ("serviceWorker" in navigator && location.protocol === "https:") {
+  addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+}
+}
+</script>
+</body>
+</html>

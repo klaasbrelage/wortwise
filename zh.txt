@@ -1,0 +1,189 @@
+# Willkommen im Chinesischen
+A: Hallo und herzlich willkommen beim Wortweise-Podcast! Ich bin Mia.
+B: Und ich bin Jonas. Chinesisch gilt ja als die schwierigste Sprache der Welt. Stimmt das?
+A: In manchen Punkten ist es tatsächlich ungewohnt, in anderen ist es überraschend einfach. Genau das schauen wir uns heute an: die Töne, die Lautschrift Pinyin, die Schriftzeichen, den Satzbau, Fragen, Verneinung und Zählwörter. Und am Ende ein paar Alltagsszenen.
+B: Welches Chinesisch lernt man eigentlich?
+A: Chinesisch ist eigentlich eine Familie von Sprachen. Die wichtigste ist das Hochchinesische, auch Mandarin genannt, auf Chinesisch pǔtōnghuà. Das ist die offizielle Sprache in der Volksrepublik China und in Taiwan und eine der Amtssprachen in Singapur. Mehr als eine Milliarde Menschen sprechen es. Daneben gibt es zum Beispiel Kantonesisch in Hongkong oder Shanghainesisch, die für Mandarin-Sprecher kaum verständlich sind.
+B: Und die Schrift? Ich habe von Kurz- und Langzeichen gehört.
+A: Genau. In der Volksrepublik und in Singapur benutzt man vereinfachte Zeichen, die Kurzzeichen. In Taiwan und Hongkong die traditionellen Langzeichen. In der App lernst du Hochchinesisch mit Kurzzeichen.
+B: Und was ist nun leicht, was ist schwer?
+A: Schwer sind zwei Dinge: die Töne und die Schriftzeichen. Leicht ist dafür die Grammatik. Es gibt keine Artikel, kein grammatisches Geschlecht, keine Fälle, und die Verben werden nie gebeugt. Kein ich gehe, du gehst, er ging. Es bleibt immer dasselbe Wort.
+B: Das klingt fast zu schön.
+A: Dafür steckt die Arbeit in den Tönen. Fangen wir also damit an.
+
+# Die Töne
+A: Im Chinesischen hat jede Silbe einen festen Tonverlauf, und der Ton gehört zum Wort wie ein Buchstabe. Ändert man den Ton, ändert sich die Bedeutung. Das berühmteste Beispiel ist die Silbe ma.
+zh: 妈
+A: Erster Ton: hoch und gerade, wie wenn man singt. Mā, die Mutter.
+zh: 麻
+A: Zweiter Ton: steigend, wie die deutsche Frage „Hm?“. Má, der Hanf.
+zh: 马
+A: Dritter Ton: tief, er sinkt erst und steigt dann wieder. Mǎ, das Pferd.
+zh: 骂
+A: Vierter Ton: kurz und scharf fallend, wie ein energisches „Nein!“. Mà, schimpfen.
+zh: 吗
+A: Und dann gibt es den neutralen Ton: kurz und leicht, ohne eigene Melodie. Ma, das Fragewort.
+B: Mutter, Hanf, Pferd, schimpfen. Da kann man ja ganz schön danebenliegen.
+A: Im Satz hilft der Zusammenhang sehr. Niemand denkt, dass du deine Mutter schimpfst, wenn du nach ihr fragst. Aber je sauberer deine Töne, desto leichter versteht man dich.
+B: Gibt es Regeln, wie sich Töne verändern?
+A: Ja, ein paar wichtige. Wenn zwei dritte Töne aufeinanderfolgen, wird der erste zum zweiten Ton. Nǐ hǎo, hallo, schreibt man mit zwei dritten Tönen, spricht es aber ní hǎo.
+zh: 你好
+A: Und das Wort bù, nicht, wird vor einem vierten Ton zu bú.
+zh: 不是
+A: Bú shì, ist nicht. Auch yī, eins, ändert seinen Ton je nach Umgebung. In der App siehst du übrigens die geschriebenen Grundtöne. Wenn du zuhörst, hörst du die veränderten.
+B: Wie übe ich die Töne am besten?
+A: Mit den Händen! Viele Lernende zeichnen die Tonkurve beim Sprechen mit der Hand in die Luft. Klingt albern, hilft aber enorm. Und im Bereich Zeichen, Töne und Satzbau der App kannst du dir alle vier Töne anhören.
+
+# Pinyin und die Laute
+B: Wie schreibt man Chinesisch, wenn man die Zeichen noch nicht kann?
+A: Mit Pinyin. Das ist die offizielle Lautschrift mit lateinischen Buchstaben, und die Töne werden mit kleinen Strichen über den Vokalen markiert: ein gerader Strich für den ersten Ton, ein steigender für den zweiten, ein Häkchen für den dritten und ein fallender für den vierten.
+B: Kann ich Pinyin einfach wie Deutsch lesen?
+A: Vieles ja, aber einige Buchstaben klingen ganz anders. Das x klingt wie ch in „ich“:
+zh: 谢谢
+A: Xièxie, danke. Das q klingt wie ein behauchtes „tch“ mit diesem ich-Laut:
+zh: 去
+A: Qù, gehen. Das j ist ein weiches dj:
+zh: 机场
+A: Jīchǎng, Flughafen. Zh klingt wie dsch, ch wie tsch und sh wie sch, alle mit leicht zurückgebogener Zunge:
+zh: 中国。吃。是。
+A: Zhōngguó, China. Chī, essen. Shì, sein. Das z klingt wie ds und das c wie ein behauchtes ts:
+zh: 在。菜。
+A: Zài, sich befinden. Cài, Gemüse oder Gericht. Und das r liegt irgendwo zwischen dem englischen r und dem j im französischen „journal“:
+zh: 人
+A: Rén, Mensch.
+B: Und die Vokale?
+A: Das ü kennst du aus dem Deutschen. Nach j, q, x und y schreibt man es nur als u, spricht es aber trotzdem wie ü. Und das e klingt dumpf, fast wie das e in „bitte“, nur weiter hinten.
+zh: 喝。饿。
+A: Hē, trinken. È, hungrig. Und noch ein Tipp: b, d und g sind unbehaucht und klingen für uns fast wie b, d und g. P, t und k dagegen werden kräftig behaucht, man spürt einen Luftstoß.
+
+# Die Schriftzeichen
+B: Jetzt die Zeichen. Wie viele muss ich lernen?
+A: Insgesamt gibt es Zehntausende, aber die meisten braucht niemand. Mit etwa tausend Zeichen verstehst du schon einen großen Teil von Alltagstexten. Für Zeitungen braucht man ungefähr zweieinhalb- bis dreitausend.
+B: Das ist trotzdem viel.
+A: Ja, aber die Zeichen sind nicht willkürlich. Viele sind aus Bausteinen zusammengesetzt, und das macht das Lernen leichter. Manche Zeichen waren ursprünglich Bilder. 人, rén, Mensch, sieht aus wie zwei Beine. 山, shān, Berg, wie drei Gipfel. 日, rì, Sonne.
+B: Und die zusammengesetzten?
+A: Da gibt es zwei Arten. Bei der ersten ergibt sich die Bedeutung aus den Teilen. 好, hǎo, gut, besteht aus Frau und Kind. 明, míng, hell, aus Sonne und Mond. 休, xiū, ausruhen, aus Mensch und Baum: ein Mensch, der sich an einen Baum lehnt.
+zh: 好。明。休息。
+A: Die zweite Art ist sogar häufiger. Ein Teil zeigt die Bedeutung, der andere den Klang. 妈, mā, Mutter, besteht aus 女, Frau, für die Bedeutung, und 马, mǎ, Pferd, für den Klang.
+B: Die Mutter hat also nichts mit Pferden zu tun.
+A: Nein, das Pferd steht nur für die Aussprache „ma“. Den bedeutungstragenden Teil nennt man übrigens Radikal. Wenn du die häufigsten Radikale kennst, kannst du bei neuen Zeichen oft erraten, worum es geht: Wasser, Mensch, Hand, Mund, Herz.
+B: Wie schreibt man die Zeichen?
+A: In einer festen Strichfolge, meistens von oben nach unten und von links nach rechts. Das klingt pedantisch, hilft aber beim Merken und beim Lesen von Handschrift. Aber keine Sorge: Viele Lernende tippen heute zuerst und schreiben erst später mit der Hand. Getippt wird übrigens über Pinyin: Man tippt nǐhǎo, und der Computer schlägt die Zeichen vor.
+
+# Der Grundbau des Satzes
+B: Jetzt die gute Nachricht: die Grammatik.
+A: Genau. Erstens: Verben verändern sich nie.
+zh: 我是学生。你是学生。他是学生。
+A: Ich bin Student, du bist Student, er ist Student. Shì bleibt immer shì. Es gibt auch keinen Unterschied zwischen er und sie beim Sprechen: Beides heißt tā, nur die Schriftzeichen sind verschieden.
+B: Und die Grundreihenfolge?
+A: Subjekt, Verb, Objekt, wie im Deutschen bei einfachen Sätzen.
+zh: 我喝咖啡。
+A: Ich trinke Kaffee. Zweitens: Zeit und Ort stehen vor dem Verb. Die Reihenfolge ist: wer, wann, wo, was passiert.
+zh: 我今天在家吃饭。
+A: Wörtlich: Ich, heute, zu Hause, esse. Ich esse heute zu Hause. Zeitangaben dürfen auch ganz vorne stehen: 今天我在家吃饭.
+B: Wenn sich die Verben nie ändern, wie zeige ich dann Vergangenheit oder Zukunft?
+A: Mit Zeitwörtern wie gestern oder morgen und mit kleinen Partikeln. Die wichtigste ist le. Sie zeigt an, dass etwas abgeschlossen ist.
+zh: 我昨天去了北京。
+A: Ich bin gestern nach Peking gefahren. Für Erfahrungen, also „schon mal gemacht“, nimmt man guo:
+zh: 我去过中国。
+A: Ich war schon mal in China. Für die Zukunft reicht oft ein Zeitwort, oder man nimmt yào, wollen oder werden:
+zh: 我明天要去上海。
+A: Morgen fahre ich nach Shanghai. Und für das, was gerade passiert, setzt man zài vor das Verb:
+zh: 我在学习中文。
+A: Ich lerne gerade Chinesisch.
+B: Wie ist es mit Adjektiven?
+A: Die brauchen kein „sein“. Stattdessen steht meist hěn davor. Eigentlich heißt hěn „sehr“, aber in diesem Satzbau ist es oft nur ein Bindeglied.
+zh: 我很好。今天很冷。
+A: Mir geht es gut. Heute ist es kalt.
+
+# Fragen und Verneinung
+B: Wie stelle ich Fragen?
+A: Es gibt drei einfache Wege. Erstens: ma ans Ende eines Aussagesatzes.
+zh: 你是学生吗？
+A: Bist du Student? Zweitens: Man stellt das Verb einmal bejaht und einmal verneint hintereinander.
+zh: 你是不是学生？你去不去？
+A: Bist du Student oder nicht? Gehst du hin oder nicht? Drittens: Fragewörter. Und die stehen dort, wo die Antwort stehen würde. Der Satz wird nicht umgestellt.
+zh: 你叫什么名字？我叫米娅。
+A: Du heißt was für einen Namen? Ich heiße Mia. Das Fragewort und die Antwort stehen an derselben Stelle.
+zh: 洗手间在哪里？多少钱？
+A: Toilette befindet sich wo? Wie viel Geld? Also: Wo ist die Toilette und wie viel kostet das.
+B: Und dieses ne habe ich auch schon gehört.
+A: Ne ist praktisch für Rückfragen. „Und du?“ heißt einfach nǐ ne?
+zh: 我很好，你呢？
+A: Mir geht es gut, und dir?
+B: Wie verneine ich?
+A: Mit zwei Wörtern. Bù für die Gegenwart und die Zukunft, für Gewohnheiten und Wünsche.
+zh: 我不喝咖啡。我不明白。
+A: Ich trinke keinen Kaffee. Ich verstehe nicht. Und méi für die Vergangenheit und für „haben“. Das Verb haben, yǒu, wird immer mit méi verneint.
+zh: 我没有钱。我昨天没去。
+A: Ich habe kein Geld. Ich bin gestern nicht hingegangen.
+
+# Zählwörter und das Wörtchen de
+B: Du hattest Zählwörter angekündigt.
+A: Genau. Zwischen einer Zahl und einem Nomen braucht man im Chinesischen ein Zählwort. Das ist wie im Deutschen bei „ein Glas Wasser“ oder „ein Stück Kuchen“, nur bei allen Nomen.
+zh: 一个人。一杯咖啡。一本书。
+A: Yí ge rén, ein Mensch, mit dem allgemeinen Zählwort ge. Yì bēi kāfēi, eine Tasse Kaffee, mit bēi für Becher und Tassen. Yì běn shū, ein Buch, mit běn für gebundene Dinge.
+B: Muss ich alle Zählwörter lernen?
+A: Am Anfang kommst du mit ge sehr weit. Es passt fast immer, auch wenn es nicht ganz elegant ist. Noch ein Detail: Für zwei Stück sagt man nicht èr, sondern liǎng:
+zh: 两个人。
+A: Zwei Menschen.
+B: Und das Wort de? Das höre ich ständig.
+A: De, geschrieben 的, zeigt Zugehörigkeit oder verbindet eine Beschreibung mit einem Nomen. Es funktioniert wie ein Apostroph-s im Englischen.
+zh: 我的朋友。最近的药店。
+A: Mein Freund, wörtlich ich-s Freund. Die nächste Apotheke, wörtlich die nächstgelegen-e Apotheke. Bei engen Beziehungen wie der Familie lässt man de oft weg: 我妈妈, meine Mutter.
+
+# Höflichkeit und Alltag
+B: Wie ist das mit der Höflichkeit?
+A: Es gibt ein höfliches Sie: nín statt nǐ.
+zh: 您好。
+A: Nín hǎo, guten Tag, höflich. Und wenn man Fremde etwas fragt, beginnt man mit qǐngwèn, darf ich fragen.
+zh: 请问，火车站在哪里？
+A: Darf ich fragen, wo ist der Bahnhof? Die Antwort könnte so klingen:
+zh: 一直往前走，然后往左拐。走路五分钟。
+A: Immer geradeaus gehen, dann nach links abbiegen. Zu Fuß fünf Minuten.
+B: Und im Café?
+zh: 你好，我要一杯咖啡。
+zh: 在这里喝还是带走？带走。
+zh: 可以刷卡吗？
+A: Hallo, ich möchte eine Tasse Kaffee. Hier trinken oder mitnehmen? Mitnehmen. Kann ich mit Karte zahlen? Übrigens zahlt man in China heute sehr oft mit dem Handy über eine App.
+B: Und beim Kennenlernen?
+zh: 你好！我叫约纳斯。你叫什么名字？
+zh: 我叫米娅。很高兴认识你！
+zh: 你是哪国人？我是德国人。
+A: Hallo, ich heiße Jonas. Wie heißt du? Ich heiße Mia, freut mich. Aus welchem Land bist du? Ich bin Deutscher.
+B: Danke und Entschuldigung brauche ich auch noch.
+zh: 谢谢。不客气。对不起。没关系。
+A: Danke. Gern geschehen. Entschuldigung. Macht nichts.
+
+# Zahlen, Uhrzeit und Stolperfallen
+B: Wie funktionieren die Zahlen?
+A: Die sind herrlich logisch. Von eins bis zehn:
+zh: 一，二，三，四，五，六，七，八，九，十。
+A: Und danach setzt man einfach zusammen. Elf ist zehn-eins, zwanzig ist zwei-zehn, fünfunddreißig ist drei-zehn-fünf.
+zh: 十一。二十。三十五。一百。
+A: Elf, zwanzig, fünfunddreißig, hundert. Keine Ausnahmen wie im Französischen.
+B: Und die Uhrzeit?
+A: Man fragt jǐ diǎn le, wie viele Punkte sind es. Die Antwort: Zahl plus diǎn, also Uhr.
+zh: 现在几点了？三点半。
+A: Wie spät ist es jetzt? Halb vier, wörtlich drei Uhr halb. Und die Wochentage sind einfach durchnummeriert: Woche-eins ist Montag, Woche-zwei Dienstag, bis Woche-sechs für Samstag. Nur Sonntag ist Woche-Himmel.
+zh: 星期一。星期五。星期天。
+B: Was machen Deutschsprachige oft falsch?
+A: Erstens: die Töne weglassen oder flach sprechen. Zweitens: Zeitangaben ans Satzende stellen, wie im Englischen. Drittens: bù und méi verwechseln, vor allem bei „haben“. Viertens: das Zählwort vergessen, also yī rén statt yí ge rén. Und fünftens: im Deutschen denken und shì überall einbauen, auch vor Adjektiven. Richtig ist wǒ hěn hǎo, nicht wǒ shì hǎo.
+B: Und wenn ich etwas nicht verstanden habe?
+zh: 对不起，请再说一遍。请说慢一点。
+A: Entschuldigung, bitte noch einmal sagen. Bitte etwas langsamer sprechen.
+
+# Zusammenfassung und Lerntipps
+B: Fassen wir zusammen.
+A: Erstens: Du lernst Hochchinesisch mit Kurzzeichen.
+A: Zweitens: Jede Silbe hat einen von vier Tönen oder den neutralen Ton. Der Ton verändert die Bedeutung, also lerne ihn immer mit.
+A: Drittens: Pinyin ist deine Lautschrift. Achte auf x, q, j, zh, ch, sh, z, c und r.
+A: Viertens: Viele Zeichen sind aus Bausteinen gebaut, oft ein Teil für die Bedeutung und einer für den Klang.
+A: Fünftens: Verben ändern sich nie. Die Reihenfolge ist wer, wann, wo, was. Le zeigt Abgeschlossenes, guo Erfahrung, zài das, was gerade passiert.
+A: Sechstens: Fragen mit ma, mit Verb-nicht-Verb oder mit Fragewort an der Stelle der Antwort. Verneinung mit bù, für haben und Vergangenheit mit méi.
+A: Und siebtens: Zwischen Zahl und Nomen steht ein Zählwort, im Zweifel ge.
+B: Dein Lerntipp?
+A: Sprich jedes Wort laut und mit Ton nach, am besten mit der Hand in der Luft. Lerne Zeichen über ihre Bausteine statt als Bilder. Und hab Geduld mit dir: Nach ein paar Wochen hörst du die Töne plötzlich ganz von selbst.
+zh: 谢谢，米娅！
+zh: 不客气！再见！
+A: Bis bald und viel Spaß mit Wortweise!

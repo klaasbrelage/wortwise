@@ -1,0 +1,192 @@
+# Willkommen im Russischen
+A: Hallo und herzlich willkommen beim Wortweise-Podcast! Ich bin Mia.
+B: Und ich bin Jonas. Russisch steht schon lange auf meiner Liste, aber die fremde Schrift und die vielen Endungen haben mich bisher abgeschreckt.
+A: Dann räumen wir heute damit auf. Wir schauen uns die Schrift und die Aussprache an, dann den Satzbau, die Fälle, die Verben, Fragen und Verneinung, und zum Schluss ein paar Alltagsszenen.
+B: Wo spricht man eigentlich Russisch?
+A: In Russland als Hauptsprache, und in vielen Ländern der früheren Sowjetunion als weit verbreitete Zweitsprache, zum Beispiel in Kasachstan oder Kirgistan. Insgesamt sprechen weltweit über zweihundert Millionen Menschen Russisch. Auch in Deutschland leben viele Menschen, die Russisch sprechen.
+B: Mit welchen Sprachen ist Russisch verwandt?
+A: Russisch ist eine slawische Sprache, eng verwandt mit Ukrainisch und Belarussisch und entfernter mit Polnisch, Tschechisch oder Bulgarisch. Mit dem Deutschen ist es nur sehr entfernt verwandt, aber es gibt einige Wörter, die du wiedererkennen wirst.
+ru: бутерброд, вокзал, рюкзак, шлагбаум.
+A: Buterbrod, das belegte Brot, kommt aus dem Deutschen. Rjuksak ist der Rucksack und Schlagbaum der Schlagbaum, also eine Schranke. Vokzal, der Bahnhof, hat übrigens eine lustige Geschichte: Das Wort kommt vom Londoner Vergnügungspark Vauxhall.
+B: Und was ist schwer, was ist leicht?
+A: Leicht ist, dass man fast alles so liest, wie es geschrieben steht, sobald man die Buchstaben kennt. Und es gibt keine Artikel. Schwer sind die Fälle, also die wechselnden Endungen, und die bewegliche Betonung. Aber auch das Deutsche hat Fälle, das ist also kein völlig neues Konzept für dich.
+
+# Die Schrift und der Klang
+B: Fangen wir mit der Schrift an. Das kyrillische Alphabet sieht für mich aus wie ein Rätsel.
+A: Es hat dreiunddreißig Buchstaben. Am besten teilt man sie in drei Gruppen. Erstens die, die aussehen wie bei uns und auch so klingen: A, K, M, O und T.
+ru: мама, кот, том.
+A: Mama, Kater, Band. Die zweite Gruppe sind die falschen Freunde. Sie sehen lateinisch aus, klingen aber anders. Das B ist ein w, das H ist ein n, das P ist ein r, das C ist ein s, das y ist ein u und das X ist ein ch wie in „Bach“.
+ru: вода, нос, рыба, сок, утро, хлеб.
+A: Voda, Wasser. Nos, Nase. Ryba, Fisch. Sok, Saft. Utro, Morgen. Chleb, Brot.
+B: Das ist am Anfang wirklich verwirrend.
+A: Am Anfang ja, nach ein paar Tagen nicht mehr. Die dritte Gruppe sind ganz neue Zeichen, zum Beispiel Ж wie das g in „Garage“, Ш wie sch, Ч wie tsch und Ц wie das z in „Zeit“. Im Bereich Schrift und Satzbau der App findest du alle Buchstaben mit Beispielwort.
+B: Wie ist es mit der Betonung?
+A: Das ist der knifflige Teil. Die Betonung kann auf jeder Silbe liegen, und sie wird nicht geschrieben. In Lehrbüchern markiert man sie manchmal mit einem Strich. Wichtig ist sie, weil sie die Aussprache der Vokale verändert. Ein o klingt nur dann wie o, wenn es betont ist. Unbetont klingt es wie a.
+ru: молоко. хорошо. Москва.
+A: Moloko, Milch, spricht man ungefähr „malakó“. Chorosho, gut, klingt wie „charaschó“. Und Moskva wie „maskvá“.
+B: Deshalb klingt Russisch so viel nach a.
+A: Genau. Ein unbetontes e klingt außerdem oft fast wie i. Und es gibt den Laut ы, ein dumpfes i, bei dem die Zunge weit hinten liegt.
+ru: мы, ты, вы.
+A: Wir, du, ihr oder Sie.
+B: Und was hat es mit harten und weichen Konsonanten auf sich?
+A: Fast jeder Konsonant kann hart oder weich gesprochen werden. Weich heißt, man hebt die Zungenmitte, als wollte man ein j anhängen. Das zeigen die Vokale danach an, oder das Weichheitszeichen ь. Hör mal den Unterschied:
+ru: брат, брать.
+A: Brat heißt Bruder, brat mit weichem t heißt nehmen. Und noch etwas kennst du aus dem Deutschen: Am Wortende werden b, d und g zu p, t und k, so wie bei „Hund“.
+ru: хлеб, год.
+A: Chleb klingt wie „chlep“, god, Jahr, wie „got“.
+
+# Der Grundbau des Satzes
+B: Kommen wir zu den Sätzen.
+A: Die erste gute Nachricht: Es gibt keine Artikel. Kein der, die, das, kein ein.
+ru: Где вокзал?
+A: Wörtlich: Wo Bahnhof? Die zweite gute Nachricht: In der Gegenwart gibt es kein „sein“.
+ru: Я студент. Это мой брат. Вокзал далеко.
+A: Ich Student. Das mein Bruder. Bahnhof weit. Gemeint ist: Ich bin Student, das ist mein Bruder, der Bahnhof ist weit weg.
+B: Das ist ja fast wie in einem Telegramm.
+A: Ja, ein bisschen. In der Schrift steht manchmal ein Gedankenstrich an der Stelle, wo wir „ist“ sagen würden. Das Wort это, eto, heißt „das“ und ist super praktisch:
+ru: Это хорошо. Что это?
+A: Das ist gut. Was ist das?
+B: Und wie sage ich „ich habe“?
+A: Das ist spannend. Man sagt nicht „ich habe einen Bruder“, sondern „bei mir ist ein Bruder“.
+ru: У меня есть брат. У тебя есть время?
+A: Wörtlich: Bei mir gibt es Bruder. Bei dir gibt es Zeit? Also: Ich habe einen Bruder. Hast du Zeit?
+B: Wie ist die Wortstellung?
+A: Die normale Reihenfolge ist Subjekt, Verb, Objekt. Aber weil die Endungen zeigen, wer was tut, ist die Wortstellung freier als im Deutschen oder Englischen. Meistens steht das Neue, Wichtige am Ende des Satzes. Und kurze Pronomen wie dich oder mich stehen oft vor dem Verb.
+ru: Я тебя люблю.
+A: Ich dich liebe. Ich liebe dich.
+
+# Geschlecht und Fälle
+B: Jetzt die Fälle. Erzähl mir das Schlimmste zuerst.
+A: Es gibt sechs Fälle, also zwei mehr als im Deutschen. Aber vorher noch zum Geschlecht. Wie im Deutschen gibt es männlich, weiblich und sächlich. Man erkennt es fast immer am Wortende. Männlich endet meistens auf einen Konsonanten, weiblich auf a oder ja, sächlich auf o oder e.
+ru: вокзал, улица, окно.
+A: Der Bahnhof, die Straße, das Fenster. Und das Geschlecht bestimmt, welche Endungen die Adjektive bekommen:
+ru: большой вокзал, большая улица, большое окно.
+A: Ein großer Bahnhof, eine große Straße, ein großes Fenster.
+B: Und jetzt die Fälle.
+A: Ich zeige sie dir an einem Beispiel, dann wird es greifbar. Nehmen wir Москва, Moskau. Wenn du sagst „Ich wohne in Moskau“, wird das a zu e:
+ru: Я живу в Москве.
+A: Wenn du sagst „Ich komme aus Moskau“, wird das a zu y:
+ru: Я из Москвы.
+A: Und „Ich fahre nach Moskau“ macht aus dem a ein u:
+ru: Я еду в Москву.
+B: Dreimal Moskau, dreimal anders.
+A: Genau. Das Wort davor, also в für „in“ oder „nach“ und из für „aus“, bestimmt den Fall. Deshalb lernt man am besten Präpositionen mit ihrem Fall zusammen. Für den Anfang reichen diese Merksätze: в und на für den Ort brauchen den Präpositiv, meist mit e am Ende. Из, aus, und нет, kein, brauchen den Genitiv, oft mit y oder i. Und в für die Richtung braucht den Akkusativ, bei weiblichen Wörtern mit u.
+B: Kannst du ein Beispiel für нет geben?
+A: Gern. „Es gibt keine Zeit“ oder „Ich habe keine Zeit“ heißt:
+ru: Нет времени.
+A: Und „ich habe kein Geld“:
+ru: У меня нет денег.
+B: Das sieht noch fremd aus, aber das Prinzip verstehe ich.
+A: Das ist für den Anfang das Wichtigste. Du musst nicht alle Tabellen sofort können. Lerne feste Wendungen aus der App, und das System ergibt sich mit der Zeit.
+
+# Die Verben
+B: Wie verändern sich die Verben?
+A: In der Gegenwart haben sie Endungen für jede Person, ähnlich wie im Deutschen. Hier das Verb знать, wissen:
+ru: я знаю, ты знаешь, он знает, мы знаем, вы знаете, они знают.
+A: Ich weiß, du weißt, er weiß, wir wissen, ihr wisst oder Sie wissen, sie wissen. Es gibt zwei große Gruppen mit leicht unterschiedlichen Endungen. Hier die andere, mit говорить, sprechen:
+ru: я говорю, ты говоришь, он говорит, мы говорим, вы говорите, они говорят.
+B: Und die Vergangenheit?
+A: Die ist überraschend einfach. Es gibt nur eine Form, und die richtet sich nicht nach der Person, sondern nach dem Geschlecht. Männlich endet sie auf l, weiblich auf la, Mehrzahl auf li.
+ru: Я был в Москве. Я была в Москве. Мы были в Москве.
+A: Ich war in Moskau, einmal gesagt von einem Mann, einmal von einer Frau, und dann: Wir waren in Moskau.
+B: Die Endung verrät also, ob ein Mann oder eine Frau spricht.
+A: Genau. Jetzt das wirklich Neue für Deutschsprachige: die Aspekte. Fast jedes Verb gibt es als Paar. Der eine Partner beschreibt den Vorgang oder etwas Wiederholtes, der andere das abgeschlossene Ergebnis.
+ru: Я читал книгу. Я прочитал книгу.
+A: Ich habe in dem Buch gelesen, der Vorgang. Und: Ich habe das Buch ausgelesen, das Ergebnis. Oft bildet man den abgeschlossenen Partner mit einer Vorsilbe, hier про.
+B: Und die Zukunft?
+A: Die hängt genau damit zusammen. Für den Vorgang nimmt man буду plus Grundform, ähnlich wie unser „werde“.
+ru: Я буду читать.
+A: Ich werde lesen. Und mit dem abgeschlossenen Partner in der Gegenwartsform bedeutet es automatisch Zukunft:
+ru: Я прочитаю.
+A: Ich werde es durchlesen. Das klingt am Anfang kompliziert, aber du begegnest diesen Paaren ständig und bekommst schnell ein Gefühl dafür.
+
+# Fragen, Verneinen, höflich sein
+B: Wie stelle ich Fragen?
+A: Ja-Nein-Fragen sehen aus wie Aussagen. Nur die Stimme macht den Unterschied: Sie steigt auf dem Wort, nach dem du fragst, und fällt danach wieder.
+ru: Это далеко? Ты говоришь по-немецки?
+A: Ist es weit? Sprichst du Deutsch? Fragewörter stehen am Anfang:
+ru: Где? Что? Кто? Когда? Как? Сколько?
+A: Wo, was, wer, wann, wie, wie viel.
+ru: Где туалет? Сколько это стоит? Как тебя зовут?
+B: Und verneinen?
+A: Mit не direkt vor dem Wort, das verneint wird, meistens vor dem Verb.
+ru: Я не понимаю. Это не далеко.
+A: Und wie im Spanischen ist die doppelte Verneinung richtig, sogar Pflicht:
+ru: Я никогда не курю. Я ничего не понимаю.
+A: Wörtlich: Ich nie nicht rauche. Ich nichts nicht verstehe. Gemeint ist: Ich rauche nie, ich verstehe nichts.
+B: Du und Sie?
+A: Ты ist du, für Familie, Freunde und Kinder. Вы ist Sie und gleichzeitig ihr. Fremde und Ältere siezt man. Befehle und Bitten in der Sie-Form enden auf те.
+ru: Скажите, пожалуйста, где вокзал? Идите прямо.
+A: Sagen Sie bitte, wo ist der Bahnhof? Gehen Sie geradeaus. Скажите, пожалуйста ist übrigens die klassische höfliche Einleitung für jede Frage an Fremde.
+B: Gibt es Höflichkeitswörter, die ich sofort lernen sollte?
+ru: Здравствуйте. Спасибо. Пожалуйста. Извините. До свидания.
+A: Guten Tag, danke, bitte, Entschuldigung, auf Wiedersehen. Пожалуйста heißt sowohl bitte als auch gern geschehen.
+
+# Im Alltag
+B: Jetzt bitte ein paar echte Szenen.
+A: Erste Szene: Kennenlernen.
+ru: Привет! Меня зовут Йонас. А тебя?
+ru: Меня зовут Мия. Очень приятно!
+ru: Откуда ты? Я из Германии, из Берлина.
+A: Hallo, ich heiße Jonas, wörtlich: mich ruft man Jonas. Und dich? Ich heiße Mia, sehr angenehm. Woher kommst du? Aus Deutschland, aus Berlin. Achte auf die Endungen nach из: Германии, Берлина. Das ist der Genitiv.
+B: Zweite Szene: der Weg.
+ru: Извините, как пройти к вокзалу?
+ru: Идите прямо, потом поверните налево. Это пять минут пешком.
+A: Entschuldigung, wie komme ich zum Bahnhof? Gehen Sie geradeaus, dann biegen Sie links ab. Es sind fünf Minuten zu Fuß.
+B: Und im Café?
+ru: Можно кофе, пожалуйста?
+ru: Здесь или с собой? С собой.
+ru: Можно оплатить картой?
+A: Kann ich einen Kaffee haben, bitte? Hier oder zum Mitnehmen? Zum Mitnehmen. Kann ich mit Karte zahlen? Можно, „ist es möglich“, ist ein Zauberwort. Damit kannst du fast alles höflich erfragen.
+
+# Zahlen, Uhrzeit und Tage
+B: Wie funktionieren die Zahlen?
+A: Die ersten zehn lernst du einfach auswendig:
+ru: один, два, три, четыре, пять, шесть, семь, восемь, девять, десять.
+A: Danach baut man zusammen, und wie im Englischen kommt der Zehner zuerst:
+ru: двадцать один, тридцать пять, сто.
+A: Einundzwanzig, fünfunddreißig, hundert. Eine Besonderheit: Nach Zahlen ändert sich die Form des Nomens. Nach eins steht die Grundform, nach zwei, drei und vier der Genitiv Einzahl, ab fünf der Genitiv Mehrzahl.
+ru: один час, два часа, пять часов.
+A: Eine Stunde, zwei Stunden, fünf Stunden. Dreimal Stunde, dreimal eine andere Endung.
+B: Puh. Und die Uhrzeit?
+A: Man fragt: Который час? Oder umgangssprachlich: Сколько времени? Und antwortet mit der Stunde:
+ru: Который час? Сейчас три часа.
+A: Wie spät ist es? Jetzt ist es drei Uhr. Für Minuten kann man einfach die Zahlen anhängen, wie im Fahrplan: три тридцать, drei Uhr dreißig.
+B: Und die Wochentage?
+A: Die schreibt man klein. Am Montag heißt в понедельник, mit dem Akkusativ.
+ru: понедельник, пятница, воскресенье. в понедельник, в пятницу.
+A: Montag, Freitag, Sonntag. Am Montag, am Freitag. Hier siehst du wieder die Endung u nach в für einen weiblichen Wochentag.
+
+# Gehen und fahren
+B: Gibt es noch etwas, das typisch russisch ist?
+A: Ja, die Bewegungsverben. Im Deutschen sagen wir „ich gehe zur Arbeit“, egal ob zu Fuß oder mit dem Bus. Im Russischen musst du unterscheiden: zu Fuß oder mit einem Fahrzeug.
+ru: Я иду на работу. Я еду на работу.
+A: Ich gehe zu Fuß zur Arbeit. Ich fahre zur Arbeit.
+B: Das ist eigentlich logisch.
+A: Und es wird noch feiner: Für eine Bewegung in eine Richtung, gerade jetzt, nimmt man идти oder ехать. Für Bewegungen hin und her oder regelmäßig nimmt man ходить oder ездить.
+ru: Сейчас я иду в магазин. Я часто хожу в магазин.
+A: Jetzt gehe ich gerade in den Laden. Ich gehe oft in den Laden.
+B: Das muss ich mir in Ruhe anhören.
+A: Für den Anfang merk dir: иду und еду für jetzt gerade, und die Frage „Wohin gehst du?“:
+ru: Куда ты идёшь?
+A: Куда heißt wohin, где heißt wo. Russisch unterscheidet das genauso streng wie das Deutsche.
+
+# Typische Stolperfallen und Zusammenfassung
+B: Was machen Deutschsprachige oft falsch?
+A: Erstens: Die Buchstaben lateinisch lesen, also P als p und H als h. Zweitens: Jedes o als o sprechen, statt unbetont als a. Drittens: ein „ist“ einbauen, wo keins hingehört. Viertens: In der Vergangenheit die Endung für das falsche Geschlecht wählen. Und fünftens: ты und вы verwechseln. Im Zweifel immer вы.
+B: Und wenn ich etwas nicht verstanden habe?
+ru: Повторите, пожалуйста. Говорите медленнее, пожалуйста.
+A: Wiederholen Sie bitte. Sprechen Sie bitte langsamer.
+B: Fassen wir zusammen.
+A: Erstens: Kyrillisch lernt man in wenigen Tagen. Achte auf die falschen Freunde wie В, Н, Р und С.
+A: Zweitens: Die Betonung ist beweglich, unbetontes o klingt wie a.
+A: Drittens: Keine Artikel und kein „sein“ in der Gegenwart. „Ich habe“ heißt „bei mir ist“.
+A: Viertens: Drei Geschlechter, sechs Fälle. Die Präposition bestimmt die Endung.
+A: Fünftens: Die Vergangenheit richtet sich nach dem Geschlecht, und Verben kommen in Paaren für Vorgang und Ergebnis.
+A: Sechstens: Fragen über die Stimme, Verneinen mit не, doppelte Verneinung ist richtig.
+A: Und siebtens: Im Zweifel siezen, und mit можно fragt man höflich nach allem.
+B: Dein Lerntipp?
+A: Lies jeden Tag ein paar Wörter laut auf Kyrillisch, auch Schilder oder Produktnamen. Lerne Wörter immer mit ihrer Betonung, und lerne Wendungen als Ganzes, statt Tabellen zu pauken. Die Tabellen verstehst du später viel besser, wenn du die Formen schon im Ohr hast.
+ru: Спасибо, Мия!
+ru: Пожалуйста! До встречи!
+A: Bis bald und viel Spaß mit Wortweise!

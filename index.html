@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wortweise – Sprachen lernen ohne Werbung</title>
+<meta name="description" content="Wortweise ist eine werbefreie Sprachlern-App für neun Sprachen mit deutschen Erklärungen: Wörter, Sätze, Schrift, Hörkurs und Podcast. Ohne Konto, ohne Erinnerungen.">
+<meta name="theme-color" content="#1f57c3">
+<link rel="icon" type="image/png" href="app/icons/favicon.png">
+<link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Noto+Sans:wght@400;600&family=Noto+Naskh+Arabic:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111317);--ink:light-dark(#15171c,#eef0f3);--soft:light-dark(#5d6470,#a3aab5);--card:light-dark(#f5f6f8,#1a1d23);--line:light-dark(#e3e6eb,#2a2e36);--a:#1f57c3}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans","PingFang SC","Hiragino Sans","Yu Gothic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,4vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:14px;font-weight:700;text-decoration:none;font-size:18px}
+.pri{background:var(--a);color:#fff}
+.sec{border:2px solid var(--line)}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:12px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:800 22px Outfit,sans-serif;text-decoration:none}
+.logo img{width:36px;height:36px}
+.logo b{color:var(--a)}
+header .btn{margin-left:auto;min-height:44px;padding:8px 18px;font-size:16px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-block:clamp(36px,6vw,80px)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(40px,6vw,60px)}
+.hero p{font-size:19px;color:var(--soft);max-width:34ch;margin:18px 0 26px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:10px}
+.small{font-size:14px;color:var(--soft);margin-top:14px}
+.hello{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hello div{background:var(--card);border-radius:18px;padding:20px 16px;min-height:118px;display:flex;flex-direction:column;justify-content:space-between}
+.hello b{font:800 clamp(20px,2.5vw,32px)/1.1 Outfit,"Noto Naskh Arabic","PingFang SC","Hiragino Sans",sans-serif;white-space:nowrap}
+.hello span{font-size:14px;color:var(--soft)}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="./"><img src="app/icons/icon-192.png" alt=""><span>Wort<b>weise</b></span></a>
+  <a class="btn pri" href="app/">App öffnen</a>
+</div></header>
+
+<main>
+<section class="wrap hero">
+  <div>
+    <h1>Sprachen lernen. Ohne Werbung, ohne Druck.</h1>
+    <p>Neun Sprachen mit deutschen Erklärungen. Kein Konto, keine Streaks, keine Erinnerungen. Wortweise meldet sich nie von selbst.</p>
+    <div class="acts"><a class="btn pri" href="app/">Jetzt lernen</a><a class="btn sec" href="#installieren">Als App installieren</a></div>
+    <p class="small">Kostenlos. Dein Fortschritt bleibt auf deinem Gerät.</p>
+  </div>
+  <div class="hello" aria-label="Die neun Sprachen">
+    <div><b style="color:#1f57c3">Hello</b><span>Englisch</span></div>
+    <div><b style="color:#8b2fc9">Bonjour</b><span>Französisch</span></div>
+    <div><b style="color:#e2552b">¡Hola!</b><span>Spanisch</span></div>
+    <div><b style="color:#d4202f">你好</b><span>Chinesisch</span></div>
+    <div><b style="color:#0a7d6b;font-family:'Noto Naskh Arabic',serif" dir="rtl" lang="ar">مرحبا</b><span>Arabisch</span></div>
+    <div><b style="color:#a66a00">Привет</b><span>Russisch</span></div>
+    <div><b style="color:#9f1239">Merhaba</b><span>Türkisch</span></div>
+    <div><b style="color:#0369a1">Hoi</b><span>Niederländisch</span></div>
+    <div><b style="color:#c026d3">こんにちは</b><span>Japanisch</span></div>
+  </div>
+</section>
+
+<style>
+.feat{background:var(--card);padding-block:clamp(36px,5vw,64px)}
+.feat h2{font-size:clamp(30px,4vw,42px);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+.grid div{background:var(--bg);border-radius:16px;padding:20px}
+.grid h3{font-size:20px;margin-bottom:6px;color:var(--a)}
+.grid p{margin:0;color:var(--soft);font-size:16px}
+</style>
+<section class="feat"><div class="wrap">
+  <h2>Was du lernst</h2>
+  <div class="grid">
+    <div><h3>Wörter, die bleiben</h3><p>90 Alltagswörter pro Sprache mit Aussprache. Wiederholt wird, was du gerade vergisst.</p></div>
+    <div><h3>Sätze bauen</h3><p>Begrüßen, nach dem Weg fragen, Wege erklären: Sätze aus Wort-Kacheln zusammensetzen.</p></div>
+    <div><h3>Schrift verstehen</h3><p>Kyrillisch, Arabisch, chinesische Zeichen und japanische Hiragana, mit Satzbau-Regeln Wort für Wort.</p></div>
+    <div><h3>Hörkurs & Podcast</h3><p>Ein kurzer Grammatik-Überblick und eine lange Podcast-Folge pro Sprache, mit Text zum Mitlesen.</p></div>
+    <div><h3>Vier Übungsarten</h3><p>Karteikarte, Auswahl, Tippen und Hören. Du entscheidest, was dir liegt.</p></div>
+    <div><h3>Funktioniert offline</h3><p>Einmal geöffnet, läuft Wortweise auch ohne Internet weiter.</p></div>
+  </div>
+</div></section>
+
+<style>
+.inst{padding-block:clamp(36px,5vw,64px)}
+.inst h2{font-size:clamp(30px,4vw,42px);margin-bottom:10px}
+.inst>.wrap>p{color:var(--soft);max-width:60ch;margin:0 0 24px}
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.steps div{border:2px solid var(--line);border-radius:16px;padding:20px}
+.steps h3{font-size:20px;margin-bottom:10px}
+.steps ol{margin:0;padding-left:20px}
+.steps li{margin-bottom:6px}
+</style>
+<section class="inst" id="installieren"><div class="wrap">
+  <h2>Als App installieren</h2>
+  <p>Wortweise lässt sich wie eine normale App auf den Startbildschirm legen und öffnet sich dann im eigenen Fenster, ohne Browserleiste.</p>
+  <div class="steps">
+    <div><h3>iPad & iPhone</h3><ol><li>Wortweise in <b>Safari</b> öffnen.</li><li>Auf das <b>Teilen-Symbol</b> tippen (Quadrat mit Pfeil).</li><li><b>„Zum Home-Bildschirm“</b> wählen und bestätigen.</li></ol></div>
+    <div><h3>Android</h3><ol><li>Wortweise in <b>Chrome</b> öffnen.</li><li>Oben rechts das <b>Menü ⋮</b> öffnen.</li><li><b>„App installieren“</b> oder „Zum Startbildschirm hinzufügen“ wählen.</li></ol></div>
+    <div><h3>Windows & Mac</h3><ol><li>Wortweise in <b>Chrome oder Edge</b> öffnen.</li><li>In der Adressleiste auf das <b>Installieren-Symbol</b> klicken.</li><li>Bestätigen. Wortweise erscheint im Startmenü.</li></ol></div>
+  </div>
+</div></section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--soft);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer><div class="wrap"><span>Wortweise · Sprachen lernen ohne Werbung</span><a href="app/">Zur App</a></div></footer>
+</body>
+</html>

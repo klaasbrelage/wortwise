@@ -1,0 +1,180 @@
+# Willkommen im Arabischen
+A: Hallo und herzlich willkommen beim Wortweise-Podcast! Ich bin Mia.
+B: Und ich bin Jonas. Arabisch finde ich faszinierend, aber ich weiß ehrlich gesagt nicht einmal, wo ich anfangen soll.
+A: Genau dafür ist diese Folge da. Wir schauen uns an, welches Arabisch man überhaupt lernt, wie Schrift und Laute funktionieren, wie Wörter aus Wurzeln gebaut werden, wie Sätze aufgebaut sind und wie die Verben funktionieren. Am Ende hörst du ein paar Alltagsszenen.
+B: Wo spricht man Arabisch?
+A: Arabisch ist Amtssprache in über zwanzig Ländern, von Marokko im Westen bis Oman im Osten, also zum Beispiel in Ägypten, Saudi-Arabien, Jordanien, im Libanon, im Irak und in Tunesien. Insgesamt sprechen über dreihundert Millionen Menschen Arabisch als Muttersprache. Außerdem ist das klassische Arabisch die Sprache des Korans und deshalb für sehr viele Menschen weltweit wichtig.
+B: Ich habe gehört, es gibt nicht nur ein Arabisch.
+A: Richtig, und das ist wichtig zu verstehen. Es gibt das Hocharabisch, auf Arabisch al-fuṣḥā. Das ist die gemeinsame Schriftsprache und die Sprache von Nachrichten, Büchern und offiziellen Reden. Im Alltag sprechen die Menschen aber Dialekte, zum Beispiel ägyptisches, levantinisches, also syrisch-libanesisch-palästinensisch-jordanisches, irakisches, golfarabisches oder marokkanisches Arabisch. Die Dialekte unterscheiden sich teilweise stark.
+B: Und was lerne ich in der App?
+A: Hocharabisch. Das versteht man überall, und es ist die Grundlage, auf der du später jeden Dialekt aufbauen kannst. Im Alltag wirst du merken, dass Menschen manche Wörter anders sagen, aber sie verstehen dich.
+B: Gibt es Wörter, die ich schon kenne?
+A: Mehr als du denkst! Viele deutsche Wörter stammen aus dem Arabischen, oft über das Italienische oder Spanische.
+ar: سكر. قهوة. مخزن.
+A: Sukkar ist der Zucker, qahwa der Kaffee und makhzan, Lager, ist der Ursprung von Magazin. Auch Algebra, Alkohol, Matratze und Ziffer kommen aus dem Arabischen.
+
+# Die Schrift
+B: Fangen wir mit der Schrift an. Die sieht wunderschön aus, aber für mich unlesbar.
+A: Das ändert sich schneller, als du denkst. Erstens: Man schreibt von rechts nach links. Bücher beginnen also dort, wo bei uns die Rückseite ist.
+B: Und die Zahlen?
+A: Die schreibt man interessanterweise von links nach rechts, wie bei uns. Unsere Ziffern heißen übrigens nicht ohne Grund arabische Ziffern.
+A: Zweitens: Es gibt achtundzwanzig Buchstaben und keine Groß- und Kleinschreibung. Dafür verbinden sich die meisten Buchstaben miteinander, und je nachdem, ob ein Buchstabe allein, am Anfang, in der Mitte oder am Ende eines Wortes steht, sieht er etwas anders aus.
+B: Also viermal so viel zu lernen?
+A: Nicht ganz. Meistens bleibt der Kern gleich, und nur der Verbindungsstrich ändert sich. Sechs Buchstaben verbinden sich nur nach rechts, nicht nach links, zum Beispiel alif, dāl, rāʾ und wāw. Nach ihnen entsteht im Wort eine kleine Lücke. In der App siehst du im Bereich Schrift und Satzbau alle Formen.
+A: Drittens, und das ist das Wichtigste: Geschrieben werden fast nur Konsonanten und lange Vokale. Die kurzen Vokale a, i und u lässt man im Normalfall weg.
+B: Wie weiß ich dann, wie man ein Wort ausspricht?
+A: Am Anfang aus der Umschrift oder vom Hören, später aus der Erfahrung, weil die Wörter nach festen Mustern gebaut sind. In Kinderbüchern, Lehrbüchern und im Koran setzt man kleine Zeichen über und unter die Buchstaben, die Vokalzeichen. Ein schräger Strich oben ist ein a, ein Strich unten ein i und ein kleines Häkchen oben ein u.
+B: Das heißt, ein geübter Leser liest eigentlich Konsonantengerüste und ergänzt die Vokale im Kopf?
+A: Genau so ist es. Und das funktioniert, weil Arabisch ein besonderes System hat: die Wurzeln. Dazu kommen wir gleich.
+
+# Die Laute
+B: Wie klingt Arabisch? Ich habe den Eindruck, da gibt es viele Laute aus dem Hals.
+A: Stimmt, Arabisch nutzt den Rachen mehr als das Deutsche. Zum Glück kennst du einige Laute schon. Das khāʾ klingt wie das ch in „Bach“:
+ar: خبز
+A: Khubz, Brot. Das ghayn ist wie unser Zäpfchen-r in „Rabe“:
+ar: غدا
+A: Ghadan, morgen. Und das ḥāʾ ist ein kräftig gehauchtes h aus dem Rachen, so als würdest du eine Brille anhauchen:
+ar: حليب
+A: Ḥalīb, Milch. Dann gibt es das ʿayn. Das hat im Deutschen kein Gegenstück. Man presst den Rachen kurz zusammen, fast wie beim Würgen, aber ganz leicht.
+ar: عين. عربي.
+A: ʿAyn, Auge, und ʿarabī, arabisch. Am Anfang darfst du es ruhig weich sprechen, man versteht dich trotzdem.
+B: Und die schweren Laute? Ich habe von emphatischen Konsonanten gehört.
+A: Genau. Es gibt Paare wie s und ṣ, t und ṭ, d und ḍ. Die emphatischen Varianten spricht man mit zurückgezogener Zunge, dadurch klingen sie dunkler, und die Vokale daneben werden auch dunkler.
+ar: سيف. صيف.
+A: Sayf heißt Schwert, ṣayf heißt Sommer. Hör auf den dunkleren Klang beim zweiten Wort. Dann gibt es noch das qāf, ein k ganz hinten im Rachen, wie in qahwa, Kaffee.
+ar: قهوة
+B: Gibt es lange und kurze Vokale?
+A: Ja, und der Unterschied ist wichtig. Die langen Vokale ā, ī und ū werden geschrieben, mit alif, yāʾ und wāw. Auch Doppelkonsonanten spricht man wirklich doppelt, also länger. Der Unterschied kann die Bedeutung verändern.
+
+# Das Wurzelsystem
+B: Du hast vorhin die Wurzeln erwähnt.
+A: Das ist für mich das Schönste am Arabischen. Die meisten Wörter haben eine Wurzel aus drei Konsonanten, und diese Wurzel trägt die Grundbedeutung. Die Vokale und Vor- und Nachsilben drumherum bestimmen dann, was genau gemeint ist.
+B: Hast du ein Beispiel?
+A: Das klassische Beispiel ist die Wurzel k, t, b. Sie hat mit Schreiben zu tun.
+ar: كتب
+A: Kataba heißt er schrieb. Und jetzt hör, was aus derselben Wurzel entsteht:
+ar: كتاب. كاتب. مكتب. مكتبة.
+A: Kitāb, das Buch. Kātib, der Schreiber oder Schriftsteller. Maktab, das Büro oder der Schreibtisch, also der Ort, an dem geschrieben wird. Und maktaba, die Bibliothek oder Buchhandlung.
+B: Das ist ja wie ein Baukasten!
+A: Genau. Und die Muster wiederholen sich. Das Muster ma-ka-tab mit ma vorne bedeutet oft einen Ort. Nimm die Wurzel d, r, s, die mit Lernen zu tun hat:
+ar: درس. مدرسة. مدرس.
+A: Darasa, er lernte oder studierte. Madrasa, die Schule, der Ort des Lernens. Und mudarris, der Lehrer.
+B: Wenn ich also die Wurzel erkenne, kann ich die Bedeutung erraten.
+A: Oft, ja. Deshalb können geübte Leser auch ohne Vokalzeichen lesen. Sie erkennen Wurzel und Muster.
+
+# Der Grundbau des Satzes
+B: Wie baut man Sätze?
+A: Arabisch hat zwei Grundtypen von Sätzen. Der erste ist der Nominalsatz. Das ist ein Satz ganz ohne Verb, weil es in der Gegenwart kein „sein“ gibt.
+ar: أنا طالب. البيت كبير.
+A: Anā ṭālib, ich Student, also ich bin Student. Al-baytu kabīr, das Haus groß, also das Haus ist groß.
+B: Und der Artikel? Das al am Anfang?
+A: Genau. Der bestimmte Artikel ist al, und er wird direkt vorne an das Wort gehängt. Er ist für alle Geschlechter und Zahlen gleich. Einen unbestimmten Artikel wie „ein“ gibt es nicht. Bayt allein heißt also ein Haus.
+A: Vor bestimmten Buchstaben gleicht sich das l an. Man nennt sie Sonnenbuchstaben, weil das Wort für Sonne selbst mit einem beginnt. Die anderen heißen Mondbuchstaben.
+ar: القمر. الشمس.
+A: Al-qamar, der Mond: Hier hörst du das l. Ash-shams, die Sonne: Hier wird das l zum sh, und das sh wird verdoppelt. Geschrieben steht aber trotzdem al.
+B: Wo stehen die Adjektive?
+A: Hinter dem Nomen, und sie passen sich an: im Geschlecht, in der Zahl und auch darin, ob sie bestimmt sind oder nicht. Hier kommt ein schöner Trick. Hör dir diese beiden an:
+ar: البيت كبير. البيت الكبير.
+A: Al-baytu kabīr heißt: Das Haus ist groß. Ein ganzer Satz. Al-baytu l-kabīr, wo auch das Adjektiv den Artikel bekommt, heißt nur: das große Haus. Kein Satz, nur eine Wortgruppe.
+B: Der Artikel am Adjektiv entscheidet also, ob es ein Satz ist?
+A: Genau. Noch eine wichtige Verbindung ist die Genitivverbindung, auf Arabisch iḍāfa. Zwei Nomen stehen direkt hintereinander, und das zweite gehört dem ersten. Den Artikel bekommt nur das zweite Wort.
+ar: محطة القطار.
+A: Maḥaṭṭat al-qiṭār, wörtlich: Station der Zug, also der Bahnhof. Am Ende von maḥaṭṭa hörst du ein t. Das kommt von der weiblichen Endung, die man in dieser Verbindung ausspricht.
+
+# Geschlecht und Pronomen
+B: Hat Arabisch auch männlich und weiblich?
+A: Ja, und es ist viel sichtbarer als im Deutschen. Weibliche Wörter enden oft auf a, geschrieben mit dem Zeichen tāʾ marbūṭa, einem h mit zwei Punkten.
+ar: طالب. طالبة.
+A: Ṭālib, Student, ṭāliba, Studentin. Und jetzt kommt das Besondere: Auch beim Ansprechen unterscheidet man, ob man mit einem Mann oder einer Frau spricht. Hör dir die Pronomen an:
+ar: أنا، أنتَ، أنتِ، هو، هي، نحن، أنتم، هم.
+A: Anā, ich. Anta, du zu einem Mann. Anti, du zu einer Frau. Huwa, er. Hiya, sie. Naḥnu, wir. Antum, ihr. Hum, sie in der Mehrzahl.
+B: Ich muss also beim Sprechen immer wissen, ob ich einen Mann oder eine Frau anspreche.
+A: Genau. Kayfa ḥāluka, wie geht es dir, sagst du zu einem Mann, kayfa ḥāluki zu einer Frau. In der App findest du bei vielen Wörtern deshalb einen Hinweis zur weiblichen Form. Übrigens kennt Arabisch neben Einzahl und Mehrzahl auch eine Zweizahl, den Dual. Dafür gibt es eine eigene Endung, die du später lernst.
+B: Und mein, dein?
+A: Das hängt man als Endung an. ī heißt mein, uka oder ka dein für einen Mann, uki oder ki dein für eine Frau.
+ar: اسمي. اسمك.
+A: Ismī, mein Name. Ismuka, dein Name. Und kitābī, mein Buch, kitābuhu, sein Buch.
+
+# Die Verben
+B: Wie funktionieren die Verben?
+A: Die Grundform, die man im Wörterbuch findet, ist die Form „er tat“, also die Vergangenheit in der dritten Person. Kataba, er schrieb. Daran hängt man für die Vergangenheit Endungen an.
+ar: كتبتُ. كتبتَ. كتب. كتبتْ.
+A: Katabtu, ich schrieb. Katabta, du schriebst, zu einem Mann. Kataba, er schrieb. Katabat, sie schrieb.
+B: Und die Gegenwart?
+A: Für die Gegenwart setzt man vor allem Vorsilben davor. A für ich, ta für du, ya für er, ta für sie und na für wir.
+ar: أكتب. تكتب. يكتب. نكتب.
+A: Aktubu, ich schreibe. Taktubu, du schreibst oder sie schreibt. Yaktubu, er schreibt. Naktubu, wir schreiben.
+B: Und die Zukunft?
+A: Ganz einfach: Man setzt sa vor die Gegenwart.
+ar: سأكتب.
+A: Sa-aktubu, ich werde schreiben.
+B: Welche Wortstellung haben Verbsätze?
+A: Im Hocharabischen steht das Verb oft am Anfang, also Verb, Subjekt, Objekt. In der modernen Sprache und den Dialekten hört man aber auch häufig Subjekt, Verb, Objekt.
+ar: كتب الولد رسالة.
+A: Kataba l-waladu risāla, wörtlich: Schrieb der Junge einen Brief.
+B: Und wie verneine ich?
+A: In der Gegenwart mit lā vor dem Verb:
+ar: لا أفهم.
+A: Lā afham, ich verstehe nicht. Für Nominalsätze ohne Verb gibt es ein eigenes Wort, laysa:
+ar: ليس بعيدا.
+A: Laysa baʿīdan, es ist nicht weit. Für die Vergangenheit gibt es noch andere Formen, die du später lernst.
+
+# Fragen und Höflichkeit
+B: Wie stelle ich Fragen?
+A: Ja-Nein-Fragen beginnen mit hal. Der Rest bleibt wie eine Aussage.
+ar: هل هو بعيد؟ هل تتكلم الألمانية؟
+A: Ist es weit? Sprichst du Deutsch? Die wichtigsten Fragewörter sind ayna, wo, kayfa, wie, kam, wie viel, matā, wann, mā, was, und man, wer.
+ar: أين الحمام؟ كم الثمن؟ ما اسمك؟
+A: Wo ist die Toilette? Was kostet es? Wie heißt du?
+B: Und Höflichkeit?
+A: Arabisch ist eine sehr höfliche Sprache mit vielen festen Formeln. Die bekannteste Begrüßung ist der Friedensgruß, und die Antwort darauf ist fest:
+ar: السلام عليكم. وعليكم السلام.
+A: As-salāmu ʿalaykum, der Friede sei mit euch. Wa-ʿalaykum as-salām, und mit euch sei der Friede. Weitere Formeln:
+ar: من فضلك. شكرا. عفوا. مع السلامة.
+A: Bitte, danke, gern geschehen, auf Wiedersehen. Und eine Formel hörst du ständig: in shāʾa llāh, so Gott will. Man sagt sie, wenn man über die Zukunft spricht, ganz unabhängig davon, wie religiös jemand ist.
+B: Gibt es ein Sie?
+A: Im Hocharabischen gibt es keine eigene Höflichkeitsform wie unser Sie. Höflichkeit zeigt man über Anreden und Formeln, zum Beispiel ustādh für Herr oder Lehrer und ḥaḍratuka als besonders respektvolle Anrede.
+
+# Im Alltag
+B: Jetzt bitte ein paar Szenen.
+A: Erste Szene: Kennenlernen. Jonas spricht mit Mia, also benutzt er die weiblichen Formen.
+ar: مرحبا! اسمي يوناس. ما اسمكِ؟
+ar: اسمي ميا. تشرفنا.
+ar: من أين أنتِ؟ أنا من ألمانيا، من برلين.
+A: Hallo, ich heiße Jonas. Wie heißt du? Ich heiße Mia, freut mich. Woher kommst du? Ich komme aus Deutschland, aus Berlin.
+B: Zweite Szene: der Weg.
+ar: عذرا، أين محطة القطار؟
+ar: امش إلى الأمام، ثم انعطف يسارا. هي على بعد خمس دقائق مشيا.
+A: Entschuldigung, wo ist der Bahnhof? Geh geradeaus, dann links abbiegen. Er ist fünf Minuten zu Fuß entfernt.
+B: Und im Café?
+ar: أريد قهوة وماء، من فضلك.
+ar: هل يمكنني الدفع بالبطاقة؟
+A: Ich möchte einen Kaffee und Wasser, bitte. Kann ich mit Karte zahlen? Und wenn du gehst: shukran, maʿa s-salāma. Danke, auf Wiedersehen.
+
+# Zahlen und Stolperfallen
+B: Wie funktionieren die Zahlen?
+A: Die arabischen Zahlwörter von eins bis zehn klingen so:
+ar: واحد، اثنان، ثلاثة، أربعة، خمسة، ستة، سبعة، ثمانية، تسعة، عشرة.
+A: Wāḥid, ithnān, thalātha, arbaʿa, khamsa, sitta, sabʿa, thamāniya, tisʿa, ʿashara. Bei zusammengesetzten Zahlen sagt man wie im Deutschen erst die Einer, dann die Zehner: wāḥid wa-ʿishrūn, eins und zwanzig.
+B: Und wie schreibt man die Ziffern?
+A: Im Maghreb benutzt man oft dieselben Ziffern wie wir. Im Nahen Osten sieht man häufig die ostarabischen Ziffern, die anders aussehen. Eine Eins ist ein senkrechter Strich, eine Fünf sieht aus wie eine kleine Null. Auf Preisschildern und Hausnummern lohnt es sich, sie zu kennen.
+B: Was machen Deutschsprachige oft falsch?
+A: Erstens: die Kehllaute durch ein normales h oder k ersetzen. Gerade ḥ, ʿ und q verändern die Bedeutung. Zweitens: ein „ist“ einbauen wollen, wo keines hingehört. Drittens: beim Ansprechen nicht zwischen Mann und Frau unterscheiden. Viertens: den Artikel beim Adjektiv vergessen, wenn man „das große Haus“ meint. Und fünftens: nur Hocharabisch erwarten. Im Alltag antworten viele im Dialekt. Lass dich davon nicht entmutigen, sondern frag nach.
+B: Und wie frage ich nach?
+ar: عفوا، هل يمكنك أن تعيد؟ ببطء من فضلك.
+A: Entschuldigung, kannst du das wiederholen? Langsam, bitte.
+
+# Zusammenfassung und Lerntipps
+B: Fassen wir zusammen.
+A: Erstens: In der App lernst du Hocharabisch, die gemeinsame Basis. Dialekte kommen später dazu.
+A: Zweitens: Man schreibt von rechts nach links, die Buchstaben verbinden sich, und kurze Vokale werden meist nicht geschrieben.
+A: Drittens: Achte auf die Kehllaute und die dunklen emphatischen Laute.
+A: Viertens: Fast alle Wörter haben eine Wurzel aus drei Konsonanten. Wer die Wurzel kennt, versteht viele Wörter.
+A: Fünftens: In der Gegenwart braucht man kein „sein“. Der Artikel al hängt am Wort, Adjektive stehen dahinter.
+A: Sechstens: Man unterscheidet beim Ansprechen Mann und Frau. Verben bekommen Endungen für die Vergangenheit und Vorsilben für die Gegenwart, sa macht Zukunft.
+A: Und siebtens: Fragen beginnen mit hal, und Höflichkeitsformeln sind das halbe Gespräch.
+B: Dein Lerntipp?
+A: Lerne zuerst die Schrift richtig, das zahlt sich sehr schnell aus. Schreib die Buchstaben mit der Hand, das hilft beim Erkennen. Und wenn du ein bestimmtes Land im Kopf hast, hör dir früh auch dessen Dialekt an, zum Beispiel über Musik oder Videos.
+B: Shukran, Mia!
+ar: عفوا! مع السلامة!
+A: Bis bald und viel Spaß mit Wortweise!

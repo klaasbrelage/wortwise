@@ -1,0 +1,164 @@
+# Willkommen im Türkischen
+A: Hallo und herzlich willkommen beim Wortweise-Podcast! Ich bin Mia.
+B: Und ich bin Jonas. Türkisch höre ich in Deutschland jeden Tag, beim Bäcker, in der Bahn, bei Freunden. Verstehen kann ich aber kaum etwas. Das will ich ändern.
+A: Wunderbar. In dieser Folge lernst du, wie Türkisch funktioniert: die Aussprache, die Vokalharmonie, das Lego-Prinzip mit den Endungen, den Satzbau, die Verben, Fragen und Höflichkeit. Am Ende spielen wir ein paar Alltagsszenen durch.
+B: Wo spricht man eigentlich Türkisch?
+A: Vor allem in der Türkei und auf Zypern. Außerdem leben in Deutschland, Österreich und den Niederlanden viele Menschen, die Türkisch sprechen. Insgesamt sind es weit über achtzig Millionen Menschen. Türkisch gehört zu den Turksprachen. Verwandt ist es zum Beispiel mit Aserbaidschanisch, Usbekisch und Kasachisch.
+B: Mit Deutsch also gar nicht?
+A: Nein, gar nicht. Deshalb funktioniert vieles ganz anders. Aber es gibt einige Wörter, die Deutsche kennen, wie Döner, Joghurt, Kiosk oder Diwan. Und umgekehrt hat das Türkische ein paar Wörter aus dem Deutschen übernommen, zum Beispiel şalter für Schalter oder otoban für Autobahn.
+tr: döner, yoğurt, şalter, otoban.
+B: Was ist leicht, was ist schwer?
+A: Leicht ist die Aussprache, denn Türkisch schreibt man fast genauso, wie man es spricht. Das lateinische Alphabet gibt es erst seit 1928, und es wurde damals ganz bewusst lautgetreu gestaltet. Leicht ist auch, dass es keine Artikel und kein grammatisches Geschlecht gibt. Und die Grammatik ist unglaublich regelmäßig. Schwer ist dagegen, dass die Wortstellung ganz anders ist als im Deutschen, und dass man sehr viele Endungen aneinanderhängt.
+
+# Die Aussprache
+B: Dann fangen wir mit den Buchstaben an.
+A: Die meisten kennst du. Aber ein paar sind anders. Das c spricht man wie dsch in „Dschungel“:
+tr: cami, ceket.
+A: Cami, die Moschee, und ceket, die Jacke. Das ç mit dem Häkchen darunter ist ein tsch:
+tr: çay, çocuk.
+A: Çay, Tee, und çocuk, Kind. Das ş mit Häkchen ist ein sch:
+tr: şimdi, şeker.
+A: Şimdi heißt jetzt, şeker heißt Zucker.
+B: Und dieses i ohne Punkt?
+A: Das ist einer der wichtigsten Buchstaben. Das ı ohne Punkt ist ein dumpfes i, ungefähr wie das e am Ende von „bitte“, nur mit breiteren Lippen. Das i mit Punkt ist ein ganz normales i. Und auch die Großbuchstaben sind verschieden: Großes I ohne Punkt, großes İ mit Punkt.
+tr: kız, iki, ılık, İstanbul.
+A: Kız, Mädchen, mit dumpfem ı. Iki, zwei, mit normalem i. Ilık, lauwarm. Und İstanbul mit Punkt auf dem großen İ.
+B: Was ist mit dem g mit dem kleinen Bogen?
+A: Das ğ, auf Türkisch yumuşak ge, also weiches g, spricht man eigentlich gar nicht. Es dehnt den Vokal davor.
+tr: dağ, yoğurt, öğretmen.
+A: Dağ, Berg, klingt wie „daa“, und öğretmen, Lehrer, wie „ööretmen“. Ö und ü kennst du aus dem Deutschen. Und das v klingt wie unser w, das z wie ein stimmhaftes s, also wie in „Sonne“.
+tr: ev, göz, üzüm.
+A: Ev, Haus. Göz, Auge. Üzüm, Weintraube.
+B: Wo liegt die Betonung?
+A: Meistens auf der letzten Silbe. Bei vielen Ortsnamen und manchen kleinen Wörtern weiter vorne, zum Beispiel bei İstanbul oder Ankara auf der ersten Silbe. Aber die Grundregel ist: hinten.
+
+# Die Vokalharmonie
+B: Du hast vorhin Vokalharmonie erwähnt. Was ist das?
+A: Das ist das Herzstück des Türkischen. Die Vokale teilen sich in zwei Gruppen: die hellen, also e, i, ö und ü, und die dunklen, also a, ı, o und u. Und die Endungen passen ihre Vokale an den letzten Vokal des Wortes an.
+B: Ein Beispiel bitte.
+A: Die Mehrzahl ist ler oder lar. Nach einem hellen Vokal ler, nach einem dunklen lar.
+tr: ev, evler. araba, arabalar.
+A: Haus, Häuser. Auto, Autos. Das nennt man die kleine oder zweifache Harmonie, weil es zwei Möglichkeiten gibt: e oder a.
+B: Und es gibt auch eine große?
+A: Genau, die vierfache. Da gibt es vier Varianten: ı, i, u und ü. Das richtet sich danach, ob der letzte Vokal hell oder dunkel und ob er rund oder nicht rund ist. Das beste Beispiel ist das Fragewörtchen mi:
+tr: Uzak mı? İyi mi? Doğru mu? Güzel mi?
+A: Ist es weit? Ist es gut? Ist es richtig? Ist es schön? Viermal dasselbe Wörtchen in vier Formen.
+B: Das klingt kompliziert.
+A: Am Anfang ein bisschen, aber dein Ohr gewöhnt sich sehr schnell daran. Die Sprache klingt dadurch so harmonisch. Und wenn du eine Form falsch wählst, versteht man dich trotzdem.
+
+# Das Lego-Prinzip
+B: Jetzt zu den aneinandergehängten Endungen.
+A: Türkisch ist eine sogenannte agglutinierende Sprache. Statt vieler kleiner Wörter wie „in meinen Häusern“ hängt man Endungen an ein einziges Wort. Und zwar immer in derselben Reihenfolge: zuerst die Mehrzahl, dann der Besitz, dann der Fall.
+tr: ev, evler, evlerim, evlerimde.
+A: Haus. Häuser. Meine Häuser. In meinen Häusern. Ev ler im de.
+B: Das ist wirklich wie Lego.
+A: Genau. Und die wichtigsten Fall-Endungen sind sehr praktisch, weil sie unseren Präpositionen entsprechen. Die Endung de oder da heißt in oder bei, den oder dan heißt aus oder von, und e oder a heißt nach oder zu. Hör dir das mit einer Stadt an:
+tr: İstanbul'da yaşıyorum. İstanbul'dan geliyorum. İstanbul'a gidiyorum.
+A: Ich wohne in Istanbul. Ich komme aus Istanbul. Ich fahre nach Istanbul. Bei Namen setzt man übrigens einen Apostroph vor die Endung.
+B: Und nach Konsonanten wie t oder k?
+A: Dann wird aus de ein te und aus den ein ten. Das passiert nach den stimmlosen Konsonanten wie p, t, k, ç, ş, s, f und h. Zum Beispiel: im Hotel, otelde, aber in der Straße, sokakta.
+tr: otelde, sokakta.
+A: Auch „sein“ ist im Türkischen eine Endung. Ich bin Student heißt einfach Student-bin, in einem Wort:
+tr: Öğrenciyim. Öğrencisin. O öğrenci.
+A: Ich bin Student. Du bist Student. Er oder sie ist Student. In der dritten Person braucht man oft gar keine Endung.
+
+# Der Grundbau des Satzes
+B: Wie baut man einen ganzen Satz?
+A: Die Grundreihenfolge ist Subjekt, Objekt, Verb. Das Verb steht am Ende, wie im deutschen Nebensatz.
+tr: Ben çay içiyorum.
+A: Wörtlich: Ich Tee trinke. Und das ben, ich, lässt man meistens weg, denn die Verbendung um zeigt schon, wer trinkt.
+tr: Çay içiyorum.
+B: Wo stehen Adjektive?
+A: Vor dem Nomen, wie im Deutschen, und sie verändern sich nie.
+tr: büyük bir otel, güzel bir gün.
+A: Ein großes Hotel, ein schöner Tag. Bir heißt eins und wird als unbestimmter Artikel benutzt, steht aber zwischen Adjektiv und Nomen. Einen bestimmten Artikel gibt es nicht.
+B: Und Präpositionen wie mit oder für?
+A: Die stehen im Türkischen hinter dem Wort, man nennt sie deshalb Postpositionen. Ile heißt mit, için heißt für.
+tr: arkadaşımla, senin için.
+A: Mit meinem Freund, wobei ile hier als Endung angehängt wird, und für dich, wörtlich: dich für.
+B: Wie sage ich „ich habe“?
+A: Das ist ein schönes Konstrukt. Man sagt: Mein Bruder ist vorhanden. Dafür gibt es die Wörter var, vorhanden, und yok, nicht vorhanden.
+tr: Bir kardeşim var. Zamanım yok.
+A: Ich habe einen Bruder, wörtlich: ein Geschwister-mein vorhanden. Ich habe keine Zeit, wörtlich: Zeit-meine nicht vorhanden. Var und yok heißen auch: es gibt und es gibt nicht.
+tr: Burada otel var mı?
+A: Gibt es hier ein Hotel?
+
+# Die Verben
+B: Und die Verben?
+A: Die sind herrlich regelmäßig. Man nimmt den Verbstamm und hängt Endungen an. Für die Gegenwart, also das, was gerade passiert, nimmt man iyor. Danach kommt die Personenendung.
+tr: geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar.
+A: Ich komme, du kommst, er kommt, wir kommen, ihr kommt oder Sie kommen, sie kommen.
+B: Das ist ja wirklich wie Lego.
+A: Für die Vergangenheit nimmt man di, nach Vokalharmonie auch dı, du oder dü:
+tr: Dün geldim. Dün Ankara'ya gittim.
+A: Gestern bin ich gekommen. Gestern bin ich nach Ankara gefahren. Für die Zukunft nimmt man ecek oder acak:
+tr: Yarın geleceğim.
+A: Morgen werde ich kommen.
+B: Und wie verneine ich?
+A: Auch das ist eine Endung, direkt nach dem Verbstamm: me oder ma.
+tr: Geliyorum. Gelmiyorum. Geldim. Gelmedim.
+A: Ich komme, ich komme nicht. Ich bin gekommen, ich bin nicht gekommen. Ganz wichtig für den Alltag:
+tr: Anlamıyorum. Bilmiyorum.
+A: Ich verstehe nicht. Ich weiß nicht.
+
+# Fragen und Höflichkeit
+B: Wie stelle ich Fragen?
+A: Ja-Nein-Fragen mit dem Wörtchen mi, das wir schon kennen. Es steht hinter dem Wort, nach dem du fragst, und folgt der Vokalharmonie.
+tr: Türkçe biliyor musun? Kartla ödeyebilir miyim?
+A: Sprichst du Türkisch, wörtlich: Weißt du Türkisch? Kann ich mit Karte zahlen? Die wichtigsten Fragewörter sind ne, was, nerede, wo, ne zaman, wann, nasıl, wie, kaç, wie viele, ne kadar, wie viel, und kim, wer.
+tr: Nerede? Ne kadar? Saat kaç?
+A: Wo? Wie viel kostet das? Wie spät ist es?
+B: Du und Sie?
+A: Sen ist du, siz ist ihr und gleichzeitig das höfliche Sie. Bei Fremden und Älteren nimmt man siz. Höflich wird es auch mit lütfen, bitte, und mit den vielen Wünschen, die im Türkischen zum Alltag gehören. Zu jemandem, der arbeitet, sagt man:
+tr: Kolay gelsin.
+A: Möge es dir leicht fallen. Vor dem Essen:
+tr: Afiyet olsun.
+A: Guten Appetit. Und zu jemandem, der krank war oder Pech hatte:
+tr: Geçmiş olsun.
+A: Möge es vorüber sein, also: Gute Besserung. Diese Wünsche zu kennen, öffnet viele Herzen.
+B: Das gefällt mir.
+
+# Im Alltag
+A: Dann spielen wir ein paar Szenen. Erste Szene: Kennenlernen.
+tr: Merhaba! Benim adım Jonas. Senin adın ne?
+tr: Benim adım Mia. Memnun oldum!
+tr: Nerelisin? Almanyalıyım, Berlinliyim.
+A: Hallo, ich heiße Jonas, wörtlich: mein Name Jonas. Wie heißt du? Ich heiße Mia, freut mich. Woher kommst du? Ich bin aus Deutschland, aus Berlin. Die Endung li heißt „von dort stammend“. Berlinli ist jemand aus Berlin.
+B: Zweite Szene: der Weg.
+tr: Affedersiniz, tren istasyonu nerede?
+tr: Düz gidin, sonra sola dönün. Yürüyerek beş dakika.
+A: Entschuldigung, wo ist der Bahnhof? Gehen Sie geradeaus, dann biegen Sie links ab. Fünf Minuten zu Fuß. Sola heißt nach links, mit der Endung a für die Richtung.
+B: Und im Teehaus?
+tr: İki çay, lütfen.
+tr: Başka bir şey? Hayır, teşekkürler. Hesap, lütfen.
+A: Zwei Tee, bitte. Noch etwas? Nein, danke. Die Rechnung, bitte. Übrigens: Nach Zahlen steht im Türkischen keine Mehrzahl. Es heißt zwei Tee, nicht zwei Tees.
+
+# Zahlen und Stolperfallen
+B: Wie funktionieren die Zahlen?
+A: Sehr logisch. Von eins bis zehn:
+tr: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on.
+A: Und dann setzt man zusammen, mit dem Zehner zuerst: on bir, elf, yirmi beş, fünfundzwanzig.
+tr: on bir, yirmi beş, yüz.
+A: Für die Uhrzeit sagt man saat, Uhr, plus Zahl, und buçuk heißt halb, nach der Stunde:
+tr: Saat kaç? Saat üç buçuk.
+A: Wie spät ist es? Halb vier, wörtlich: drei und halb.
+B: Was machen Deutschsprachige oft falsch?
+A: Erstens: das Verb in die Mitte stellen statt ans Ende. Zweitens: die Vokalharmonie ignorieren, also evlar statt evler. Drittens: das i ohne Punkt wie ein normales i sprechen. Viertens: nach Zahlen die Mehrzahl benutzen. Und fünftens: Pronomen wie ben und sen ständig mitsagen. Das ist nicht falsch, klingt aber sehr betont.
+B: Und wenn ich etwas nicht verstanden habe?
+tr: Pardon, tekrar eder misiniz? Daha yavaş, lütfen.
+A: Entschuldigung, können Sie das wiederholen? Langsamer, bitte.
+
+# Zusammenfassung und Lerntipps
+B: Fassen wir zusammen.
+A: Erstens: Türkisch spricht man, wie man es schreibt. Merk dir c, ç, ş, ğ und das ı ohne Punkt.
+A: Zweitens: Vokalharmonie. Endungen passen sich an, hell zu hell, dunkel zu dunkel.
+A: Drittens: Das Lego-Prinzip. Wort, Mehrzahl, Besitz, Fall, in dieser Reihenfolge.
+A: Viertens: Das Verb steht am Ende. Pronomen lässt man weg.
+A: Fünftens: Keine Artikel, kein Geschlecht. Var heißt es gibt, yok heißt es gibt nicht.
+A: Sechstens: Verben mit iyor für jetzt, di für gestern, ecek für morgen, und me für die Verneinung.
+A: Und siebtens: Fragen mit mi, und viele schöne Wünsche wie kolay gelsin und afiyet olsun.
+B: Dein Lerntipp?
+A: Wenn du in Deutschland lebst, hast du einen riesigen Vorteil: Du kannst Türkisch fast überall hören. Trau dich, beim Bäcker oder im Gemüseladen ein paar Sätze auszuprobieren. Die meisten freuen sich sehr darüber.
+tr: Teşekkürler, Mia!
+tr: Rica ederim. Görüşürüz!
+A: Bis bald und viel Spaß mit Wortweise!

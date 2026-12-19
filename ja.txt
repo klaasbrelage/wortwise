@@ -1,0 +1,155 @@
+# Willkommen im Japanischen
+A: Hallo und herzlich willkommen beim Wortweise-Podcast! Ich bin Mia.
+B: Und ich bin Jonas. Japanisch reizt mich schon lange, wegen Reisen, Essen und Filmen. Aber ich dachte immer, das ist zu schwer.
+A: Japanisch hat ein paar große Hürden, aber auch erstaunlich viel, was leicht ist. Heute schauen wir uns an: Aussprache, die drei Schriften, den Satzbau mit seinen kleinen Partikeln, die Verben, die Höflichkeit, Fragen, Zählwörter und am Ende ein paar Alltagsszenen.
+B: Wo spricht man Japanisch?
+A: Fast nur in Japan, dort aber von rund hundertfünfundzwanzig Millionen Menschen. Japanisch ist mit keiner großen Sprache eng verwandt. Es hat zwar sehr viele Wörter und die Schriftzeichen aus dem Chinesischen übernommen, funktioniert grammatisch aber ganz anders.
+B: Gibt es Wörter, die ich kenne?
+A: Ein paar japanische Wörter kennst du sicher: Sushi, Tsunami, Karaoke, Emoji. Und umgekehrt hat Japanisch viele Wörter aus anderen Sprachen übernommen, sogar aus dem Deutschen.
+ja: アルバイト。リュックサック。エネルギー。
+A: Arubaito, vom deutschen „Arbeit“, heißt im Japanischen Nebenjob. Ryukkusakku ist der Rucksack und enerugī die Energie.
+B: Was ist leicht, was ist schwer?
+A: Leicht: Die Aussprache ist für Deutschsprachige gut machbar. Es gibt keine Artikel, kein grammatisches Geschlecht, meist keine Mehrzahl, und die Verben ändern sich nicht nach der Person. Ich gehe, du gehst, er geht, alles dieselbe Form. Schwer sind die Schrift, die ganz andere Wortstellung und die Höflichkeitsstufen.
+
+# Die Aussprache
+B: Fangen wir mit dem Klang an.
+A: Japanisch hat nur fünf Vokale: a, i, u, e, o. Sie klingen fast wie im Deutschen, nur das u ist flacher, mit weniger gerundeten Lippen.
+ja: あ、い、う、え、お。
+A: Und Japanisch ist in gleichmäßigen Silben-Takten aufgebaut. Fast jede Silbe ist ein Konsonant plus Vokal: ka, ki, ku, ke, ko. Jeder Takt bekommt ungefähr gleich viel Zeit. Das gibt dem Japanischen seinen typischen, gleichmäßigen Rhythmus.
+B: Gibt es Fallen?
+A: Zwei wichtige. Erstens: Lange Vokale sind wirklich doppelt so lang, und das verändert die Bedeutung.
+ja: おじさん。おじいさん。
+A: Ojisan heißt Onkel oder älterer Herr. Ojiisan, mit langem i, heißt Großvater. Zweitens: Doppelte Konsonanten bekommen eine kleine Pause, so als würdest du kurz die Luft anhalten.
+ja: きて。きって。
+A: Kite heißt komm, kitte heißt Briefmarke.
+B: Und das japanische r?
+A: Das ist ein kurzer Zungenschlag, irgendwo zwischen r, l und d. Die Zungenspitze tippt einmal kurz hinter die oberen Zähne.
+ja: ありがとう。らいねん。
+A: Arigatō, danke. Rainen, nächstes Jahr. Noch etwas Typisches: Ein i oder u zwischen stimmlosen Lauten oder am Satzende wird oft fast verschluckt. Desu klingt deshalb wie „dess“, und das höfliche masu wie „mass“.
+ja: です。ます。すき。
+A: Desu, masu, suki. Suki klingt fast wie „ski“. Und Japanisch hat keine Betonung wie im Deutschen, sondern einen Tonhöhenakzent. Manche Silben liegen höher, andere tiefer. Am Anfang musst du dich darum nicht kümmern, aber hör genau hin.
+
+# Die drei Schriften
+B: Und jetzt die Schrift, vor der ich am meisten Respekt habe.
+A: Japanisch benutzt drei Schriften gleichzeitig, oft in einem einzigen Satz. Die erste ist Hiragana. Das ist eine Silbenschrift: Jedes Zeichen steht für eine Silbe, zum Beispiel ka oder su. Es gibt sechsundvierzig Grundzeichen, und damit kann man jedes japanische Wort schreiben. Hiragana benutzt man vor allem für Endungen, kleine Wörter und Partikel.
+B: Und die zweite?
+A: Katakana. Das sind dieselben Silben, nur eckiger geschrieben. Man benutzt sie vor allem für Fremdwörter und ausländische Namen.
+ja: コーヒー。ドイツ。
+A: Kōhī, Kaffee, und Doitsu, Deutschland, schreibt man in Katakana. Und die dritte Schrift sind die Kanji, die aus China übernommenen Zeichen. Sie stehen für Bedeutungen. Etwa zweitausend braucht man, um Zeitung zu lesen.
+ja: 駅。日本。
+A: Eki, Bahnhof, und Nihon, Japan, wörtlich: Sonnen-Ursprung.
+B: Wie passt das alles zusammen?
+A: Hör dir diesen Satz an: Ich trinke Kaffee.
+ja: 私はコーヒーを飲みます。
+A: Watashi, ich, ist ein Kanji. Wa ist eine Partikel in Hiragana. Kōhī ist Katakana. O ist wieder Hiragana. Und nomimasu, trinke, beginnt mit einem Kanji für „trinken“ und endet mit der Hiragana-Endung masu.
+B: Drei Schriften in einem Satz. Das ist wild.
+A: Aber es hat einen Vorteil: Weil es keine Leerzeichen gibt, zeigen die Wechsel zwischen den Schriften, wo Wörter anfangen und aufhören. Mein Tipp: Fang mit den Hiragana an. Die lernt man in ein, zwei Wochen, und in der App findest du alle sechsundvierzig mit Beispielwort und Quiz.
+
+# Der Satzbau und die Partikel
+B: Wie ist ein japanischer Satz aufgebaut?
+A: Das Wichtigste: Das Verb steht immer am Ende. Die Grundreihenfolge ist Thema, dann Ort und Zeit, dann Objekt, dann Verb.
+ja: 私は毎日コーヒーを飲みます。
+A: Wörtlich: Ich, jeden Tag, Kaffee, trinke. Ich trinke jeden Tag Kaffee.
+B: Wie im deutschen Nebensatz.
+A: Genau! Und jetzt das Besondere: Hinter fast jedem Satzteil steht eine kleine Partikel, die seine Rolle anzeigt. Das ist ein bisschen wie die deutschen Fälle, nur als eigenes kleines Wort hinterher. Die wichtigsten sind: wa für das Thema, also „was dieses angeht“. O für das Objekt. Ni für Ziel, Zeitpunkt oder Ort, wo etwas ist. De für den Ort, wo etwas passiert. Und no für Zugehörigkeit, wie unser Apostroph-s.
+ja: 駅に行きます。駅でパンを買います。私の友達。
+A: Ich gehe zum Bahnhof. Ich kaufe am Bahnhof Brot. Mein Freund, wörtlich: ich-no Freund.
+B: Weil die Partikel die Rolle zeigt, könnte man die Wörter umstellen?
+A: Ein Stück weit, ja. Nur das Verb bleibt am Ende. Und noch eine wichtige Sache: Das Subjekt fällt sehr oft weg, wenn klar ist, wer gemeint ist. Ich sage man fast nie.
+ja: 行きます。
+A: Ikimasu. Das kann heißen: Ich gehe, wir gehen oder sie gehen. Der Zusammenhang entscheidet.
+B: Und wie ist das mit wa und ga? Davon habe ich gehört.
+A: Das ist ein Thema für Fortgeschrittene. Ganz grob: Wa markiert das Thema, über das man spricht, und ga hebt das Subjekt hervor, oft eine neue Information. Für den Anfang reicht wa.
+A: Noch etwas: Beschreibungen stehen vor dem Nomen, wie im Deutschen.
+ja: 大きい駅。おいしいパン。
+A: Ein großer Bahnhof. Leckeres Brot.
+
+# Die Verben
+B: Und die Verben?
+A: Die ändern sich nicht nach der Person, sondern nach Zeit, Verneinung und Höflichkeit. Für den Anfang lernst du die höfliche masu-Form. Sie passt in fast jeder Situation. Hier das Verb taberu, essen:
+ja: 食べます。食べません。食べました。食べませんでした。
+A: Tabemasu, ich esse oder ich werde essen. Tabemasen, ich esse nicht. Tabemashita, ich habe gegessen. Tabemasen deshita, ich habe nicht gegessen.
+B: Es gibt keine eigene Zukunft?
+A: Nein, die Gegenwartsform gilt auch für die Zukunft. Ob heute oder morgen, sagt man mit Zeitwörtern.
+ja: 明日行きます。
+A: Ashita ikimasu, morgen gehe ich. Für „sein“ gibt es desu:
+ja: 学生です。学生じゃありません。
+A: Gakusei desu, ich bin Student. Gakusei ja arimasen, ich bin kein Student.
+B: Und die Adjektive?
+A: Die japanischen i-Adjektive verhalten sich fast wie Verben. Sie werden selbst verneint und in die Vergangenheit gesetzt.
+ja: 高いです。高くないです。
+A: Takai desu, es ist teuer. Takakunai desu, es ist nicht teuer. Aus dem i am Ende wird kunai.
+
+# Höflichkeit
+B: Japanisch gilt als sehr höflich.
+A: Das stimmt. Höflichkeit ist direkt in die Grammatik eingebaut. Es gibt verschiedene Stufen: eine lockere Form für Freunde und Familie, die höfliche masu-Form für den Alltag mit Fremden und Kollegen, und eine sehr respektvolle Form, keigo, zum Beispiel im Geschäftsleben.
+ja: 食べる。食べます。召し上がります。
+A: Taberu, essen, locker. Tabemasu, höflich. Meshiagarimasu, sehr respektvoll, wenn eine andere Person isst. Für den Anfang reicht die masu-Form völlig.
+B: Was ist mit den Anreden?
+A: Man hängt an den Nachnamen ein san an, wie Herr oder Frau. Aber nie an den eigenen Namen.
+ja: 田中さん。
+A: Tanaka-san, Herr oder Frau Tanaka. Und noch etwas: Für die eigene Familie benutzt man bescheidene Wörter, für die Familie anderer respektvolle. Meine Mutter heißt haha, deine Mutter okāsan.
+B: Gibt es Wörter, die ich ständig brauche?
+A: Sumimasen. Es heißt Entschuldigung, aber auch: Darf ich stören, und sogar Danke, wenn sich jemand Mühe gemacht hat.
+ja: すみません。お願いします。ありがとうございます。
+A: Sumimasen, onegaishimasu, bitte, und arigatō gozaimasu, vielen Dank. Beim Essen sagt man vorher itadakimasu und danach gochisōsama deshita.
+ja: いただきます。ごちそうさまでした。
+
+# Fragen und Antworten
+B: Wie stelle ich Fragen?
+A: Ganz einfach: ka ans Ende.
+ja: 学生ですか？日本語を話しますか？
+A: Bist du Student? Sprichst du Japanisch? Die Fragewörter stehen an der Stelle, wo die Antwort stehen würde: nani, was, doko, wo, itsu, wann, dare, wer, ikura, wie viel, und dō, wie.
+ja: トイレはどこですか？いくらですか？
+A: Wo ist die Toilette? Wie viel kostet es?
+B: Und Ja und Nein?
+A: Hai heißt ja, iie heißt nein. Aber Vorsicht: Hai bedeutet eigentlich „Das stimmt“. Fragt dich jemand: Du gehst nicht hin? Dann heißt hai: Stimmt, ich gehe nicht. Außerdem sagen Japaner selten direkt Nein. Statt iie hört man oft: Das ist ein bisschen schwierig.
+ja: ちょっと難しいです。
+A: Chotto muzukashii desu. Das bedeutet meistens freundlich: Nein.
+
+# Zahlen und Zählwörter
+B: Wie funktionieren die Zahlen?
+A: Ganz logisch, nach chinesischem Vorbild:
+ja: 一、二、三、四、五、六、七、八、九、十。
+A: Ichi, ni, san, yon, go, roku, nana, hachi, kyū, jū. Elf ist zehn-eins, jūichi, zwanzig ist zwei-zehn, nijū.
+B: Und Zählwörter wie im Chinesischen?
+A: Ja, auch Japanisch braucht beim Zählen ein Zählwort, je nach Art des Dings. Für Menschen nin, für flache Dinge wie Fahrkarten mai, für lange Dinge hon. Und es gibt eine allgemeine Reihe, die man für fast alles benutzen kann:
+ja: ひとつ、ふたつ、みっつ。
+A: Hitotsu, futatsu, mittsu, eins, zwei, drei Stück. Im Café sagst du einfach:
+ja: コーヒーをふたつください。
+A: Zwei Kaffee, bitte.
+B: Und die Uhrzeit?
+A: Zahl plus ji für Uhr, und han für halb, nach der Stunde:
+ja: 今何時ですか？三時半です。
+A: Wie spät ist es jetzt? Halb vier, wörtlich: drei Uhr halb.
+
+# Im Alltag
+B: Jetzt bitte ein paar Szenen.
+A: Erste Szene: Kennenlernen.
+ja: はじめまして。ヨナスです。ドイツから来ました。
+ja: はじめまして。ミアです。よろしくお願いします。
+A: Hajimemashite heißt wörtlich „zum ersten Mal“, also: Schön, Sie kennenzulernen. Ich bin Jonas, ich komme aus Deutschland. Und yoroshiku onegaishimasu ist eine wunderbar japanische Formel. Sie bedeutet ungefähr: Ich bitte um gutes Miteinander.
+B: Zweite Szene: der Weg.
+ja: すみません、駅はどこですか？
+ja: まっすぐ行って、信号を左に曲がってください。歩いて五分です。
+A: Entschuldigung, wo ist der Bahnhof? Gehen Sie geradeaus und biegen Sie an der Ampel links ab. Fünf Minuten zu Fuß.
+B: Und im Laden?
+ja: いらっしゃいませ！
+ja: これをください。カードで払えますか？
+ja: はい、大丈夫です。袋はご利用ですか？
+A: Willkommen, das hörst du beim Betreten jedes Ladens. Du musst darauf nicht antworten. Dann: Das hier, bitte. Kann ich mit Karte zahlen? Ja, kein Problem. Brauchen Sie eine Tüte?
+
+# Zusammenfassung und Lerntipps
+B: Fassen wir zusammen.
+A: Erstens: Fünf Vokale, gleichmäßiger Silbenrhythmus. Achte auf lange Vokale und doppelte Konsonanten.
+A: Zweitens: Drei Schriften. Hiragana zuerst, dann Katakana, Kanji nach und nach.
+A: Drittens: Das Verb steht am Ende. Partikel wie wa, o, ni, de und no zeigen die Rolle der Wörter.
+A: Viertens: Das Subjekt fällt oft weg.
+A: Fünftens: Die masu-Form ist dein Freund: masu, masen, mashita, masen deshita.
+A: Sechstens: Fragen mit ka. Hai heißt eigentlich „stimmt“.
+A: Und siebtens: Höflichkeit ist Teil der Grammatik. Mit masu, san und sumimasen bist du gut unterwegs.
+B: Dein Lerntipp?
+A: Lerne in der ersten Woche die Hiragana, das ist der größte Motivationsschub. Hör viel zu, zum Beispiel bei Anime oder Filmen mit Untertiteln, und sprich Sätze im Rhythmus nach. Und hab keine Angst vor Fehlern: In Japan freut man sich sehr, wenn Ausländer ein paar Worte Japanisch sprechen.
+ja: ミアさん、ありがとうございました！
+ja: どういたしまして。またね！
+A: Bis bald und viel Spaß mit Wortweise!
